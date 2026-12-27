@@ -168,6 +168,35 @@ def extract_sinopsis(card: Tag, h3: Tag) -> str:
             parts.append(txt)
     return " ".join(parts)
 
+def extract_media_from_imdb(card: Tag, caratula: str) -> dict[str, str]:
+    """Extrae el atributo imdbid desde .movie-actions y genera URLs de tráiler y fanart."""
+    imdb_id = ""
+
+    # 1) Busca el atributo imdbid (o data-imdbid) dentro de .movie-actions o cualquier elemento de la tarjeta
+    actions = card.find(class_="movie-actions")
+    target = actions if actions else card
+    el_with_id = target.find(attrs={"imdbid": True}) or target.find(attrs={"data-imdbid": True})
+
+    if el_with_id:
+        raw_id = str(el_with_id.get("imdbid") or el_with_id.get("data-imdbid") or "").strip()
+        if raw_id:
+            imdb_id = raw_id if raw_id.startswith("tt") else f"tt{raw_id}"
+
+    # 2) Respaldo: busca el patrón ttXXXXXXX en la URL de la carátula
+    if not imdb_id:
+        match = re.search(r"\b(tt\d{7,9})\b", caratula)
+        if match:
+            imdb_id = match.group(1)
+
+    if not imdb_id:
+        return {"imdb_id": "", "trailer": "", "fanart": ""}
+
+    return {
+        "imdb_id": imdb_id,
+        "trailer": f"https://bizcochito.es{imdb_id}.mp4",
+        "fanart": f"https://bizcochito.es{imdb_id}.webp",
+    }
+
 def scrape_cartelera(html: str, base_url: str) -> dict[str, list[dict[str, Any]]]:
     soup = BeautifulSoup(html, "html.parser")
     en_cartelera: list[dict[str, Any]] = []
@@ -204,6 +233,8 @@ def scrape_cartelera(html: str, base_url: str) -> dict[str, list[dict[str, Any]]
             if src:
                 caratula = urljoin(base_url, src)
 
+        media = extract_media_from_imdb(card, caratula)
+
         info_link = card.find("a", string=re.compile(r"Más información", re.I))
         url_ficha = urljoin(base_url, info_link["href"]) if info_link and info_link.get("href") else base_url
 
@@ -215,6 +246,7 @@ def scrape_cartelera(html: str, base_url: str) -> dict[str, list[dict[str, Any]]
             "titulo": titulo,
             "url": url_ficha,
             "caratula": caratula,
+            **media,
             "sinopsis": sinopsis,
             **meta,
             "horarios": horarios,
