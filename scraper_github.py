@@ -46,6 +46,17 @@ def main() -> None:
     h3_list = [h.get_text(strip=True) for h in soup.find_all("h3")]
     print("H3 encontrados en cartelera:", h3_list[:15])
 
+
+    from bs4 import BeautifulSoup
+    soup_dbg = BeautifulSoup(html, "html.parser")
+    h3_doom = soup_dbg.find("h3", string=lambda t: t and "Doomsday" in t)
+    if h3_doom:
+        # Sube 4 niveles para ver carátula, sinopsis, horarios y formatos juntos
+        bloque = h3_doom.parent.parent.parent.parent
+        print("=== HTML COMPLETO FICHA ===")
+        print(bloque.prettify()[:6000])
+
+
     resultado = scrape_cartelera(html, final_url)
 
     Path("cartelera_filmax.json").write_text(
