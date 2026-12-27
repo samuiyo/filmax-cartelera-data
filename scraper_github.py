@@ -27,8 +27,8 @@ def fetch_cartelera_firefox() -> tuple[str, str]:
             page.wait_for_selector("h3", timeout=25000)
             page.wait_for_timeout(1500)
 
-            # 2) Hace clic directamente en el enlace "Cartelera" del menú
-            page.locator("a", has_text="Cartelera").first.click()
+            # 2) Hace clic en "Cartelera" ignorando el modal de cookies (#a1-pop-consent)
+            page.locator('a[href="/cartelera"]').first.click(force=True)
             page.wait_for_load_state("domcontentloaded")
             page.wait_for_timeout(2000)
 
