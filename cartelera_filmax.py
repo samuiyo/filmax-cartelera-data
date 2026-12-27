@@ -1,23 +1,19 @@
 #!/usr/bin/env python3
-"""Scraper de una sola petición para https://cinesfilmax.com."""
+"""Parser exacto para la estructura de https://cinesfilmax.com/cartelera."""
 
 from __future__ import annotations
 
-import argparse
 from collections import defaultdict
 from datetime import datetime
 import json
 from pathlib import Path
 import re
-import ssl
 from typing import Any
 from urllib.parse import urljoin
 
 from bs4 import BeautifulSoup, Tag
-import requests
-from requests.adapters import HTTPAdapter
 
-CARTELERA_URL = "https://cinesfilmax.com"
+CARTELERA_URL = "https://www.cinesfilmax.com/cartelera"
 
 SPANISH_MONTHS = {
     "enero": 1, "febrero": 2, "marzo": 3, "abril": 4,
@@ -26,15 +22,7 @@ SPANISH_MONTHS = {
     "noviembre": 11, "diciembre": 12,
 }
 
-class BrowserTLSAdapter(HTTPAdapter):
-    """Fuerza cifrados TLS de navegador usando solo librerías nativas de Python."""
-
-    def init_poolmanager(self, *args, **kwargs):
-        ctx = ssl.create_default_context(ssl.Purpose.SERVER_AUTH)
-        ctx.set_ciphers("ECDHE+AESGCM:ECDHE+CHACHA20:DHE+AESGCM:DHE+CHACHA20:!aNULL:!MD5:!DSS")
-        ctx.minimum_version = ssl.TLSVersion.TLSv1_2
-        kwargs["ssl_context"] = ctx
-        return super().init_poolmanager(*args, **kwargs)
+KNOWN_FORMATS = ("4DX 3D", "4DX", "SCREENX", "VOSE", "VOSI", "DIGITAL", "3D", "BALLET")
 
 def clean_text(value: str | None) -> str:
     if not value:
@@ -64,14 +52,14 @@ def parse_date_to_iso(raw: str) -> str | None:
         if month:
             now = datetime.now()
             year = int(es_match.group(3)) if es_match.group(3) else now.year
-            if not es_match.group(3) and (month, day) < (now.month - 1, 1):
+            # Si estamos en diciembre y el pase es de enero/febrero/marzo, suma 1 año
+            if not es_match.group(3) and now.month >= 10 and month <= 4:
                 year += 1
             return f"{year:04d}-{month:02d}-{day:02d}"
 
     return None
 
 def parse_metadata_block(text: str) -> dict[str, Any]:
-    """Extrae ESTRENO, AÑO, DURACIÓN, DIRECCIÓN, GÉNERO y REPARTO del texto de la ficha."""
     patterns = {
         "fecha_estreno": r"ESTRENO\s+(.+?)(?=\s+(?:AÑO|DURACIÓN|DIRECCIÓN|MÚSICA|LIBRETO|GÉNERO|REPARTO|Valorar|$))",
         "anio": r"AÑO\s+(\d{4})",
@@ -90,40 +78,81 @@ def parse_metadata_block(text: str) -> dict[str, Any]:
     meta["actores"] = split_people(meta["actores"])
     return meta
 
+def extract_version_from_text(txt: str, card: Tag) -> str:
+    upper = txt.upper()
+    for fmt in KNOWN_FORMATS:
+        if re.search(rf"\b{re.escape(fmt)}\b", upper):
+            return fmt
+    # Si solo hay una categoría/versión disponible en esa película, la hereda
+    filter_btns = [
+        clean_text(b.get_text(" ")).upper()
+        for b in card.find_all(["button", "label", "span", "a"])
+        if clean_text(b.get_text(" ")).upper() in KNOWN_FORMATS
+    ]
+    unique_btns = list(dict.fromkeys(filter_btns))
+    if len(unique_btns) == 1:
+        return unique_btns[0]
+    return ""
+
 def parse_card_showtimes(card: Tag) -> dict[str, list[dict[str, str]]]:
-    """Extrae los horarios agrupados por fecha dentro de la tarjeta de una película."""
     grouped: dict[str, list[dict[str, str]]] = defaultdict(list)
-    seen: set[tuple[str, str, str]] = set()
+    seen: set[tuple[str, str, str, str]] = set()
     current_date: str | None = None
 
-    for el in card.find_all(["h5", "h6", "dt", "dd", "li", "tr", "div", "span", "p", "button", "a"]):
-        if el.find(["h3", "h4"]):
-            continue
-        txt = clean_text(el.get_text(" "))
-        if not txt or len(txt) > 140:
-            continue
-
-        maybe_date = parse_date_to_iso(txt)
-        if maybe_date and not re.search(r"\b([01]?\d|2[0-3]):[0-5]\d\b", txt):
-            current_date = maybe_date
+    # Recorre en orden todos los elementos de texto/sesión dentro de la tarjeta
+    for el in card.find_all(["dt", "dd", "th", "td", "li", "p", "div", "span", "a", "button"]):
+        # Ignora contenedores grandes que agrupan múltiples días o toda la ficha
+        if el.find(["h3", "h4", "table", "ol", "ul"]):
             continue
 
-        if current_date:
-            hours = re.findall(r"\b([01]?\d|2[0-3]):([0-5]\d)\b", txt)
+        # Combina texto visible + aria-label/title (donde Filmax pone "AGOTADAS, fecha, 4DX, Título")
+        visible = clean_text(el.get_text(" "))
+        aria = clean_text(el.get("aria-label") or el.get("title") or "")
+        combined = f"{visible} {aria}".strip()
+        if not combined or len(visible) > 120:
+            continue
+
+        # Comprueba si el elemento es un encabezado de fecha (sin hora suelta)
+        has_time = re.search(r"\b([01]?\d|2[0-3]):[0-5]\d\b", visible)
+        if not has_time:
+            maybe_date = parse_date_to_iso(visible)
+            if maybe_date:
+                current_date = maybe_date
+                continue
+
+        # Si tenemos fecha activa y este elemento contiene una hora de pase
+        if current_date and has_time:
+            hours = re.findall(r"\b([01]?\d|2[0-3]):([0-5]\d)\b", visible)
             if len(hours) == 1:
                 hh, mm = hours[0]
                 hour_str = f"{int(hh):02d}:{mm}"
-                agotadas = "AGOTADAS" in txt.upper()
-                detail = "AGOTADAS" if agotadas else ""
-                key = (current_date, hour_str, detail)
+                agotadas = "AGOTADAS" in combined.upper()
+                version = extract_version_from_text(combined, card)
+                key = (current_date, hour_str, version, str(agotadas))
                 if key not in seen:
                     seen.add(key)
-                    item: dict[str, str] = {"hora": hour_str}
-                    if detail:
-                        item["estado"] = detail
-                    grouped[current_date].append(item)
+                    session_obj: dict[str, str] = {"hora": hour_str}
+                    if version:
+                        session_obj["version"] = version
+                    if agotadas:
+                        session_obj["estado"] = "AGOTADAS"
+                    grouped[current_date].append(session_obj)
 
     return {d: grouped[d] for d in sorted(grouped.keys())}
+
+def extract_sinopsis(card: Tag, h3: Tag) -> str:
+    """Recoge todo el texto descriptivo situado entre el <h3> y el <h4> ('Comprar entradas')."""
+    parts: list[str] = []
+    h4 = card.find("h4")
+    for el in h3.find_all_next(["p", "div"]):
+        if h4 and el in h4.find_all_next():
+            break
+        if el == h4 or el.find(["h3", "h4", "img", "table", "ol", "ul"]):
+            continue
+        txt = clean_text(el.get_text(" "))
+        if txt and txt not in parts and not txt.startswith(("ESTRENO", "NO HAY ENTRADAS")):
+            parts.append(txt)
+    return " ".join(parts)
 
 def scrape_cartelera(html: str, base_url: str) -> dict[str, list[dict[str, Any]]]:
     soup = BeautifulSoup(html, "html.parser")
@@ -138,15 +167,13 @@ def scrape_cartelera(html: str, base_url: str) -> dict[str, list[dict[str, Any]]
         if titulo in seen_titles:
             continue
 
-        # Sube hasta 5 niveles desde el <h3> buscando el contenedor de la ficha completa
+        # Sube hasta encontrar el <li> o contenedor de tarjeta que incluye tanto la <img> como "ESTRENO"
         card = None
         curr = h3.parent
-        for _ in range(5):
+        for _ in range(7):
             if not curr or curr.name in ("body", "main", "section"):
                 break
-            txt = curr.get_text(" ")
-            # Si este bloque contiene los metadatos de la película pero NO otras películas (solo un h3)
-            if ("ESTRENO" in txt or "DURACIÓN" in txt or "Comprar entradas" in txt) and len(curr.find_all("h3")) == 1:
+            if len(curr.find_all("h3")) == 1 and "ESTRENO" in curr.get_text(" ") and curr.find("img"):
                 card = curr
                 break
             curr = curr.parent
@@ -164,19 +191,10 @@ def scrape_cartelera(html: str, base_url: str) -> dict[str, list[dict[str, Any]]
                 caratula = urljoin(base_url, src)
 
         info_link = card.find("a", string=re.compile(r"Más información", re.I))
-        if not info_link:
-            info_link = card.find("a", href=True)
         url_ficha = urljoin(base_url, info_link["href"]) if info_link and info_link.get("href") else base_url
 
-        sinopsis_parts: list[str] = []
-        for p in card.find_all("p"):
-            p_txt = clean_text(p.get_text(" "))
-            if p_txt and not p_txt.startswith(("ESTRENO", "NO HAY ENTRADAS", "Comprar entradas")):
-                sinopsis_parts.append(p_txt)
-        sinopsis = " ".join(sinopsis_parts)
-
-        full_text = clean_text(card.get_text(" "))
-        meta = parse_metadata_block(full_text)
+        sinopsis = extract_sinopsis(card, h3)
+        meta = parse_metadata_block(clean_text(card.get_text(" ")))
         horarios = parse_card_showtimes(card)
 
         item = {
@@ -197,38 +215,3 @@ def scrape_cartelera(html: str, base_url: str) -> dict[str, list[dict[str, Any]]
         "en_cartelera": en_cartelera,
         "proximos_estrenos": proximos_estrenos,
     }
-
-def main() -> None:
-    parser = argparse.ArgumentParser(description="Extrae cartelera y próximos estrenos en una sola petición")
-    parser.add_argument("--url", default=CARTELERA_URL, help="URL de cartelera")
-    parser.add_argument("--output", default="cartelera_filmax.json", help="Archivo JSON de salida")
-    args = parser.parse_args()
-
-    session = requests.Session()
-    session.mount("https://", BrowserTLSAdapter())
-    session.headers.update({
-        "User-Agent": (
-            "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
-            "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-        ),
-        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
-        "Accept-Language": "es-ES,es;q=0.9",
-        "Referer": "https://google.es",
-    })
-
-    session.get("https://cinesfilmax.com", timeout=20)
-    session.headers.update({"Referer": "https://cinesfilmax.com"})
-    resp = session.get(args.url, timeout=20)
-    resp.raise_for_status()
-
-    resultado = scrape_cartelera(resp.text, resp.url)
-    out_path = Path(args.output)
-    out_path.write_text(json.dumps(resultado, ensure_ascii=False, indent=2), encoding="utf-8")
-
-    print(
-        f"Guardadas {len(resultado['en_cartelera'])} películas en cartelera "
-        f"y {len(resultado['proximos_estrenos'])} próximos estrenos en {out_path}"
-    )
-
-if __name__ == "__main__":
-    main()
