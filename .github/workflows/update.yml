@@ -36,7 +36,7 @@ jobs:
         run: |
           git config --local user.email "github-actions[bot]@https://github.com"
           git config --local user.name "github-actions[bot]"
-          git add cartelera_filmax.json
+          git add cartelera_filmax.json debug_cartelera.html
           if git diff --staged --quiet; then
             echo "Sin cambios en la cartelera."
           else
