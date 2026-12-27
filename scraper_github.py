@@ -70,9 +70,6 @@ def main() -> None:
     if not html:
         raise RuntimeError("Ninguna estrategia logró descargar la cartelera desde GitHub Actions.")
 
-    # Guarda el HTML crudo descargado para inspeccionar su estructura real
-    Path("debug_cartelera.html").write_text(resp.text, encoding="utf-8")
-
     resultado = scrape_cartelera(html, CARTELERA_URL)
     Path("cartelera_filmax.json").write_text(
         json.dumps(resultado, ensure_ascii=False, indent=2),
