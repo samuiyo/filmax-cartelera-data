@@ -1,11 +1,11 @@
 import json
 from pathlib import Path
 from playwright.sync_api import sync_playwright
-from playwright_stealth import stealth_sync
+from playwright_stealth import Stealth
 from cartelera_filmax import scrape_cartelera, CARTELERA_URL
 
 def try_firefox(p, url: str) -> str:
-    print("Intentando con Firefox (TLS NSS)...")
+    print("Intentando con Firefox (TLS NSS + HTTP/1.1)...")
     browser = p.firefox.launch(
         headless=True,
         firefox_user_prefs={
@@ -47,7 +47,7 @@ def try_chromium_http1(p, url: str) -> str:
             locale="es-ES",
         )
         page = context.new_page()
-        stealth_sync(page)
+        Stealth().apply_stealth_sync(page)
         page.goto(url, wait_until="domcontentloaded", timeout=45000)
         page.wait_for_selector("h3", timeout=25000)
         page.wait_for_timeout(1500)
