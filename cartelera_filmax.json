@@ -4,6 +4,9 @@
       "titulo": "Vengadores: Doomsday",
       "url": "https://cinesfilmax.com/cartelera",
       "caratula": "https://cms.elqueque.com/store/filmax/doomsday-4dx-668x1000.webp",
+      "imdb_id": "",
+      "trailer": "",
+      "fanart": "",
       "sinopsis": "Héroes legendarios de tres universos diferentes se ven arrastrados a un enfrentamiento inevitable y deben hacer frente a una amenaza existencial sin precedentes que pondrá a prueba todo lo que conocen.",
       "fecha_estreno": "2026-12-17",
       "anio": "2026",
@@ -27,14 +30,6 @@
       ],
       "horarios": {
         "2026-12-27": [
-          {
-            "hora": "21:00",
-            "version": "SCREENX"
-          },
-          {
-            "hora": "21:15",
-            "version": "DIGITAL"
-          },
           {
             "hora": "22:15",
             "version": "4DX 3D"
@@ -252,6 +247,9 @@
       "titulo": "Jumanji: Mundo abierto",
       "url": "https://cinesfilmax.com/cartelera",
       "caratula": "https://cms.elqueque.com/store/filmax/jumanji-668x1000.webp",
+      "imdb_id": "",
+      "trailer": "",
+      "fanart": "",
       "sinopsis": "Un grupo atrapado en el videojuego Jumanji debe atravesar selvas y desiertos llenos de monstruos mortales. El caos invade el mundo real con desastres naturales, mientras los protagonistas enfrentan nuevas versiones de sus avatares.",
       "fecha_estreno": "2026-12-25",
       "anio": "2026",
@@ -272,20 +270,8 @@
       "horarios": {
         "2026-12-27": [
           {
-            "hora": "19:30",
-            "version": "DIGITAL"
-          },
-          {
-            "hora": "20:30",
-            "version": "DIGITAL"
-          },
-          {
             "hora": "21:45",
             "version": "DIGITAL"
-          },
-          {
-            "hora": "22:45",
-            "version": "4DX"
           }
         ],
         "2026-12-28": [
@@ -304,10 +290,6 @@
           {
             "hora": "18:15",
             "version": "SCREENX"
-          },
-          {
-            "hora": "19:15",
-            "version": "4DX"
           },
           {
             "hora": "19:30",
@@ -446,6 +428,9 @@
       "titulo": "Dune: Parte Tres",
       "url": "https://cinesfilmax.com/cartelera",
       "caratula": "https://www.bizcochito.es/img/tt31378509-es-mob.webp",
+      "imdb_id": "tt31378509",
+      "trailer": "https://bizcochito.estt31378509.mp4",
+      "fanart": "https://bizcochito.estt31378509.webp",
       "sinopsis": "Diecisiete años después de su ascenso al trono, Paul Atreides reina como el Mesías desde Arrakis mientras la yihad librada en su nombre ha segado miles de millones de vidas. Atormentado por visiones de una extinción inevitable, debe enfrentar una conspiración mortal orquestada por las Bene Gesserit, los Tleilaxu y la Cofradía Espacial. Mientras Chani lidia con el rechazo a un imperio que no reconoce, el regreso de un espectro del pasado amenaza con desestabilizarlo todo. El Camino Dorado exige ahora un sacrificio final: su humanidad o el caos absoluto. La arena ya no promete redención, solo el peso de profecías quebradas.",
       "fecha_estreno": "2026-12-18",
       "anio": "2026",
@@ -466,14 +451,6 @@
       ],
       "horarios": {
         "2026-12-27": [
-          {
-            "hora": "19:25",
-            "version": "DIGITAL"
-          },
-          {
-            "hora": "20:00",
-            "version": "4DX"
-          },
           {
             "hora": "22:00",
             "version": "4DX"
@@ -581,6 +558,9 @@
       "titulo": "Polar express",
       "url": "https://cinesfilmax.com/cartelera",
       "caratula": "https://cms.elqueque.com/store/filmax/posterpolar2.webp",
+      "imdb_id": "",
+      "trailer": "",
+      "fanart": "",
       "sinopsis": "EVENTO ESPECIAL Por primera vez podrás sentir la película POLAR EXPRESS en 4DX 3D con butacas en movimiento, efectos de nieve, agua, luz, olores, aire, calor… ¡Será como estar dentro del tren! No pierdas esta oportunidad única para disfrutar de la experiencia con toda la familia. Viaja al polo norte en el Polar Express sólo en los Cines Filmax Granvia. Con tu entrada tendrás de regalo el billete de tren como el que aparece en la película. ¡¡¡Al finalizar la película tendrás un suculento chocolate caliente para quitarte el frio de la nieve!!! ESPECIAL NOCHEBUENA Disfruta de la película y hazte una foto con nuestro PAPA NOEL, y alguna sorpresa mas....te esperamos Sinopsis de la película: La noche de Nochebuena es mágica. Los niños desean conocer a Santa Claus y viajar al Polo Norte. En 'Polar Express' la ficción va más allá de la realidad. Es una Nochebuena especial y un niño espera, impaciente, que Santa Claus entre por su ventana. No será él el que lo visite, sino el Polar Express… EVENTO ESPECIAL Por primera vez podrás sentir la película POLAR EXPRESS en 4DX 3D con butacas en movimiento, efectos de nieve, agua, luz, olores, aire, calor… ¡Será como estar dentro del tren! No pierdas esta oportunidad única para disfrutar de la experiencia con toda la familia. Viaja al polo norte en el Polar Express sólo en los Cines Filmax Granvia. Con tu entrada tendrás de regalo el billete de tren como el que aparece en la película. ¡¡¡Al finalizar la película tendrás un suculento chocolate caliente para quitarte el frio de la nieve!!! ESPECIAL NOCHEBUENA Disfruta de la película y hazte una foto con nuestro PAPA NOEL, y alguna sorpresa mas....te esperamos Sinopsis de la película: La noche de Nochebuena es mágica. Los niños desean conocer a Santa Claus y viajar al Polo Norte. En 'Polar Express' la ficción va más allá de la realidad. Es una Nochebuena especial y un niño espera, impaciente, que Santa Claus entre por su ventana. No será él el que lo visite, sino el Polar Express…",
       "fecha_estreno": "2026-11-20",
       "anio": "2004",
@@ -713,6 +693,9 @@
       "titulo": "King",
       "url": "https://cinesfilmax.com/cartelera",
       "caratula": "https://www.bizcochito.es/img/tt28228084-es-pos.webp",
+      "imdb_id": "tt28228084",
+      "trailer": "https://bizcochito.estt28228084.mp4",
+      "fanart": "https://bizcochito.estt28228084.webp",
       "sinopsis": "SESIONES ESPECIALES EN 4DX, CONSULTA CARTELERA Sinopsis Una nueva experiencia de Shah Rukh Khan. Un mentor y su aprendiz emprenden un peligroso viaje que pondrá a prueba sus límites. Frente a adversidades extremas y entornos implacables, tendrán que luchar por sobrevivir contra todo pronóstico. SESIONES ESPECIALES EN 4DX, CONSULTA CARTELERA Sinopsis Una nueva experiencia de Shah Rukh Khan. Un mentor y su aprendiz emprenden un peligroso viaje que pondrá a prueba sus límites. Frente a adversidades extremas y entornos implacables, tendrán que luchar por sobrevivir contra todo pronóstico.",
       "fecha_estreno": "2026-12-24",
       "anio": "2026",
@@ -817,6 +800,9 @@
       "titulo": "Desmadre en la granja",
       "url": "https://cinesfilmax.com/cartelera",
       "caratula": "https://www.bizcochito.es/img/tt2467700-es-mob.webp",
+      "imdb_id": "tt2467700",
+      "trailer": "https://bizcochito.estt2467700.mp4",
+      "fanart": "https://bizcochito.estt2467700.webp",
       "sinopsis": "Alegoría de la Revolución Rusa con animales rebelándose contra granjero buscando libertad. Su revuelta es socavada internamente sin que los animales lo sepan.",
       "fecha_estreno": "2026-12-18",
       "anio": "2025",
@@ -863,6 +849,9 @@
       "titulo": "Hechizo: Bienvenidos a Hexe",
       "url": "https://cinesfilmax.com/cartelera",
       "caratula": "https://www.bizcochito.es/img/tt38077943-es-mob.webp",
+      "imdb_id": "tt38077943",
+      "trailer": "https://bizcochito.estt38077943.mp4",
+      "fanart": "https://bizcochito.estt38077943.webp",
       "sinopsis": "Una adolescente tímida y su madre, una mujer muy controladora, descubren que sus peculiaridades podrían ser poderes mágicos, transformando sus vidas y revelando un reino mágico oculto.",
       "fecha_estreno": "2026-11-27",
       "anio": "2026",
@@ -882,12 +871,6 @@
         "Stephen Fry"
       ],
       "horarios": {
-        "2026-12-27": [
-          {
-            "hora": "19:30",
-            "version": "DIGITAL"
-          }
-        ],
         "2026-12-28": [
           {
             "hora": "12:30",
@@ -950,6 +933,9 @@
       "titulo": "Ahora los suegros son ellos",
       "url": "https://cinesfilmax.com/cartelera",
       "caratula": "https://www.bizcochito.es/img/tt34966140-es-mob.webp",
+      "imdb_id": "tt34966140",
+      "trailer": "https://bizcochito.estt34966140.mp4",
+      "fanart": "https://bizcochito.estt34966140.webp",
       "sinopsis": "Henry Focker, hijo de Greg y Pam, enfrenta caos familiar al decidir casarse con una mujer obstinada que parece ser su total opuesto.",
       "fecha_estreno": "2026-11-27",
       "anio": "2026",
@@ -991,6 +977,9 @@
       "titulo": "Los juegos del hambre: Amanecer en la cosecha",
       "url": "https://cinesfilmax.com/cartelera",
       "caratula": "https://www.bizcochito.es/img/tt32558705-es-mob.webp",
+      "imdb_id": "tt32558705",
+      "trailer": "https://bizcochito.estt32558705.mp4",
+      "fanart": "https://bizcochito.estt32558705.webp",
       "sinopsis": "Explora Panem 24 años antes de la saga de Katniss, comenzando en la mañana de la siega de los 50º Juegos del Hambre, donde participa un joven Haymitch Abernathy.",
       "fecha_estreno": "2026-11-20",
       "anio": "2026",
@@ -1008,12 +997,6 @@
         "Whitney Peak"
       ],
       "horarios": {
-        "2026-12-27": [
-          {
-            "hora": "20:00",
-            "version": "DIGITAL"
-          }
-        ],
         "2026-12-28": [
           {
             "hora": "20:00",
@@ -1052,6 +1035,9 @@
       "titulo": "Superthings: La película",
       "url": "https://cinesfilmax.com/cartelera",
       "caratula": "https://www.bizcochito.es/img/tt43600835-es-mob.webp",
+      "imdb_id": "tt43600835",
+      "trailer": "https://bizcochito.estt43600835.mp4",
+      "fanart": "https://bizcochito.estt43600835.webp",
       "sinopsis": "Mía, Kai y Finn, tres amigos de sexto de primaria, descubren por accidente un fragmento de Kazoom que fusiona Normalópolis, su gris y ordenada ciudad, con Kaboom City, el disparatado universo de los Superthings, donde los objetos cotidianos han cobrado vida convertidos en superhéroes y villanos. De la noche a la mañana, su mundo se llena de poderes, rivalidades imposibles y aventuras fuera de control. Convertidos en los Kazoom Kids, deberán enfrentarse a Mr. King, un villano decidido a hacerse con el poder del Kazoom. Para detenerlo, tendrán que confiar en su amistad, su ingenio y su valentía… y descubrir que, juntos, son mucho más fuertes.",
       "fecha_estreno": "2026-10-22",
       "anio": "2026",
@@ -1096,6 +1082,9 @@
       "titulo": "La bola negra",
       "url": "https://cinesfilmax.com/cartelera",
       "caratula": "https://www.bizcochito.es/img/tt35511966-es-mob.webp",
+      "imdb_id": "tt35511966",
+      "trailer": "https://bizcochito.estt35511966.mp4",
+      "fanart": "https://bizcochito.estt35511966.webp",
       "sinopsis": "Las vidas interconectadas de tres hombres en tres épocas distintas. Tres existencias íntimamente ligadas por la sexualidad y el deseo, el dolor y la herencia; y una de las últimas obras, inacabada, de Federico García Lorca.",
       "fecha_estreno": "2026-09-25",
       "anio": "2026",
@@ -1130,6 +1119,9 @@
       "titulo": "Sucederá esta noche",
       "url": "https://cinesfilmax.com/cartelera",
       "caratula": "https://www.bizcochito.es/img/tt37341481-es-mob.webp",
+      "imdb_id": "tt37341481",
+      "trailer": "https://bizcochito.estt37341481.mp4",
+      "fanart": "https://bizcochito.estt37341481.webp",
       "sinopsis": "Matteo (Louis Garrel) juega un partido de tenis cuando una mujer vestida de novia irrumpe en la pista. Es Greta (Jasmine Trinca). Ella se quita los zapatos, coge una raqueta y le propone jugar. Durante siete años, Matteo no dejará de pensar en esa mujer. Mientras ambos recorren sus caminos y vidas paralelas, el destino parece empeñado en no reunirles de nuevo. Pero un día se encuentran de nuevo y quizás, ahora sí, ha llegado su momento. ¿Sucederá esta noche?",
       "fecha_estreno": "2026-12-25",
       "anio": "2026",
@@ -1178,6 +1170,9 @@
       "titulo": "Año cero: El nacimiento de Cristo",
       "url": "https://cinesfilmax.com/cartelera",
       "caratula": "https://www.bizcochito.es/img/tt34491649-es-mob.webp",
+      "imdb_id": "tt34491649",
+      "trailer": "https://bizcochito.estt34491649.mp4",
+      "fanart": "https://bizcochito.estt34491649.webp",
       "sinopsis": "Una estrella se alza sobre Belén y unos sabios llegados de Oriente preguntan por el rey recién nacido. Alarmado, Herodes está dispuesto a todo para conservar su trono. Su temor desata la persecución de los inocentes, y María deberá proteger al niño que las profecías anunciaban.",
       "fecha_estreno": "2026-12-25",
       "anio": "2026",
@@ -1248,6 +1243,9 @@
       "titulo": "Puedes verlo todo",
       "url": "https://cinesfilmax.com/cartelera",
       "caratula": "https://www.bizcochito.es/img/tt45368240-es-mob.webp",
+      "imdb_id": "tt45368240",
+      "trailer": "https://bizcochito.estt45368240.mp4",
+      "fanart": "https://bizcochito.estt45368240.webp",
       "sinopsis": "Treinta y cuatro días antes de ser enviada a prisión, la infame fundadora de Silicon Valley, Elizabeth Holmes, invita a un escéptico equipo de filmación a documentar cada uno de sus movimientos. Lo que comienza como un retrato íntimo de una enigmática delincuente se convierte en un viaje alucinante de tres años hacia el abismo.",
       "fecha_estreno": "2026-12-25",
       "anio": "2026",
@@ -1295,6 +1293,9 @@
       "titulo": "BTS World Tour 'arirang' in Jakarta: Live Viewing",
       "url": "https://cinesfilmax.com/cartelera",
       "caratula": "https://www.bizcochito.es/img/tt50488328-es-pos.webp",
+      "imdb_id": "tt50488328",
+      "trailer": "https://bizcochito.estt50488328.mp4",
+      "fanart": "https://bizcochito.estt50488328.webp",
       "sinopsis": "Termina el año con un final espectacular: BTS LIVE en el cine. El viaje que bate récords sigue adelante, ya que la gira de BTS por Asia, que está haciendo historia, llega a la pantalla grande. Únete a BTS en la gran final de fin de año en Yakarta en diciembre y disfruta de las impresionantes presentaciones y la energía electrizante de la gira de estadios de BTS. No te pierdas la oportunidad de ver BTS WORLD TOUR 'ARIRANG' en todo su esplendor en los cines de todo el mundo.",
       "fecha_estreno": "2026-12-29",
       "anio": "2026",
@@ -1323,6 +1324,9 @@
       "titulo": "Licántropo",
       "url": "https://cinesfilmax.com/cartelera",
       "caratula": "https://www.bizcochito.es/img/tt35514120-es-mob.webp",
+      "imdb_id": "tt35514120",
+      "trailer": "https://bizcochito.estt35514120.mp4",
+      "fanart": "https://bizcochito.estt35514120.webp",
       "sinopsis": "En la Inglaterra medieval, una misteriosa criatura acecha entre la niebla, convirtiendo las leyendas locales en una aterradora realidad mientras los aldeanos se enfrentan a una antigua amenaza sobrenatural.",
       "fecha_estreno": "2027-01-08",
       "anio": "2026",
@@ -1396,6 +1400,9 @@
       "titulo": "La Bayadère. Ballet Ópera de París 26/27",
       "url": "https://cinesfilmax.com/cartelera",
       "caratula": "https://www.bizcochito.es/img/tt112493-es-pos.webp",
+      "imdb_id": "",
+      "trailer": "",
+      "fanart": "",
       "sinopsis": "\"La Bayadera\" narra el trágico amor entre Nikiya, bailarina de un templo hindú, y el noble guerrero Solor. Obligado a desposar a la princesa Gamzatti, Solor traiciona a Nikiya, provocando su fatal asesinato. Desolado, viaja al místico \"Reino de las Sombras\", donde sus dos almas se reúnen en la eternidad.",
       "fecha_estreno": "2027-01-31",
       "anio": "2026",
@@ -1428,6 +1435,9 @@
       "titulo": "EPiC: Elvis Presley in Concert",
       "url": "https://cinesfilmax.com/cartelera",
       "caratula": "https://www.bizcochito.es/img/tt35003538-es-mob.webp",
+      "imdb_id": "tt35003538",
+      "trailer": "https://bizcochito.estt35003538.mp4",
+      "fanart": "https://bizcochito.estt35003538.webp",
       "sinopsis": "Esto es más que una película y un concierto. Es EPiC: Elvis Presley in Concert. Del visionario director Baz Luhrmann llega el evento cinematográfico definitivo para los amantes de la música: EPiC: Elvis Presley in Concert. Olvida todo lo que has visto hasta ahora; esto no es una película biográfica con actores, es Elvis Presley en estado puro. A través de grabaciones perdidas de los años 70, archivos personales de Graceland nunca antes vistos y material restaurado de sus legendarias residencias en Las Vegas y de gira, vivirás la experiencia de estar en primera fila en sus conciertos más icónicos. Pero EPiC va más allá: por primera vez, la historia es narrada por el propio Elvis, gracias a grabaciones de audio privadas recientemente descubiertas. Baz Luhrmann, director de ELVIS (2022), junto a su colaborador de muchos años y editor Jonathan Redmond, ha creado una celebración absolutamente sublime de Elvis en la etapa final de su carrera, a partir de más de 60 horas de grabaciones de conciertos. Sin entrevistas externas, sin interrupciones. Solo la energía y la voz que cambió el mundo. Una inmersión total en el hombre detrás del mito. Presentación de la película a cargo de Javier Valenzuela, socio de Club Elvis y gran conocedor de la obra del Rey. solo el viernes 27 en el pase de las 20:30 Esto es más que una película y un concierto. Es EPiC: Elvis Presley in Concert. Del visionario director Baz Luhrmann llega el evento cinematográfico definitivo para los amantes de la música: EPiC: Elvis Presley in Concert. Olvida todo lo que has visto hasta ahora; esto no es una película biográfica con actores, es Elvis Presley en estado puro. A través de grabaciones perdidas de los años 70, archivos personales de Graceland nunca antes vistos y material restaurado de sus legendarias residencias en Las Vegas y de gira, vivirás la experiencia de estar en primera fila en sus conciertos más icónicos. Pero EPiC va más allá: por primera vez, la historia es narrada por el propio Elvis, gracias a grabaciones de audio privadas recientemente descubiertas. Baz Luhrmann, director de ELVIS (2022), junto a su colaborador de muchos años y editor Jonathan Redmond, ha creado una celebración absolutamente sublime de Elvis en la etapa final de su carrera, a partir de más de 60 horas de grabaciones de conciertos. Sin entrevistas externas, sin interrupciones. Solo la energía y la voz que cambió el mundo. Una inmersión total en el hombre detrás del mito. Presentación de la película a cargo de Javier Valenzuela, socio de Club Elvis y gran conocedor de la obra del Rey. solo el viernes 27 en el pase de las 20:30",
       "fecha_estreno": "2027-02-19",
       "anio": "2025",
@@ -1452,6 +1462,9 @@
       "titulo": "Notre-Dame de París. Ballet Ópera de París 26/27",
       "url": "https://cinesfilmax.com/cartelera",
       "caratula": "https://www.bizcochito.es/img/tt112494-es-pos.webp",
+      "imdb_id": "",
+      "trailer": "",
+      "fanart": "",
       "sinopsis": "",
       "fecha_estreno": "2027-03-14",
       "anio": "2026",
@@ -1485,6 +1498,9 @@
       "titulo": "Talento para matar",
       "url": "https://cinesfilmax.com/cartelera",
       "caratula": "https://www.bizcochito.es/img/tt14129116-es-mob.webp",
+      "imdb_id": "tt14129116",
+      "trailer": "https://bizcochito.estt14129116.mp4",
+      "fanart": "https://bizcochito.estt14129116.webp",
       "sinopsis": "Un misterioso joven procedente de una editorial de Nueva York es enviado a Suiza para convencer a la reconocida escritora Patricia Highsmith de que escriba una última entrega de la saga de Ripley.",
       "fecha_estreno": "2026-12-18",
       "anio": "2026",
@@ -1516,6 +1532,9 @@
       "titulo": "Angry Birds 3: La película",
       "url": "https://cinesfilmax.com/cartelera",
       "caratula": "https://www.bizcochito.es/img/tt32557122-es-mob.webp",
+      "imdb_id": "tt32557122",
+      "trailer": "https://bizcochito.estt32557122.mp4",
+      "fanart": "https://bizcochito.estt32557122.webp",
       "sinopsis": "Únete a Red y Chuck para vivir más aventuras nuevas, divertidas y electrizantes.",
       "fecha_estreno": "2027-01-01",
       "anio": "2026",
@@ -1537,6 +1556,9 @@
       "titulo": "Perfectos conocidos",
       "url": "https://cinesfilmax.com/cartelera",
       "caratula": "https://www.bizcochito.es/img/tt38973665-es-mob.webp",
+      "imdb_id": "tt38973665",
+      "trailer": "https://bizcochito.estt38973665.mp4",
+      "fanart": "https://bizcochito.estt38973665.webp",
       "sinopsis": "Las tres generaciones de la familia de Ana (personaje de Perfectos Desconocidos) se reúnen en un chalet de una isla canaria. Poco después de llegar, quedan aislados por la erupción de un volcán. Mientras la lava se acerca lentamente y esperan el rescate y los nervios están a flor de piel, sus mejores deseos salen a la luz, pero también sus peores secretos y resentimientos. El volcán ha explotado dentro y fuera de la casa. Y lo peor es que, si sobreviven, seguirán siendo irremediablemente una familia.",
       "fecha_estreno": "2027-01-01",
       "anio": "2027",
@@ -1560,6 +1582,9 @@
       "titulo": "Asterix: The Kingdom of Nubia",
       "url": "https://cinesfilmax.com/cartelera",
       "caratula": "https://www.bizcochito.es/img/tt32243339-es-mob.webp",
+      "imdb_id": "tt32243339",
+      "trailer": "https://bizcochito.estt32243339.mp4",
+      "fanart": "https://bizcochito.estt32243339.webp",
       "sinopsis": "Astérix y los habitantes de la aldea se convierten en niños después de que un extraño elixir de la juventud caiga accidentalmente en la poción mágica. Para encontrar el antídoto y salvar la aldea de los ataques romanos, Astérix y Obélix se embarcan en una disparatada aventura al lejano Reino de Nubia.",
       "fecha_estreno": "2027-01-15",
       "anio": "2026",
@@ -1581,6 +1606,9 @@
       "titulo": "The Beekeeper 2",
       "url": "https://cinesfilmax.com/cartelera",
       "caratula": "https://www.bizcochito.es/img/tt35935357-es-mob.webp",
+      "imdb_id": "tt35935357",
+      "trailer": "https://bizcochito.estt35935357.mp4",
+      "fanart": "https://bizcochito.estt35935357.webp",
       "sinopsis": "Ahora un hombre buscado, el ex asesino del gobierno Adam Clay continúa su venganza contra quienes le hicieron daño.",
       "fecha_estreno": "2027-01-15",
       "anio": "2027",
@@ -1602,6 +1630,9 @@
       "titulo": "Yo soy Rocky",
       "url": "https://cinesfilmax.com/cartelera",
       "caratula": "https://www.bizcochito.es/img/tt11995650-es-mob.webp",
+      "imdb_id": "tt11995650",
+      "trailer": "https://bizcochito.estt11995650.mp4",
+      "fanart": "https://bizcochito.estt11995650.webp",
       "sinopsis": "Un actor fracasado escribe la historia definitiva de un perdedor y debe luchar por su oportunidad de interpretar el papel de su vida: Rocky Balboa.",
       "fecha_estreno": "2027-01-22",
       "anio": "2026",
@@ -1624,6 +1655,9 @@
       "titulo": "Ice Age: en ebullición",
       "url": "https://cinesfilmax.com/cartelera",
       "caratula": "https://www.bizcochito.es/img/tt34512981-es-mob.webp",
+      "imdb_id": "tt34512981",
+      "trailer": "https://bizcochito.estt34512981.mp4",
+      "fanart": "https://bizcochito.estt34512981.webp",
       "sinopsis": "Sexta entrega de la saga \"Ice Age\". Contará con la aparición de Baby Scrat, que apareció por primera vez en \"Scrat Tales\".",
       "fecha_estreno": "2027-02-05",
       "anio": "2027",
@@ -1645,6 +1679,9 @@
       "titulo": "Narnia: El sobrino del mago",
       "url": "https://cinesfilmax.com/cartelera",
       "caratula": "https://www.bizcochito.es/img/tt9077514-es-mob.webp",
+      "imdb_id": "tt9077514",
+      "trailer": "https://bizcochito.estt9077514.mp4",
+      "fanart": "https://bizcochito.estt9077514.webp",
       "sinopsis": "Dos niños descubren un bosque repleto de estanques que conducen a otros mundos. Uno de ellos los lleva a una ciudad muerta bajo un sol moribundo, donde despiertan a una reina que había exterminado a toda la población, y terminan trayéndola accidentalmente a Londres.",
       "fecha_estreno": "2027-02-12",
       "anio": "2027",
@@ -1666,6 +1703,9 @@
       "titulo": "Cocomelon: La película",
       "url": "https://cinesfilmax.com/cartelera",
       "caratula": "https://www.bizcochito.es/img/tt31339071-es-mob.webp",
+      "imdb_id": "tt31339071",
+      "trailer": "https://bizcochito.estt31339071.mp4",
+      "fanart": "https://bizcochito.estt31339071.webp",
       "sinopsis": "La película sigue a JJ cuando se embarca en la mayor aventura de su vida, su primer día en preescolar. Pero JJ descubre que su querido osito de peluche Boba ha desaparecido, y él y sus amigos Cody, CeCe y Nina emprenderán una búsqueda que les llevará a un reino mágico gobernado por la princesa Armonía, la creadora de un mundo con una regla: no se canta nunca.",
       "fecha_estreno": "2027-02-19",
       "anio": "2027",
