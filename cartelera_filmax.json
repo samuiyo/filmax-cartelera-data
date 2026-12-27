@@ -1,110 +1,10 @@
 {
   "en_cartelera": [
     {
-      "titulo": "Jumanji: Mundo abierto",
-      "url": "https://filmax.admit-one.eu/?p=tickets&perfCode=224168",
-      "caratula": "",
-      "sinopsis": "",
-      "fecha_estreno": "2026-12-25",
-      "anio": "2026",
-      "duracion": "120 min",
-      "directores": [
-        "Jake Kasdan"
-      ],
-      "genero": "Acción, Aventura, Comedia, Fantasía",
-      "actores": [
-        "Dwayne Johnson",
-        "Burn Gorman",
-        "Brittany O'Grady",
-        "Karen Gillan",
-        "Jack Black",
-        "Kevin Hart",
-        "Awkwafina"
-      ],
-      "horarios": {
-        "2026-12-27": [
-          {
-            "hora": "19:30"
-          },
-          {
-            "hora": "20:30"
-          },
-          {
-            "hora": "21:45"
-          },
-          {
-            "hora": "22:45"
-          },
-          {
-            "hora": "12:00"
-          },
-          {
-            "hora": "12:30"
-          },
-          {
-            "hora": "16:00"
-          },
-          {
-            "hora": "16:30",
-            "estado": "AGOTADAS"
-          }
-        ],
-        "2026-12-28": [
-          {
-            "hora": "18:15"
-          },
-          {
-            "hora": "19:15"
-          },
-          {
-            "hora": "19:30"
-          },
-          {
-            "hora": "20:30"
-          },
-          {
-            "hora": "21:45"
-          },
-          {
-            "hora": "22:45"
-          },
-          {
-            "hora": "12:00"
-          },
-          {
-            "hora": "12:30"
-          },
-          {
-            "hora": "16:00"
-          },
-          {
-            "hora": "16:30"
-          },
-          {
-            "hora": "19:00"
-          },
-          {
-            "hora": "22:00"
-          },
-          {
-            "hora": "16:15"
-          },
-          {
-            "hora": "18:30"
-          },
-          {
-            "hora": "18:45"
-          }
-        ]
-      }
-    }
-  ],
-  "proximos_estrenos": [
-    {
       "titulo": "Vengadores: Doomsday",
-      "url": "https://filmax.admit-one.eu/?p=tickets&perfCode=224074",
-      "caratula": "",
-      "sinopsis": "",
+      "url": "https://cinesfilmax.com/cartelera",
+      "caratula": "https://cms.elqueque.com/store/filmax/doomsday-4dx-668x1000.webp",
+      "sinopsis": "Héroes legendarios de tres universos diferentes se ven arrastrados a un enfrentamiento inevitable y deben hacer frente a una amenaza existencial sin precedentes que pondrá a prueba todo lo que conocen.",
       "fecha_estreno": "2026-12-17",
       "anio": "2026",
       "duracion": "150 min",
@@ -125,13 +25,696 @@
         "Paul Rudd",
         "Wyatt Russell"
       ],
-      "horarios": {}
+      "horarios": {
+        "2026-12-27": [
+          {
+            "hora": "21:00"
+          },
+          {
+            "hora": "21:00",
+            "version": "SCREENX"
+          },
+          {
+            "hora": "21:15"
+          },
+          {
+            "hora": "21:15",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "22:15"
+          },
+          {
+            "hora": "22:15",
+            "version": "4DX 3D"
+          },
+          {
+            "hora": "22:15",
+            "version": "DIGITAL"
+          }
+        ],
+        "2026-12-28": [
+          {
+            "hora": "12:00"
+          },
+          {
+            "hora": "12:00",
+            "version": "4DX 3D"
+          },
+          {
+            "hora": "12:30"
+          },
+          {
+            "hora": "12:30",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "15:45"
+          },
+          {
+            "hora": "15:45",
+            "version": "4DX 3D"
+          },
+          {
+            "hora": "16:30"
+          },
+          {
+            "hora": "16:30",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "17:30"
+          },
+          {
+            "hora": "17:30",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "18:45"
+          },
+          {
+            "hora": "18:45",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "19:00"
+          },
+          {
+            "hora": "19:00",
+            "version": "4DX 3D"
+          },
+          {
+            "hora": "21:00"
+          },
+          {
+            "hora": "21:00",
+            "version": "SCREENX"
+          },
+          {
+            "hora": "21:15"
+          },
+          {
+            "hora": "21:15",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "22:15"
+          },
+          {
+            "hora": "22:15",
+            "version": "4DX 3D"
+          },
+          {
+            "hora": "22:15",
+            "version": "DIGITAL"
+          }
+        ],
+        "2026-12-29": [
+          {
+            "hora": "12:00"
+          },
+          {
+            "hora": "12:00",
+            "version": "4DX 3D"
+          },
+          {
+            "hora": "12:30"
+          },
+          {
+            "hora": "12:30",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "15:45"
+          },
+          {
+            "hora": "15:45",
+            "version": "4DX 3D"
+          },
+          {
+            "hora": "16:30"
+          },
+          {
+            "hora": "16:30",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "17:30"
+          },
+          {
+            "hora": "17:30",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "18:45"
+          },
+          {
+            "hora": "18:45",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "19:00"
+          },
+          {
+            "hora": "19:00",
+            "version": "4DX 3D"
+          },
+          {
+            "hora": "21:15"
+          },
+          {
+            "hora": "21:15",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "21:30"
+          },
+          {
+            "hora": "21:30",
+            "version": "SCREENX"
+          },
+          {
+            "hora": "22:15"
+          },
+          {
+            "hora": "22:15",
+            "version": "4DX 3D"
+          },
+          {
+            "hora": "22:15",
+            "version": "DIGITAL"
+          }
+        ],
+        "2026-12-30": [
+          {
+            "hora": "12:00"
+          },
+          {
+            "hora": "12:00",
+            "version": "4DX 3D"
+          },
+          {
+            "hora": "12:30"
+          },
+          {
+            "hora": "12:30",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "15:45"
+          },
+          {
+            "hora": "15:45",
+            "version": "4DX 3D"
+          },
+          {
+            "hora": "16:30"
+          },
+          {
+            "hora": "16:30",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "17:30"
+          },
+          {
+            "hora": "17:30",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "18:45"
+          },
+          {
+            "hora": "18:45",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "19:00"
+          },
+          {
+            "hora": "19:00",
+            "version": "4DX 3D"
+          },
+          {
+            "hora": "21:00"
+          },
+          {
+            "hora": "21:00",
+            "version": "SCREENX"
+          },
+          {
+            "hora": "21:15"
+          },
+          {
+            "hora": "21:15",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "22:15"
+          },
+          {
+            "hora": "22:15",
+            "version": "4DX 3D"
+          },
+          {
+            "hora": "22:15",
+            "version": "DIGITAL"
+          }
+        ],
+        "2026-12-31": [
+          {
+            "hora": "12:00"
+          },
+          {
+            "hora": "12:00",
+            "version": "4DX 3D"
+          },
+          {
+            "hora": "12:30"
+          },
+          {
+            "hora": "12:30",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "15:45"
+          },
+          {
+            "hora": "15:45",
+            "version": "4DX 3D"
+          },
+          {
+            "hora": "16:30"
+          },
+          {
+            "hora": "16:30",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "18:00"
+          },
+          {
+            "hora": "18:00",
+            "version": "4DX 3D"
+          }
+        ],
+        "2027-01-01": [
+          {
+            "hora": "19:15"
+          },
+          {
+            "hora": "19:15",
+            "version": "4DX 3D"
+          }
+        ],
+        "2027-01-02": [
+          {
+            "hora": "12:00"
+          },
+          {
+            "hora": "12:00",
+            "version": "4DX 3D"
+          },
+          {
+            "hora": "15:45"
+          },
+          {
+            "hora": "15:45",
+            "version": "4DX 3D"
+          },
+          {
+            "hora": "19:00"
+          },
+          {
+            "hora": "19:00",
+            "version": "4DX 3D"
+          },
+          {
+            "hora": "22:15"
+          },
+          {
+            "hora": "22:15",
+            "version": "4DX 3D"
+          }
+        ],
+        "2027-01-03": [
+          {
+            "hora": "12:00"
+          },
+          {
+            "hora": "12:00",
+            "version": "4DX 3D"
+          },
+          {
+            "hora": "15:45"
+          },
+          {
+            "hora": "15:45",
+            "version": "4DX 3D"
+          },
+          {
+            "hora": "19:00"
+          },
+          {
+            "hora": "19:00",
+            "version": "4DX 3D"
+          },
+          {
+            "hora": "22:15"
+          },
+          {
+            "hora": "22:15",
+            "version": "4DX 3D"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "Jumanji: Mundo abierto",
+      "url": "https://cinesfilmax.com/cartelera",
+      "caratula": "https://cms.elqueque.com/store/filmax/jumanji-668x1000.webp",
+      "sinopsis": "Un grupo atrapado en el videojuego Jumanji debe atravesar selvas y desiertos llenos de monstruos mortales. El caos invade el mundo real con desastres naturales, mientras los protagonistas enfrentan nuevas versiones de sus avatares.",
+      "fecha_estreno": "2026-12-25",
+      "anio": "2026",
+      "duracion": "120 min",
+      "directores": [
+        "Jake Kasdan"
+      ],
+      "genero": "Acción, Aventura, Comedia, Fantasía",
+      "actores": [
+        "Dwayne Johnson",
+        "Burn Gorman",
+        "Brittany O'Grady",
+        "Karen Gillan",
+        "Jack Black",
+        "Kevin Hart",
+        "Awkwafina"
+      ],
+      "horarios": {
+        "2026-12-27": [
+          {
+            "hora": "19:15",
+            "version": "4DX",
+            "estado": "AGOTADAS"
+          },
+          {
+            "hora": "19:30"
+          },
+          {
+            "hora": "19:30",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "20:30"
+          },
+          {
+            "hora": "20:30",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "21:45"
+          },
+          {
+            "hora": "21:45",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "22:45"
+          },
+          {
+            "hora": "22:45",
+            "version": "4DX"
+          }
+        ],
+        "2026-12-28": [
+          {
+            "hora": "12:00"
+          },
+          {
+            "hora": "12:00",
+            "version": "4DX"
+          },
+          {
+            "hora": "12:30"
+          },
+          {
+            "hora": "12:30",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "16:00"
+          },
+          {
+            "hora": "16:00",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "16:30",
+            "version": "4DX",
+            "estado": "AGOTADAS"
+          },
+          {
+            "hora": "18:15"
+          },
+          {
+            "hora": "18:15",
+            "version": "SCREENX"
+          },
+          {
+            "hora": "19:15"
+          },
+          {
+            "hora": "19:15",
+            "version": "4DX"
+          },
+          {
+            "hora": "19:30"
+          },
+          {
+            "hora": "19:30",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "20:30"
+          },
+          {
+            "hora": "20:30",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "21:45"
+          },
+          {
+            "hora": "21:45",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "22:45"
+          },
+          {
+            "hora": "22:45",
+            "version": "4DX"
+          }
+        ],
+        "2026-12-29": [
+          {
+            "hora": "12:00"
+          },
+          {
+            "hora": "12:00",
+            "version": "4DX"
+          },
+          {
+            "hora": "12:30"
+          },
+          {
+            "hora": "12:30",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "16:00"
+          },
+          {
+            "hora": "16:00",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "16:30"
+          },
+          {
+            "hora": "16:30",
+            "version": "4DX"
+          },
+          {
+            "hora": "19:00"
+          },
+          {
+            "hora": "19:00",
+            "version": "SCREENX"
+          },
+          {
+            "hora": "19:15"
+          },
+          {
+            "hora": "19:15",
+            "version": "4DX"
+          },
+          {
+            "hora": "19:30"
+          },
+          {
+            "hora": "19:30",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "20:30"
+          },
+          {
+            "hora": "20:30",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "22:00"
+          },
+          {
+            "hora": "22:00",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "22:45"
+          },
+          {
+            "hora": "22:45",
+            "version": "4DX"
+          }
+        ],
+        "2026-12-30": [
+          {
+            "hora": "12:00"
+          },
+          {
+            "hora": "12:00",
+            "version": "4DX"
+          },
+          {
+            "hora": "12:30"
+          },
+          {
+            "hora": "12:30",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "16:00"
+          },
+          {
+            "hora": "16:00",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "16:30"
+          },
+          {
+            "hora": "16:30",
+            "version": "4DX"
+          },
+          {
+            "hora": "18:15"
+          },
+          {
+            "hora": "18:15",
+            "version": "SCREENX"
+          },
+          {
+            "hora": "19:15"
+          },
+          {
+            "hora": "19:15",
+            "version": "4DX"
+          },
+          {
+            "hora": "19:30"
+          },
+          {
+            "hora": "19:30",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "20:30"
+          },
+          {
+            "hora": "20:30",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "21:45"
+          },
+          {
+            "hora": "21:45",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "22:45"
+          },
+          {
+            "hora": "22:45",
+            "version": "4DX"
+          }
+        ],
+        "2026-12-31": [
+          {
+            "hora": "12:00"
+          },
+          {
+            "hora": "12:00",
+            "version": "4DX"
+          },
+          {
+            "hora": "12:30"
+          },
+          {
+            "hora": "12:30",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "16:00"
+          },
+          {
+            "hora": "16:00",
+            "version": "4DX"
+          },
+          {
+            "hora": "16:15"
+          },
+          {
+            "hora": "16:15",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "18:30"
+          },
+          {
+            "hora": "18:30",
+            "version": "SCREENX"
+          },
+          {
+            "hora": "18:45"
+          },
+          {
+            "hora": "18:45",
+            "version": "4DX"
+          },
+          {
+            "hora": "18:45",
+            "version": "DIGITAL"
+          }
+        ]
+      }
     },
     {
       "titulo": "Dune: Parte Tres",
-      "url": "https://filmax.admit-one.eu/?p=tickets&perfCode=224242",
-      "caratula": "",
-      "sinopsis": "",
+      "url": "https://cinesfilmax.com/cartelera",
+      "caratula": "https://www.bizcochito.es/img/tt31378509-es-mob.webp",
+      "sinopsis": "Diecisiete años después de su ascenso al trono, Paul Atreides reina como el Mesías desde Arrakis mientras la yihad librada en su nombre ha segado miles de millones de vidas. Atormentado por visiones de una extinción inevitable, debe enfrentar una conspiración mortal orquestada por las Bene Gesserit, los Tleilaxu y la Cofradía Espacial. Mientras Chani lidia con el rechazo a un imperio que no reconoce, el regreso de un espectro del pasado amenaza con desestabilizarlo todo. El Camino Dorado exige ahora un sacrificio final: su humanidad o el caos absoluto. La arena ya no promete redención, solo el peso de profecías quebradas.",
       "fecha_estreno": "2026-12-18",
       "anio": "2026",
       "duracion": "150 min",
@@ -149,13 +732,187 @@
         "Robert Pattinson",
         "Anya Taylor-Joy"
       ],
-      "horarios": {}
+      "horarios": {
+        "2026-12-27": [
+          {
+            "hora": "19:25"
+          },
+          {
+            "hora": "19:25",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "20:00"
+          },
+          {
+            "hora": "20:00",
+            "version": "4DX"
+          },
+          {
+            "hora": "22:00"
+          },
+          {
+            "hora": "22:00",
+            "version": "4DX"
+          },
+          {
+            "hora": "22:00",
+            "version": "DIGITAL"
+          }
+        ],
+        "2026-12-28": [
+          {
+            "hora": "12:30"
+          },
+          {
+            "hora": "12:30",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "16:30"
+          },
+          {
+            "hora": "16:30",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "19:25"
+          },
+          {
+            "hora": "19:25",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "20:00"
+          },
+          {
+            "hora": "20:00",
+            "version": "4DX"
+          },
+          {
+            "hora": "22:00"
+          },
+          {
+            "hora": "22:00",
+            "version": "4DX"
+          },
+          {
+            "hora": "22:00",
+            "version": "DIGITAL"
+          }
+        ],
+        "2026-12-29": [
+          {
+            "hora": "12:30"
+          },
+          {
+            "hora": "12:30",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "16:30"
+          },
+          {
+            "hora": "16:30",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "19:25"
+          },
+          {
+            "hora": "19:25",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "20:00"
+          },
+          {
+            "hora": "20:00",
+            "version": "4DX"
+          },
+          {
+            "hora": "22:00"
+          },
+          {
+            "hora": "22:00",
+            "version": "4DX"
+          },
+          {
+            "hora": "22:00",
+            "version": "DIGITAL"
+          }
+        ],
+        "2026-12-30": [
+          {
+            "hora": "12:30"
+          },
+          {
+            "hora": "12:30",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "16:30"
+          },
+          {
+            "hora": "16:30",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "19:25"
+          },
+          {
+            "hora": "19:25",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "20:00"
+          },
+          {
+            "hora": "20:00",
+            "version": "4DX"
+          },
+          {
+            "hora": "22:00"
+          },
+          {
+            "hora": "22:00",
+            "version": "4DX"
+          },
+          {
+            "hora": "22:00",
+            "version": "DIGITAL"
+          }
+        ],
+        "2026-12-31": [
+          {
+            "hora": "12:30"
+          },
+          {
+            "hora": "12:30",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "16:00"
+          },
+          {
+            "hora": "16:00",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "18:30"
+          },
+          {
+            "hora": "18:30",
+            "version": "4DX"
+          }
+        ]
+      }
     },
     {
       "titulo": "Polar express",
-      "url": "https://filmax.admit-one.eu/?p=tickets&perfCode=223276",
-      "caratula": "",
-      "sinopsis": "EVENTO ESPECIAL Por primera vez podrás sentir la película POLAR EXPRESS en 4DX 3D con butacas en movimiento, efectos de nieve, agua, luz, olores, aire, calor… ¡Será como estar dentro del tren! No pierdas esta oportunidad única para disfrutar de la experiencia con toda la familia. Viaja al polo norte en el Polar Express sólo en los Cines Filmax Granvia. Con tu entrada tendrás de regalo el billete de tren como el que aparece en la película. ¡¡¡Al finalizar la película tendrás un suculento chocolate caliente para quitarte el frio de la nieve!!! ESPECIAL NOCHEBUENA Disfruta de la película y hazte una foto con nuestro PAPA NOEL, y alguna sorpresa mas....te esperamos Sinopsis de la película: La noche de Nochebuena es mágica. Los niños desean conocer a Santa Claus y viajar al Polo Norte. En 'Polar Express' la ficción va más allá de la realidad. Es una Nochebuena especial y un niño espera, impaciente, que Santa Claus entre por su ventana. No será él el que lo visite, sino el Polar Express…",
+      "url": "https://cinesfilmax.com/cartelera",
+      "caratula": "https://cms.elqueque.com/store/filmax/posterpolar2.webp",
+      "sinopsis": "EVENTO ESPECIAL Por primera vez podrás sentir la película POLAR EXPRESS en 4DX 3D con butacas en movimiento, efectos de nieve, agua, luz, olores, aire, calor… ¡Será como estar dentro del tren! No pierdas esta oportunidad única para disfrutar de la experiencia con toda la familia. Viaja al polo norte en el Polar Express sólo en los Cines Filmax Granvia. Con tu entrada tendrás de regalo el billete de tren como el que aparece en la película. ¡¡¡Al finalizar la película tendrás un suculento chocolate caliente para quitarte el frio de la nieve!!! ESPECIAL NOCHEBUENA Disfruta de la película y hazte una foto con nuestro PAPA NOEL, y alguna sorpresa mas....te esperamos Sinopsis de la película: La noche de Nochebuena es mágica. Los niños desean conocer a Santa Claus y viajar al Polo Norte. En 'Polar Express' la ficción va más allá de la realidad. Es una Nochebuena especial y un niño espera, impaciente, que Santa Claus entre por su ventana. No será él el que lo visite, sino el Polar Express… EVENTO ESPECIAL Por primera vez podrás sentir la película POLAR EXPRESS en 4DX 3D con butacas en movimiento, efectos de nieve, agua, luz, olores, aire, calor… ¡Será como estar dentro del tren! No pierdas esta oportunidad única para disfrutar de la experiencia con toda la familia. Viaja al polo norte en el Polar Express sólo en los Cines Filmax Granvia. Con tu entrada tendrás de regalo el billete de tren como el que aparece en la película. ¡¡¡Al finalizar la película tendrás un suculento chocolate caliente para quitarte el frio de la nieve!!! ESPECIAL NOCHEBUENA Disfruta de la película y hazte una foto con nuestro PAPA NOEL, y alguna sorpresa mas....te esperamos Sinopsis de la película: La noche de Nochebuena es mágica. Los niños desean conocer a Santa Claus y viajar al Polo Norte. En 'Polar Express' la ficción va más allá de la realidad. Es una Nochebuena especial y un niño espera, impaciente, que Santa Claus entre por su ventana. No será él el que lo visite, sino el Polar Express…",
       "fecha_estreno": "2026-11-20",
       "anio": "2004",
       "duracion": "100 min",
@@ -172,13 +929,188 @@
         "Leslie Zemeckis",
         "Eddie Deezen"
       ],
-      "horarios": {}
+      "horarios": {
+        "2026-12-28": [
+          {
+            "hora": "12:00"
+          },
+          {
+            "hora": "12:00",
+            "version": "4DX 3D"
+          },
+          {
+            "hora": "18:00"
+          },
+          {
+            "hora": "18:00",
+            "version": "4DX 3D"
+          }
+        ],
+        "2026-12-29": [
+          {
+            "hora": "12:00"
+          },
+          {
+            "hora": "12:00",
+            "version": "4DX 3D"
+          },
+          {
+            "hora": "16:00"
+          },
+          {
+            "hora": "16:00",
+            "version": "4DX 3D"
+          },
+          {
+            "hora": "18:00"
+          },
+          {
+            "hora": "18:00",
+            "version": "4DX 3D"
+          }
+        ],
+        "2026-12-30": [
+          {
+            "hora": "12:00"
+          },
+          {
+            "hora": "12:00",
+            "version": "4DX 3D"
+          },
+          {
+            "hora": "18:00"
+          },
+          {
+            "hora": "18:00",
+            "version": "4DX 3D"
+          }
+        ],
+        "2026-12-31": [
+          {
+            "hora": "12:00"
+          },
+          {
+            "hora": "12:00",
+            "version": "4DX 3D"
+          },
+          {
+            "hora": "16:00"
+          },
+          {
+            "hora": "16:00",
+            "version": "4DX 3D"
+          }
+        ],
+        "2027-01-02": [
+          {
+            "hora": "12:00"
+          },
+          {
+            "hora": "12:00",
+            "version": "4DX 3D"
+          },
+          {
+            "hora": "16:00"
+          },
+          {
+            "hora": "16:00",
+            "version": "4DX 3D"
+          },
+          {
+            "hora": "18:00"
+          },
+          {
+            "hora": "18:00",
+            "version": "4DX 3D"
+          }
+        ],
+        "2027-01-03": [
+          {
+            "hora": "12:00"
+          },
+          {
+            "hora": "12:00",
+            "version": "4DX 3D"
+          },
+          {
+            "hora": "18:00"
+          },
+          {
+            "hora": "18:00",
+            "version": "4DX 3D"
+          }
+        ],
+        "2027-01-04": [
+          {
+            "hora": "16:00"
+          },
+          {
+            "hora": "16:00",
+            "version": "4DX 3D"
+          },
+          {
+            "hora": "18:00"
+          },
+          {
+            "hora": "18:00",
+            "version": "4DX 3D"
+          }
+        ],
+        "2027-01-07": [
+          {
+            "hora": "16:00"
+          },
+          {
+            "hora": "16:00",
+            "version": "4DX 3D"
+          },
+          {
+            "hora": "18:00"
+          },
+          {
+            "hora": "18:00",
+            "version": "4DX 3D"
+          }
+        ],
+        "2027-01-09": [
+          {
+            "hora": "12:00"
+          },
+          {
+            "hora": "12:00",
+            "version": "4DX 3D"
+          },
+          {
+            "hora": "18:00"
+          },
+          {
+            "hora": "18:00",
+            "version": "4DX 3D"
+          }
+        ],
+        "2027-01-10": [
+          {
+            "hora": "12:00"
+          },
+          {
+            "hora": "12:00",
+            "version": "4DX 3D"
+          },
+          {
+            "hora": "18:00"
+          },
+          {
+            "hora": "18:00",
+            "version": "4DX 3D"
+          }
+        ]
+      }
     },
     {
       "titulo": "King",
-      "url": "https://filmax.admit-one.eu/?p=tickets&perfCode=224113",
-      "caratula": "",
-      "sinopsis": "SESIONES ESPECIALES EN 4DX, CONSULTA CARTELERA Sinopsis Una nueva experiencia de Shah Rukh Khan. Un mentor y su aprendiz emprenden un peligroso viaje que pondrá a prueba sus límites. Frente a adversidades extremas y entornos implacables, tendrán que luchar por sobrevivir contra todo pronóstico.",
+      "url": "https://cinesfilmax.com/cartelera",
+      "caratula": "https://www.bizcochito.es/img/tt28228084-es-pos.webp",
+      "sinopsis": "SESIONES ESPECIALES EN 4DX, CONSULTA CARTELERA Sinopsis Una nueva experiencia de Shah Rukh Khan. Un mentor y su aprendiz emprenden un peligroso viaje que pondrá a prueba sus límites. Frente a adversidades extremas y entornos implacables, tendrán que luchar por sobrevivir contra todo pronóstico. SESIONES ESPECIALES EN 4DX, CONSULTA CARTELERA Sinopsis Una nueva experiencia de Shah Rukh Khan. Un mentor y su aprendiz emprenden un peligroso viaje que pondrá a prueba sus límites. Frente a adversidades extremas y entornos implacables, tendrán que luchar por sobrevivir contra todo pronóstico.",
       "fecha_estreno": "2026-12-24",
       "anio": "2026",
       "duracion": "197 min",
@@ -191,13 +1123,149 @@
         "Deepika Padukone",
         "Abhishek Bachchan"
       ],
-      "horarios": {}
+      "horarios": {
+        "2026-12-27": [
+          {
+            "hora": "21:45"
+          },
+          {
+            "hora": "21:45",
+            "version": "VOSE"
+          }
+        ],
+        "2026-12-28": [
+          {
+            "hora": "12:00"
+          },
+          {
+            "hora": "12:00",
+            "version": "VOSE"
+          },
+          {
+            "hora": "16:00"
+          },
+          {
+            "hora": "16:00",
+            "version": "VOSE"
+          },
+          {
+            "hora": "18:15"
+          },
+          {
+            "hora": "18:15",
+            "version": "VOSE"
+          },
+          {
+            "hora": "21:45"
+          },
+          {
+            "hora": "21:45",
+            "version": "VOSE"
+          }
+        ],
+        "2026-12-29": [
+          {
+            "hora": "12:00"
+          },
+          {
+            "hora": "12:00",
+            "version": "VOSE"
+          },
+          {
+            "hora": "16:00"
+          },
+          {
+            "hora": "16:00",
+            "version": "VOSE"
+          },
+          {
+            "hora": "21:45"
+          },
+          {
+            "hora": "21:45",
+            "version": "VOSE"
+          }
+        ],
+        "2026-12-30": [
+          {
+            "hora": "12:00"
+          },
+          {
+            "hora": "12:00",
+            "version": "VOSE"
+          },
+          {
+            "hora": "17:00"
+          },
+          {
+            "hora": "17:00",
+            "version": "VOSE"
+          },
+          {
+            "hora": "18:15"
+          },
+          {
+            "hora": "18:15",
+            "version": "VOSE"
+          },
+          {
+            "hora": "21:45"
+          },
+          {
+            "hora": "21:45",
+            "version": "VOSE"
+          }
+        ],
+        "2026-12-31": [
+          {
+            "hora": "12:00"
+          },
+          {
+            "hora": "12:00",
+            "version": "VOSE"
+          },
+          {
+            "hora": "17:00"
+          },
+          {
+            "hora": "17:00",
+            "version": "VOSE"
+          }
+        ],
+        "2027-01-01": [
+          {
+            "hora": "21:30"
+          },
+          {
+            "hora": "21:30",
+            "version": "4DX"
+          }
+        ],
+        "2027-01-03": [
+          {
+            "hora": "21:40"
+          },
+          {
+            "hora": "21:40",
+            "version": "4DX"
+          }
+        ],
+        "2027-01-09": [
+          {
+            "hora": "20:30"
+          },
+          {
+            "hora": "20:30",
+            "version": "4DX"
+          }
+        ]
+      }
     },
     {
       "titulo": "Desmadre en la granja",
-      "url": "https://filmax.admit-one.eu/?p=tickets&perfCode=224249",
-      "caratula": "",
-      "sinopsis": "",
+      "url": "https://cinesfilmax.com/cartelera",
+      "caratula": "https://www.bizcochito.es/img/tt2467700-es-mob.webp",
+      "sinopsis": "Alegoría de la Revolución Rusa con animales rebelándose contra granjero buscando libertad. Su revuelta es socavada internamente sin que los animales lo sepan.",
       "fecha_estreno": "2026-12-18",
       "anio": "2025",
       "duracion": "95 min",
@@ -212,13 +1280,50 @@
         "Steve Buscemi",
         "Kieran Culkin"
       ],
-      "horarios": {}
+      "horarios": {
+        "2026-12-28": [
+          {
+            "hora": "12:30"
+          },
+          {
+            "hora": "12:30",
+            "version": "DIGITAL"
+          }
+        ],
+        "2026-12-29": [
+          {
+            "hora": "12:30"
+          },
+          {
+            "hora": "12:30",
+            "version": "DIGITAL"
+          }
+        ],
+        "2026-12-30": [
+          {
+            "hora": "12:30"
+          },
+          {
+            "hora": "12:30",
+            "version": "DIGITAL"
+          }
+        ],
+        "2026-12-31": [
+          {
+            "hora": "12:30"
+          },
+          {
+            "hora": "12:30",
+            "version": "DIGITAL"
+          }
+        ]
+      }
     },
     {
       "titulo": "Hechizo: Bienvenidos a Hexe",
-      "url": "https://filmax.admit-one.eu/?p=tickets&perfCode=224344",
-      "caratula": "",
-      "sinopsis": "",
+      "url": "https://cinesfilmax.com/cartelera",
+      "caratula": "https://www.bizcochito.es/img/tt38077943-es-mob.webp",
+      "sinopsis": "Una adolescente tímida y su madre, una mujer muy controladora, descubren que sus peculiaridades podrían ser poderes mágicos, transformando sus vidas y revelando un reino mágico oculto.",
       "fecha_estreno": "2026-11-27",
       "anio": "2026",
       "duracion": "109 min",
@@ -236,13 +1341,115 @@
         "Tracey Ullman",
         "Stephen Fry"
       ],
-      "horarios": {}
+      "horarios": {
+        "2026-12-27": [
+          {
+            "hora": "19:30"
+          },
+          {
+            "hora": "19:30",
+            "version": "DIGITAL"
+          }
+        ],
+        "2026-12-28": [
+          {
+            "hora": "12:30"
+          },
+          {
+            "hora": "12:30",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "15:45"
+          },
+          {
+            "hora": "15:45",
+            "version": "4DX 3D"
+          },
+          {
+            "hora": "16:00"
+          },
+          {
+            "hora": "16:00",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "19:30"
+          },
+          {
+            "hora": "19:30",
+            "version": "DIGITAL"
+          }
+        ],
+        "2026-12-29": [
+          {
+            "hora": "16:30"
+          },
+          {
+            "hora": "16:30",
+            "version": "DIGITAL"
+          }
+        ],
+        "2026-12-30": [
+          {
+            "hora": "12:30"
+          },
+          {
+            "hora": "12:30",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "15:45"
+          },
+          {
+            "hora": "15:45",
+            "version": "4DX 3D"
+          },
+          {
+            "hora": "16:00"
+          },
+          {
+            "hora": "16:00",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "19:30"
+          },
+          {
+            "hora": "19:30",
+            "version": "DIGITAL"
+          }
+        ],
+        "2026-12-31": [
+          {
+            "hora": "12:30"
+          },
+          {
+            "hora": "12:30",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "16:00"
+          },
+          {
+            "hora": "16:00",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "18:30"
+          },
+          {
+            "hora": "18:30",
+            "version": "DIGITAL"
+          }
+        ]
+      }
     },
     {
       "titulo": "Ahora los suegros son ellos",
-      "url": "https://filmax.admit-one.eu/?p=tickets&perfCode=224270",
-      "caratula": "",
-      "sinopsis": "",
+      "url": "https://cinesfilmax.com/cartelera",
+      "caratula": "https://www.bizcochito.es/img/tt34966140-es-mob.webp",
+      "sinopsis": "Henry Focker, hijo de Greg y Pam, enfrenta caos familiar al decidir casarse con una mujer obstinada que parece ser su total opuesto.",
       "fecha_estreno": "2026-11-27",
       "anio": "2026",
       "duracion": "106 min",
@@ -258,13 +1465,41 @@
         "Blythe Danner",
         "Owen Wilson"
       ],
-      "horarios": {}
+      "horarios": {
+        "2026-12-27": [
+          {
+            "hora": "22:15"
+          },
+          {
+            "hora": "22:15",
+            "version": "DIGITAL"
+          }
+        ],
+        "2026-12-30": [
+          {
+            "hora": "22:15"
+          },
+          {
+            "hora": "22:15",
+            "version": "DIGITAL"
+          }
+        ],
+        "2026-12-31": [
+          {
+            "hora": "16:30"
+          },
+          {
+            "hora": "16:30",
+            "version": "DIGITAL"
+          }
+        ]
+      }
     },
     {
       "titulo": "Los juegos del hambre: Amanecer en la cosecha",
-      "url": "https://filmax.admit-one.eu/?p=tickets&perfCode=224241",
-      "caratula": "",
-      "sinopsis": "",
+      "url": "https://cinesfilmax.com/cartelera",
+      "caratula": "https://www.bizcochito.es/img/tt32558705-es-mob.webp",
+      "sinopsis": "Explora Panem 24 años antes de la saga de Katniss, comenzando en la mañana de la siega de los 50º Juegos del Hambre, donde participa un joven Haymitch Abernathy.",
       "fecha_estreno": "2026-11-20",
       "anio": "2026",
       "duracion": "158 min",
@@ -280,13 +1515,73 @@
         "Elle Fanning",
         "Whitney Peak"
       ],
-      "horarios": {}
+      "horarios": {
+        "2026-12-27": [
+          {
+            "hora": "20:00"
+          },
+          {
+            "hora": "20:00",
+            "version": "DIGITAL"
+          }
+        ],
+        "2026-12-28": [
+          {
+            "hora": "20:00"
+          },
+          {
+            "hora": "20:00",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "22:15"
+          },
+          {
+            "hora": "22:15",
+            "version": "DIGITAL"
+          }
+        ],
+        "2026-12-29": [
+          {
+            "hora": "20:00"
+          },
+          {
+            "hora": "20:00",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "22:15"
+          },
+          {
+            "hora": "22:15",
+            "version": "DIGITAL"
+          }
+        ],
+        "2026-12-30": [
+          {
+            "hora": "21:30"
+          },
+          {
+            "hora": "21:30",
+            "version": "DIGITAL"
+          }
+        ],
+        "2026-12-31": [
+          {
+            "hora": "16:45"
+          },
+          {
+            "hora": "16:45",
+            "version": "DIGITAL"
+          }
+        ]
+      }
     },
     {
       "titulo": "Superthings: La película",
-      "url": "https://filmax.admit-one.eu/?p=tickets&perfCode=224262",
-      "caratula": "",
-      "sinopsis": "",
+      "url": "https://cinesfilmax.com/cartelera",
+      "caratula": "https://www.bizcochito.es/img/tt43600835-es-mob.webp",
+      "sinopsis": "Mía, Kai y Finn, tres amigos de sexto de primaria, descubren por accidente un fragmento de Kazoom que fusiona Normalópolis, su gris y ordenada ciudad, con Kaboom City, el disparatado universo de los Superthings, donde los objetos cotidianos han cobrado vida convertidos en superhéroes y villanos. De la noche a la mañana, su mundo se llena de poderes, rivalidades imposibles y aventuras fuera de control. Convertidos en los Kazoom Kids, deberán enfrentarse a Mr. King, un villano decidido a hacerse con el poder del Kazoom. Para detenerlo, tendrán que confiar en su amistad, su ingenio y su valentía… y descubrir que, juntos, son mucho más fuertes.",
       "fecha_estreno": "2026-10-22",
       "anio": "2026",
       "duracion": "93 min",
@@ -299,13 +1594,50 @@
         "Brays Efe",
         "Marc Gómez"
       ],
-      "horarios": {}
+      "horarios": {
+        "2026-12-28": [
+          {
+            "hora": "12:30"
+          },
+          {
+            "hora": "12:30",
+            "version": "DIGITAL"
+          }
+        ],
+        "2026-12-29": [
+          {
+            "hora": "12:30"
+          },
+          {
+            "hora": "12:30",
+            "version": "DIGITAL"
+          }
+        ],
+        "2026-12-30": [
+          {
+            "hora": "12:30"
+          },
+          {
+            "hora": "12:30",
+            "version": "DIGITAL"
+          }
+        ],
+        "2026-12-31": [
+          {
+            "hora": "12:30"
+          },
+          {
+            "hora": "12:30",
+            "version": "DIGITAL"
+          }
+        ]
+      }
     },
     {
       "titulo": "La bola negra",
-      "url": "https://filmax.admit-one.eu/?p=tickets&perfCode=224311",
-      "caratula": "",
-      "sinopsis": "",
+      "url": "https://cinesfilmax.com/cartelera",
+      "caratula": "https://www.bizcochito.es/img/tt35511966-es-mob.webp",
+      "sinopsis": "Las vidas interconectadas de tres hombres en tres épocas distintas. Tres existencias íntimamente ligadas por la sexualidad y el deseo, el dolor y la herencia; y una de las últimas obras, inacabada, de Federico García Lorca.",
       "fecha_estreno": "2026-09-25",
       "anio": "2026",
       "duracion": "159 min",
@@ -326,13 +1658,23 @@
         "Yenesi",
         "Julio Torres"
       ],
-      "horarios": {}
+      "horarios": {
+        "2026-12-29": [
+          {
+            "hora": "16:45"
+          },
+          {
+            "hora": "16:45",
+            "version": "DIGITAL"
+          }
+        ]
+      }
     },
     {
       "titulo": "Sucederá esta noche",
-      "url": "https://filmax.admit-one.eu/?p=tickets&perfCode=224346",
-      "caratula": "",
-      "sinopsis": "",
+      "url": "https://cinesfilmax.com/cartelera",
+      "caratula": "https://www.bizcochito.es/img/tt37341481-es-mob.webp",
+      "sinopsis": "Matteo (Louis Garrel) juega un partido de tenis cuando una mujer vestida de novia irrumpe en la pista. Es Greta (Jasmine Trinca). Ella se quita los zapatos, coge una raqueta y le propone jugar. Durante siete años, Matteo no dejará de pensar en esa mujer. Mientras ambos recorren sus caminos y vidas paralelas, el destino parece empeñado en no reunirles de nuevo. Pero un día se encuentran de nuevo y quizás, ahora sí, ha llegado su momento. ¿Sucederá esta noche?",
       "fecha_estreno": "2026-12-25",
       "anio": "2026",
       "duracion": "104 min",
@@ -345,13 +1687,57 @@
         "Jasmine Trinca",
         "Angela Finocchiaro"
       ],
-      "horarios": {}
+      "horarios": {
+        "2026-12-28": [
+          {
+            "hora": "16:00"
+          },
+          {
+            "hora": "16:00",
+            "version": "DIGITAL"
+          }
+        ],
+        "2026-12-29": [
+          {
+            "hora": "16:00"
+          },
+          {
+            "hora": "16:00",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "18:30"
+          },
+          {
+            "hora": "18:30",
+            "version": "DIGITAL"
+          }
+        ],
+        "2026-12-30": [
+          {
+            "hora": "16:00"
+          },
+          {
+            "hora": "16:00",
+            "version": "DIGITAL"
+          }
+        ],
+        "2026-12-31": [
+          {
+            "hora": "18:45"
+          },
+          {
+            "hora": "18:45",
+            "version": "DIGITAL"
+          }
+        ]
+      }
     },
     {
       "titulo": "Año cero: El nacimiento de Cristo",
-      "url": "https://filmax.admit-one.eu/?p=tickets&perfCode=224308",
-      "caratula": "",
-      "sinopsis": "",
+      "url": "https://cinesfilmax.com/cartelera",
+      "caratula": "https://www.bizcochito.es/img/tt34491649-es-mob.webp",
+      "sinopsis": "Una estrella se alza sobre Belén y unos sabios llegados de Oriente preguntan por el rey recién nacido. Alarmado, Herodes está dispuesto a todo para conservar su trono. Su temor desata la persecución de los inocentes, y María deberá proteger al niño que las profecías anunciaban.",
       "fecha_estreno": "2026-12-25",
       "anio": "2026",
       "duracion": "115 min",
@@ -366,13 +1752,92 @@
         "Gael García Bernal",
         "Jim Caviezel"
       ],
-      "horarios": {}
+      "horarios": {
+        "2026-12-28": [
+          {
+            "hora": "12:30"
+          },
+          {
+            "hora": "12:30",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "16:00"
+          },
+          {
+            "hora": "16:00",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "18:30"
+          },
+          {
+            "hora": "18:30",
+            "version": "DIGITAL"
+          }
+        ],
+        "2026-12-29": [
+          {
+            "hora": "12:30"
+          },
+          {
+            "hora": "12:30",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "16:00"
+          },
+          {
+            "hora": "16:00",
+            "version": "DIGITAL"
+          }
+        ],
+        "2026-12-30": [
+          {
+            "hora": "12:30"
+          },
+          {
+            "hora": "12:30",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "16:00"
+          },
+          {
+            "hora": "16:00",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "18:30"
+          },
+          {
+            "hora": "18:30",
+            "version": "DIGITAL"
+          }
+        ],
+        "2026-12-31": [
+          {
+            "hora": "12:30"
+          },
+          {
+            "hora": "12:30",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "16:00"
+          },
+          {
+            "hora": "16:00",
+            "version": "DIGITAL"
+          }
+        ]
+      }
     },
     {
       "titulo": "Puedes verlo todo",
-      "url": "https://filmax.admit-one.eu/?p=tickets&perfCode=224247",
-      "caratula": "",
-      "sinopsis": "",
+      "url": "https://cinesfilmax.com/cartelera",
+      "caratula": "https://www.bizcochito.es/img/tt45368240-es-mob.webp",
+      "sinopsis": "Treinta y cuatro días antes de ser enviada a prisión, la infame fundadora de Silicon Valley, Elizabeth Holmes, invita a un escéptico equipo de filmación a documentar cada uno de sus movimientos. Lo que comienza como un retrato íntimo de una enigmática delincuente se convierte en un viaje alucinante de tres años hacia el abismo.",
       "fecha_estreno": "2026-12-25",
       "anio": "2026",
       "duracion": "174 min",
@@ -388,13 +1853,50 @@
         "Gary Wilmes",
         "Phillip Andre Botello"
       ],
-      "horarios": {}
+      "horarios": {
+        "2026-12-28": [
+          {
+            "hora": "16:00"
+          },
+          {
+            "hora": "16:00",
+            "version": "VOSE"
+          }
+        ],
+        "2026-12-29": [
+          {
+            "hora": "18:15"
+          },
+          {
+            "hora": "18:15",
+            "version": "VOSE"
+          }
+        ],
+        "2026-12-30": [
+          {
+            "hora": "16:00"
+          },
+          {
+            "hora": "16:00",
+            "version": "VOSE"
+          }
+        ],
+        "2026-12-31": [
+          {
+            "hora": "16:30"
+          },
+          {
+            "hora": "16:30",
+            "version": "VOSE"
+          }
+        ]
+      }
     },
     {
       "titulo": "BTS World Tour 'arirang' in Jakarta: Live Viewing",
-      "url": "https://filmax.admit-one.eu/?p=tickets&perfCode=222337",
-      "caratula": "",
-      "sinopsis": "",
+      "url": "https://cinesfilmax.com/cartelera",
+      "caratula": "https://www.bizcochito.es/img/tt50488328-es-pos.webp",
+      "sinopsis": "Termina el año con un final espectacular: BTS LIVE en el cine. El viaje que bate récords sigue adelante, ya que la gira de BTS por Asia, que está haciendo historia, llega a la pantalla grande. Únete a BTS en la gran final de fin de año en Yakarta en diciembre y disfruta de las impresionantes presentaciones y la energía electrizante de la gira de estadios de BTS. No te pierdas la oportunidad de ver BTS WORLD TOUR 'ARIRANG' en todo su esplendor en los cines de todo el mundo.",
       "fecha_estreno": "2026-12-29",
       "anio": "2026",
       "duracion": "195 min",
@@ -409,13 +1911,267 @@
         "j-hope",
         "V"
       ],
-      "horarios": {}
+      "horarios": {
+        "2026-12-29": [
+          {
+            "hora": "12:45"
+          },
+          {
+            "hora": "12:45",
+            "version": "VOSI"
+          }
+        ]
+      }
     },
     {
-      "titulo": "Angry Birds 3: La película",
-      "url": "https://cinesfilmax.com/bio/john-rice",
-      "caratula": "",
+      "titulo": "Licántropo",
+      "url": "https://cinesfilmax.com/cartelera",
+      "caratula": "https://www.bizcochito.es/img/tt35514120-es-mob.webp",
+      "sinopsis": "En la Inglaterra medieval, una misteriosa criatura acecha entre la niebla, convirtiendo las leyendas locales en una aterradora realidad mientras los aldeanos se enfrentan a una antigua amenaza sobrenatural.",
+      "fecha_estreno": "2027-01-08",
+      "anio": "2026",
+      "duracion": "120 min",
+      "directores": [
+        "Robert Eggers"
+      ],
+      "genero": "Terror",
+      "actores": [
+        "Aaron Taylor-Johnson",
+        "Ralph Ineson",
+        "Willem Dafoe",
+        "Lily-Rose Depp",
+        "Bodhi Rae Breathnach",
+        "Jack Morris"
+      ],
+      "horarios": {
+        "2027-01-08": [
+          {
+            "hora": "17:00"
+          },
+          {
+            "hora": "17:00",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "19:30"
+          },
+          {
+            "hora": "19:30",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "22:00"
+          },
+          {
+            "hora": "22:00",
+            "version": "DIGITAL"
+          }
+        ],
+        "2027-01-09": [
+          {
+            "hora": "12:30"
+          },
+          {
+            "hora": "12:30",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "17:00"
+          },
+          {
+            "hora": "17:00",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "19:30"
+          },
+          {
+            "hora": "19:30",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "22:00"
+          },
+          {
+            "hora": "22:00",
+            "version": "DIGITAL"
+          }
+        ],
+        "2027-01-10": [
+          {
+            "hora": "12:30"
+          },
+          {
+            "hora": "12:30",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "17:00"
+          },
+          {
+            "hora": "17:00",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "19:30"
+          },
+          {
+            "hora": "19:30",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "22:00"
+          },
+          {
+            "hora": "22:00",
+            "version": "DIGITAL"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "La Bayadère. Ballet Ópera de París 26/27",
+      "url": "https://cinesfilmax.com/cartelera",
+      "caratula": "https://www.bizcochito.es/img/tt112493-es-pos.webp",
+      "sinopsis": "\"La Bayadera\" narra el trágico amor entre Nikiya, bailarina de un templo hindú, y el noble guerrero Solor. Obligado a desposar a la princesa Gamzatti, Solor traiciona a Nikiya, provocando su fatal asesinato. Desolado, viaja al místico \"Reino de las Sombras\", donde sus dos almas se reúnen en la eternidad.",
+      "fecha_estreno": "2027-01-31",
+      "anio": "2026",
+      "duracion": "125 min",
+      "directores": [
+        "Rudolf Nureyev"
+      ],
+      "genero": "Ballet",
+      "actores": [
+        "Dorothée Gilbert",
+        "Hugo Marchand",
+        "Roxane Stojanov"
+      ],
+      "horarios": {
+        "2027-01-31": [
+          {
+            "hora": "18:30"
+          },
+          {
+            "hora": "18:30",
+            "version": "BALLET"
+          }
+        ],
+        "2027-02-04": [
+          {
+            "hora": "19:30"
+          },
+          {
+            "hora": "19:30",
+            "version": "BALLET"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "EPiC: Elvis Presley in Concert",
+      "url": "https://cinesfilmax.com/cartelera",
+      "caratula": "https://www.bizcochito.es/img/tt35003538-es-mob.webp",
+      "sinopsis": "Esto es más que una película y un concierto. Es EPiC: Elvis Presley in Concert. Del visionario director Baz Luhrmann llega el evento cinematográfico definitivo para los amantes de la música: EPiC: Elvis Presley in Concert. Olvida todo lo que has visto hasta ahora; esto no es una película biográfica con actores, es Elvis Presley en estado puro. A través de grabaciones perdidas de los años 70, archivos personales de Graceland nunca antes vistos y material restaurado de sus legendarias residencias en Las Vegas y de gira, vivirás la experiencia de estar en primera fila en sus conciertos más icónicos. Pero EPiC va más allá: por primera vez, la historia es narrada por el propio Elvis, gracias a grabaciones de audio privadas recientemente descubiertas. Baz Luhrmann, director de ELVIS (2022), junto a su colaborador de muchos años y editor Jonathan Redmond, ha creado una celebración absolutamente sublime de Elvis en la etapa final de su carrera, a partir de más de 60 horas de grabaciones de conciertos. Sin entrevistas externas, sin interrupciones. Solo la energía y la voz que cambió el mundo. Una inmersión total en el hombre detrás del mito. Presentación de la película a cargo de Javier Valenzuela, socio de Club Elvis y gran conocedor de la obra del Rey. solo el viernes 27 en el pase de las 20:30 Esto es más que una película y un concierto. Es EPiC: Elvis Presley in Concert. Del visionario director Baz Luhrmann llega el evento cinematográfico definitivo para los amantes de la música: EPiC: Elvis Presley in Concert. Olvida todo lo que has visto hasta ahora; esto no es una película biográfica con actores, es Elvis Presley en estado puro. A través de grabaciones perdidas de los años 70, archivos personales de Graceland nunca antes vistos y material restaurado de sus legendarias residencias en Las Vegas y de gira, vivirás la experiencia de estar en primera fila en sus conciertos más icónicos. Pero EPiC va más allá: por primera vez, la historia es narrada por el propio Elvis, gracias a grabaciones de audio privadas recientemente descubiertas. Baz Luhrmann, director de ELVIS (2022), junto a su colaborador de muchos años y editor Jonathan Redmond, ha creado una celebración absolutamente sublime de Elvis en la etapa final de su carrera, a partir de más de 60 horas de grabaciones de conciertos. Sin entrevistas externas, sin interrupciones. Solo la energía y la voz que cambió el mundo. Una inmersión total en el hombre detrás del mito. Presentación de la película a cargo de Javier Valenzuela, socio de Club Elvis y gran conocedor de la obra del Rey. solo el viernes 27 en el pase de las 20:30",
+      "fecha_estreno": "2027-02-19",
+      "anio": "2025",
+      "duracion": "96 min",
+      "directores": [
+        "Baz Luhrmann"
+      ],
+      "genero": "Documental, Musical",
+      "actores": [
+        "Elvis Presley"
+      ],
+      "horarios": {
+        "2027-02-20": [
+          {
+            "hora": "20:00"
+          },
+          {
+            "hora": "20:00",
+            "version": "VOSE"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "Notre-Dame de París. Ballet Ópera de París 26/27",
+      "url": "https://cinesfilmax.com/cartelera",
+      "caratula": "https://www.bizcochito.es/img/tt112494-es-pos.webp",
       "sinopsis": "",
+      "fecha_estreno": "2027-03-14",
+      "anio": "2026",
+      "duracion": "90 min",
+      "directores": [
+        "Roland Petit"
+      ],
+      "genero": "Ballet",
+      "actores": [
+        "Amandine Albisson",
+        "Hugo Marchand",
+        "Pablo Legasa",
+        "Antonio Conforti"
+      ],
+      "horarios": {
+        "2027-03-14": [
+          {
+            "hora": "18:30"
+          },
+          {
+            "hora": "18:30",
+            "version": "BALLET"
+          }
+        ],
+        "2027-03-18": [
+          {
+            "hora": "19:30"
+          },
+          {
+            "hora": "19:30",
+            "version": "BALLET"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "Talento para matar",
+      "url": "https://cinesfilmax.com/cartelera",
+      "caratula": "https://www.bizcochito.es/img/tt14129116-es-mob.webp",
+      "sinopsis": "Un misterioso joven procedente de una editorial de Nueva York es enviado a Suiza para convencer a la reconocida escritora Patricia Highsmith de que escriba una última entrega de la saga de Ripley.",
+      "fecha_estreno": "2026-12-18",
+      "anio": "2026",
+      "duracion": "106 min",
+      "directores": [
+        "Anton Corbijn"
+      ],
+      "genero": "Crimen, Drama, Thriller",
+      "actores": [
+        "Olivia Cooke",
+        "Helen Mirren",
+        "Alden Ehrenreich",
+        "Juliet Stevenson",
+        "James Faulkner",
+        "Brid Brennan"
+      ],
+      "horarios": {
+        "2026-12-29": [
+          {
+            "hora": "19:45"
+          },
+          {
+            "hora": "19:45",
+            "version": "DIGITAL"
+          }
+        ]
+      }
+    }
+  ],
+  "proximos_estrenos": [
+    {
+      "titulo": "Angry Birds 3: La película",
+      "url": "https://cinesfilmax.com/cartelera",
+      "caratula": "https://www.bizcochito.es/img/tt32557122-es-mob.webp",
+      "sinopsis": "Únete a Red y Chuck para vivir más aventuras nuevas, divertidas y electrizantes.",
       "fecha_estreno": "2027-01-01",
       "anio": "2026",
       "duracion": "96 min",
@@ -434,9 +2190,9 @@
     },
     {
       "titulo": "Perfectos conocidos",
-      "url": "https://cinesfilmax.com/bio/javier-fesser",
-      "caratula": "",
-      "sinopsis": "",
+      "url": "https://cinesfilmax.com/cartelera",
+      "caratula": "https://www.bizcochito.es/img/tt38973665-es-mob.webp",
+      "sinopsis": "Las tres generaciones de la familia de Ana (personaje de Perfectos Desconocidos) se reúnen en un chalet de una isla canaria. Poco después de llegar, quedan aislados por la erupción de un volcán. Mientras la lava se acerca lentamente y esperan el rescate y los nervios están a flor de piel, sus mejores deseos salen a la luz, pero también sus peores secretos y resentimientos. El volcán ha explotado dentro y fuera de la casa. Y lo peor es que, si sobreviven, seguirán siendo irremediablemente una familia.",
       "fecha_estreno": "2027-01-01",
       "anio": "2027",
       "duracion": "112 min",
@@ -456,32 +2212,10 @@
       "horarios": {}
     },
     {
-      "titulo": "Licántropo",
-      "url": "https://filmax.admit-one.eu/?p=tickets&perfCode=224362",
-      "caratula": "",
-      "sinopsis": "",
-      "fecha_estreno": "2027-01-08",
-      "anio": "2026",
-      "duracion": "120 min",
-      "directores": [
-        "Robert Eggers"
-      ],
-      "genero": "Terror",
-      "actores": [
-        "Aaron Taylor-Johnson",
-        "Ralph Ineson",
-        "Willem Dafoe",
-        "Lily-Rose Depp",
-        "Bodhi Rae Breathnach",
-        "Jack Morris"
-      ],
-      "horarios": {}
-    },
-    {
       "titulo": "Asterix: The Kingdom of Nubia",
-      "url": "https://cinesfilmax.com/bio/alexandre-heboyan",
-      "caratula": "",
-      "sinopsis": "",
+      "url": "https://cinesfilmax.com/cartelera",
+      "caratula": "https://www.bizcochito.es/img/tt32243339-es-mob.webp",
+      "sinopsis": "Astérix y los habitantes de la aldea se convierten en niños después de que un extraño elixir de la juventud caiga accidentalmente en la poción mágica. Para encontrar el antídoto y salvar la aldea de los ataques romanos, Astérix y Obélix se embarcan en una disparatada aventura al lejano Reino de Nubia.",
       "fecha_estreno": "2027-01-15",
       "anio": "2026",
       "duracion": "86 min",
@@ -500,9 +2234,9 @@
     },
     {
       "titulo": "The Beekeeper 2",
-      "url": "https://cinesfilmax.com/bio/timo-tjahjanto",
-      "caratula": "",
-      "sinopsis": "",
+      "url": "https://cinesfilmax.com/cartelera",
+      "caratula": "https://www.bizcochito.es/img/tt35935357-es-mob.webp",
+      "sinopsis": "Ahora un hombre buscado, el ex asesino del gobierno Adam Clay continúa su venganza contra quienes le hicieron daño.",
       "fecha_estreno": "2027-01-15",
       "anio": "2027",
       "duracion": "116 min",
@@ -521,9 +2255,9 @@
     },
     {
       "titulo": "Yo soy Rocky",
-      "url": "https://cinesfilmax.com/bio/peter-farrelly",
-      "caratula": "",
-      "sinopsis": "",
+      "url": "https://cinesfilmax.com/cartelera",
+      "caratula": "https://www.bizcochito.es/img/tt11995650-es-mob.webp",
+      "sinopsis": "Un actor fracasado escribe la historia definitiva de un perdedor y debe luchar por su oportunidad de interpretar el papel de su vida: Rocky Balboa.",
       "fecha_estreno": "2027-01-22",
       "anio": "2026",
       "duracion": "127 min",
@@ -542,29 +2276,10 @@
       "horarios": {}
     },
     {
-      "titulo": "La Bayadère. Ballet Ópera de París 26/27",
-      "url": "https://filmax.admit-one.eu/?p=tickets&perfCode=215819",
-      "caratula": "",
-      "sinopsis": "",
-      "fecha_estreno": "2027-01-31",
-      "anio": "2026",
-      "duracion": "125 min",
-      "directores": [
-        "Rudolf Nureyev"
-      ],
-      "genero": "Ballet",
-      "actores": [
-        "Dorothée Gilbert",
-        "Hugo Marchand",
-        "Roxane Stojanov"
-      ],
-      "horarios": {}
-    },
-    {
       "titulo": "Ice Age: en ebullición",
-      "url": "https://cinesfilmax.com/bio/john-c-donkin",
-      "caratula": "",
-      "sinopsis": "",
+      "url": "https://cinesfilmax.com/cartelera",
+      "caratula": "https://www.bizcochito.es/img/tt34512981-es-mob.webp",
+      "sinopsis": "Sexta entrega de la saga \"Ice Age\". Contará con la aparición de Baby Scrat, que apareció por primera vez en \"Scrat Tales\".",
       "fecha_estreno": "2027-02-05",
       "anio": "2027",
       "duracion": "103 min",
@@ -583,9 +2298,9 @@
     },
     {
       "titulo": "Narnia: El sobrino del mago",
-      "url": "https://cinesfilmax.com/bio/greta-gerwig",
-      "caratula": "",
-      "sinopsis": "",
+      "url": "https://cinesfilmax.com/cartelera",
+      "caratula": "https://www.bizcochito.es/img/tt9077514-es-mob.webp",
+      "sinopsis": "Dos niños descubren un bosque repleto de estanques que conducen a otros mundos. Uno de ellos los lleva a una ciudad muerta bajo un sol moribundo, donde despiertan a una reina que había exterminado a toda la población, y terminan trayéndola accidentalmente a Londres.",
       "fecha_estreno": "2027-02-12",
       "anio": "2027",
       "duracion": "",
@@ -603,27 +2318,10 @@
       "horarios": {}
     },
     {
-      "titulo": "EPiC: Elvis Presley in Concert",
-      "url": "https://filmax.admit-one.eu/?p=tickets&perfCode=224453",
-      "caratula": "",
-      "sinopsis": "Esto es más que una película y un concierto. Es EPiC: Elvis Presley in Concert. Del visionario director Baz Luhrmann llega el evento cinematográfico definitivo para los amantes de la música: EPiC: Elvis Presley in Concert. Olvida todo lo que has visto hasta ahora; esto no es una película biográfica con actores, es Elvis Presley en estado puro. A través de grabaciones perdidas de los años 70, archivos personales de Graceland nunca antes vistos y material restaurado de sus legendarias residencias en Las Vegas y de gira, vivirás la experiencia de estar en primera fila en sus conciertos más icónicos. Pero EPiC va más allá: por primera vez, la historia es narrada por el propio Elvis, gracias a grabaciones de audio privadas recientemente descubiertas. Baz Luhrmann, director de ELVIS (2022), junto a su colaborador de muchos años y editor Jonathan Redmond, ha creado una celebración absolutamente sublime de Elvis en la etapa final de su carrera, a partir de más de 60 horas de grabaciones de conciertos. Sin entrevistas externas, sin interrupciones. Solo la energía y la voz que cambió el mundo. Una inmersión total en el hombre detrás del mito. Presentación de la película a cargo de Javier Valenzuela, socio de Club Elvis y gran conocedor de la obra del Rey. solo el viernes 27 en el pase de las 20:30",
-      "fecha_estreno": "2027-02-19",
-      "anio": "2025",
-      "duracion": "96 min",
-      "directores": [
-        "Baz Luhrmann"
-      ],
-      "genero": "Documental, Musical",
-      "actores": [
-        "Elvis Presley"
-      ],
-      "horarios": {}
-    },
-    {
       "titulo": "Cocomelon: La película",
-      "url": "https://cinesfilmax.com/bio/kathleen-thorson-good",
-      "caratula": "",
-      "sinopsis": "",
+      "url": "https://cinesfilmax.com/cartelera",
+      "caratula": "https://www.bizcochito.es/img/tt31339071-es-mob.webp",
+      "sinopsis": "La película sigue a JJ cuando se embarca en la mayor aventura de su vida, su primer día en preescolar. Pero JJ descubre que su querido osito de peluche Boba ha desaparecido, y él y sus amigos Cody, CeCe y Nina emprenderán una búsqueda que les llevará a un reino mágico gobernado por la princesa Armonía, la creadora de un mundo con una regla: no se canta nunca.",
       "fecha_estreno": "2027-02-19",
       "anio": "2027",
       "duracion": "99 min",
@@ -637,48 +2335,6 @@
         "Rhys Darby",
         "Connor Esterson",
         "Sarah Sherman"
-      ],
-      "horarios": {}
-    },
-    {
-      "titulo": "Notre-Dame de París. Ballet Ópera de París 26/27",
-      "url": "https://filmax.admit-one.eu/?p=tickets&perfCode=215821",
-      "caratula": "",
-      "sinopsis": "",
-      "fecha_estreno": "2027-03-14",
-      "anio": "2026",
-      "duracion": "90 min",
-      "directores": [
-        "Roland Petit"
-      ],
-      "genero": "Ballet",
-      "actores": [
-        "Amandine Albisson",
-        "Hugo Marchand",
-        "Pablo Legasa",
-        "Antonio Conforti"
-      ],
-      "horarios": {}
-    },
-    {
-      "titulo": "Talento para matar",
-      "url": "https://filmax.admit-one.eu/?p=tickets&perfCode=224312",
-      "caratula": "",
-      "sinopsis": "",
-      "fecha_estreno": "2026-12-18",
-      "anio": "2026",
-      "duracion": "106 min",
-      "directores": [
-        "Anton Corbijn"
-      ],
-      "genero": "Crimen, Drama, Thriller",
-      "actores": [
-        "Olivia Cooke",
-        "Helen Mirren",
-        "Alden Ehrenreich",
-        "Juliet Stevenson",
-        "James Faulkner",
-        "Brid Brennan"
       ],
       "horarios": {}
     }
