@@ -70,6 +70,27 @@ def main() -> None:
     if not html:
         raise RuntimeError("Ninguna estrategia logró descargar la cartelera desde GitHub Actions.")
 
+
+    print(f"Longitud HTML: {len(html)} caracteres")
+    if "sgcaptcha" in html.lower():
+        print("ALERTA: Sigue bloqueado en sgcaptcha")
+    else:
+        from bs4 import BeautifulSoup
+        soup_dbg = BeautifulSoup(html, "html.parser")
+        print("Título de la página:", soup_dbg.title.string if soup_dbg.title else "Sin título")
+        print("H3 encontrados:", [h.get_text(strip=True) for h in soup_dbg.find_all("h3")][:10])
+        
+        # Muestra el HTML del primer bloque que mencione 'Doomsday' o 'Jumanji'
+        for tag in soup_dbg.find_all(string=lambda t: t and ("Doomsday" in t or "Jumanji" in t)):
+            parent = tag.parent
+            for _ in range(3):
+                if parent and parent.parent:
+                    parent = parent.parent
+            print("--- MUESTRA HTML PELÍCULA ---")
+            print(str(parent)[:1500])
+            break
+
+
     resultado = scrape_cartelera(html, CARTELERA_URL)
     Path("cartelera_filmax.json").write_text(
         json.dumps(resultado, ensure_ascii=False, indent=2),
