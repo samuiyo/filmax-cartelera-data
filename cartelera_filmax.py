@@ -99,35 +99,38 @@ def parse_card_showtimes(card: Tag) -> dict[str, list[dict[str, str]]]:
     seen: set[tuple[str, str, str, str]] = set()
     current_date: str | None = None
 
-    # Recorre en orden todos los elementos de texto/sesión dentro de la tarjeta
-    for el in card.find_all(["dt", "dd", "th", "td", "li", "p", "div", "span", "a", "button"]):
-        # Ignora contenedores grandes que agrupan múltiples días o toda la ficha
+    # Recorre encabezados de fecha y botones/enlaces de compra de entradas
+    for el in card.find_all(["dt", "dd", "th", "td", "h5", "h6", "p", "div", "span", "a", "button"]):
         if el.find(["h3", "h4", "table", "ol", "ul"]):
             continue
 
-        # Combina texto visible + aria-label/title (donde Filmax pone "AGOTADAS, fecha, 4DX, Título")
         visible = clean_text(el.get_text(" "))
-        aria = clean_text(el.get("aria-label") or el.get("title") or "")
-        combined = f"{visible} {aria}".strip()
-        if not combined or len(visible) > 120:
+        if not visible or len(visible) > 120:
             continue
 
-        # Comprueba si el elemento es un encabezado de fecha (sin hora suelta)
         has_time = re.search(r"\b([01]?\d|2[0-3]):[0-5]\d\b", visible)
+
+        # 1) Detecta cambio de fecha
         if not has_time:
             maybe_date = parse_date_to_iso(visible)
             if maybe_date:
                 current_date = maybe_date
-                continue
+            continue
 
-        # Si tenemos fecha activa y este elemento contiene una hora de pase
+        # 2) Para horas, solo procesa etiquetas interactivas (<a> o <button>) o sin hijos
+        if el.name not in ("a", "button") and el.find(["a", "button", "span"]):
+            continue
+
         if current_date and has_time:
             hours = re.findall(r"\b([01]?\d|2[0-3]):([0-5]\d)\b", visible)
             if len(hours) == 1:
                 hh, mm = hours[0]
                 hour_str = f"{int(hh):02d}:{mm}"
+                aria = clean_text(el.get("aria-label") or el.get("title") or "")
+                combined = f"{visible} {aria}".strip()
                 agotadas = "AGOTADAS" in combined.upper()
                 version = extract_version_from_text(combined, card)
+
                 key = (current_date, hour_str, version, str(agotadas))
                 if key not in seen:
                     seen.add(key)
@@ -138,7 +141,18 @@ def parse_card_showtimes(card: Tag) -> dict[str, list[dict[str, str]]]:
                         session_obj["estado"] = "AGOTADAS"
                     grouped[current_date].append(session_obj)
 
-    return {d: grouped[d] for d in sorted(grouped.keys())}
+    # Limpieza extra: si para una misma hora existe entrada con versión y otra vacía, elimina la vacía
+    cleaned: dict[str, list[dict[str, str]]] = {}
+    for date_iso in sorted(grouped.keys()):
+        sessions = grouped[date_iso]
+        hours_with_version = {s["hora"] for s in sessions if s.get("version")}
+        filtered = [
+            s for s in sessions
+            if s.get("version") or s["hora"] not in hours_with_version
+        ]
+        cleaned[date_iso] = filtered
+
+    return cleaned
 
 def extract_sinopsis(card: Tag, h3: Tag) -> str:
     """Recoge todo el texto descriptivo situado entre el <h3> y el <h4> ('Comprar entradas')."""
