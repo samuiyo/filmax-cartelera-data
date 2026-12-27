@@ -3,7 +3,7 @@ from pathlib import Path
 import json
 
 # Importa tu función scrape_cartelera del script anterior
-from cartelera_filmax3 import scrape_cartelera, CARTELERA_URL
+from cartelera_filmax import scrape_cartelera, CARTELERA_URL
 
 def main() -> None:
     resp = cffi_requests.get(CARTELERA_URL, impersonate="chrome", timeout=25)
