@@ -129,26 +129,49 @@ def scrape_cartelera(html: str, base_url: str) -> dict[str, list[dict[str, Any]]
     soup = BeautifulSoup(html, "html.parser")
     en_cartelera: list[dict[str, Any]] = []
     proximos_estrenos: list[dict[str, Any]] = []
+    seen_titles: set[str] = set()
 
     for h3 in soup.find_all("h3"):
         titulo = clean_text(h3.get_text(" "))
-        if not titulo or titulo.lower().startswith("el formulario"):
+        if not titulo or titulo.lower().startswith(("el formulario", "bregala", "ahazte")):
+            continue
+        if titulo in seen_titles:
             continue
 
-        card = h3.find_parent("li") or h3.find_parent("article") or h3.parent
-        if not card or "ESTRENO" not in card.get_text(" "):
+        # Sube hasta 5 niveles desde el <h3> buscando el contenedor de la ficha completa
+        card = None
+        curr = h3.parent
+        for _ in range(5):
+            if not curr or curr.name in ("body", "main", "section"):
+                break
+            txt = curr.get_text(" ")
+            # Si este bloque contiene los metadatos de la película pero NO otras películas (solo un h3)
+            if ("ESTRENO" in txt or "DURACIÓN" in txt or "Comprar entradas" in txt) and len(curr.find_all("h3")) == 1:
+                card = curr
+                break
+            curr = curr.parent
+
+        if not card:
             continue
+
+        seen_titles.add(titulo)
 
         img = card.find("img")
-        caratula = urljoin(base_url, img["src"]) if img and img.get("src") else ""
+        caratula = ""
+        if img:
+            src = img.get("data-src") or img.get("src") or ""
+            if src:
+                caratula = urljoin(base_url, src)
 
         info_link = card.find("a", string=re.compile(r"Más información", re.I))
+        if not info_link:
+            info_link = card.find("a", href=True)
         url_ficha = urljoin(base_url, info_link["href"]) if info_link and info_link.get("href") else base_url
 
         sinopsis_parts: list[str] = []
         for p in card.find_all("p"):
             p_txt = clean_text(p.get_text(" "))
-            if p_txt and not p_txt.startswith(("ESTRENO", "NO HAY ENTRADAS")):
+            if p_txt and not p_txt.startswith(("ESTRENO", "NO HAY ENTRADAS", "Comprar entradas")):
                 sinopsis_parts.append(p_txt)
         sinopsis = " ".join(sinopsis_parts)
 
