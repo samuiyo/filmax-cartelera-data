@@ -25,7 +25,10 @@ jobs:
       - name: Instalar dependencias
         run: |
           python -m pip install --upgrade pip
-          pip install curl_cffi beautifulsoup4 requests
+          pip install playwright beautifulsoup4 requests
+          playwright install chromium
+          playwright install-deps chromium
+
 
       - name: Ejecutar scraper de cartelera
         run: |
@@ -35,7 +38,7 @@ jobs:
         run: |
           git config --local user.email "github-actions[bot]@https://github.com"
           git config --local user.name "github-actions[bot]"
-          git add cartelera_filmax.json debug_cartelera.html
+          git add cartelera_filmax.json
           if git diff --staged --quiet; then
             echo "Sin cambios en la cartelera."
           else
