@@ -1,4 +1,686 @@
 {
-  "en_cartelera": [],
-  "proximos_estrenos": []
+  "en_cartelera": [
+    {
+      "titulo": "Jumanji: Mundo abierto",
+      "url": "https://filmax.admit-one.eu/?p=tickets&perfCode=224168",
+      "caratula": "",
+      "sinopsis": "",
+      "fecha_estreno": "2026-12-25",
+      "anio": "2026",
+      "duracion": "120 min",
+      "directores": [
+        "Jake Kasdan"
+      ],
+      "genero": "Acción, Aventura, Comedia, Fantasía",
+      "actores": [
+        "Dwayne Johnson",
+        "Burn Gorman",
+        "Brittany O'Grady",
+        "Karen Gillan",
+        "Jack Black",
+        "Kevin Hart",
+        "Awkwafina"
+      ],
+      "horarios": {
+        "2026-12-27": [
+          {
+            "hora": "19:30"
+          },
+          {
+            "hora": "20:30"
+          },
+          {
+            "hora": "21:45"
+          },
+          {
+            "hora": "22:45"
+          },
+          {
+            "hora": "12:00"
+          },
+          {
+            "hora": "12:30"
+          },
+          {
+            "hora": "16:00"
+          },
+          {
+            "hora": "16:30",
+            "estado": "AGOTADAS"
+          }
+        ],
+        "2026-12-28": [
+          {
+            "hora": "18:15"
+          },
+          {
+            "hora": "19:15"
+          },
+          {
+            "hora": "19:30"
+          },
+          {
+            "hora": "20:30"
+          },
+          {
+            "hora": "21:45"
+          },
+          {
+            "hora": "22:45"
+          },
+          {
+            "hora": "12:00"
+          },
+          {
+            "hora": "12:30"
+          },
+          {
+            "hora": "16:00"
+          },
+          {
+            "hora": "16:30"
+          },
+          {
+            "hora": "19:00"
+          },
+          {
+            "hora": "22:00"
+          },
+          {
+            "hora": "16:15"
+          },
+          {
+            "hora": "18:30"
+          },
+          {
+            "hora": "18:45"
+          }
+        ]
+      }
+    }
+  ],
+  "proximos_estrenos": [
+    {
+      "titulo": "Vengadores: Doomsday",
+      "url": "https://filmax.admit-one.eu/?p=tickets&perfCode=224074",
+      "caratula": "",
+      "sinopsis": "",
+      "fecha_estreno": "2026-12-17",
+      "anio": "2026",
+      "duracion": "150 min",
+      "directores": [
+        "Andy Park",
+        "Anthony Russo",
+        "Joe Russo"
+      ],
+      "genero": "Acción, Aventura, Ciencia Ficción",
+      "actores": [
+        "Robert Downey Jr.",
+        "Chris Hemsworth",
+        "Pedro Pascal",
+        "Vanessa Kirby",
+        "Anthony Mackie",
+        "Sebastian Stan",
+        "Letitia Wright",
+        "Paul Rudd",
+        "Wyatt Russell"
+      ],
+      "horarios": {}
+    },
+    {
+      "titulo": "Dune: Parte Tres",
+      "url": "https://filmax.admit-one.eu/?p=tickets&perfCode=224242",
+      "caratula": "",
+      "sinopsis": "",
+      "fecha_estreno": "2026-12-18",
+      "anio": "2026",
+      "duracion": "150 min",
+      "directores": [
+        "Denis Villeneuve"
+      ],
+      "genero": "Acción, Aventura, Ciencia Ficción, Drama, Thriller",
+      "actores": [
+        "Timothée Chalamet",
+        "Zendaya",
+        "Florence Pugh",
+        "Javier Bardem",
+        "Jason Momoa",
+        "Rebecca Ferguson",
+        "Robert Pattinson",
+        "Anya Taylor-Joy"
+      ],
+      "horarios": {}
+    },
+    {
+      "titulo": "Polar express",
+      "url": "https://filmax.admit-one.eu/?p=tickets&perfCode=223276",
+      "caratula": "",
+      "sinopsis": "EVENTO ESPECIAL Por primera vez podrás sentir la película POLAR EXPRESS en 4DX 3D con butacas en movimiento, efectos de nieve, agua, luz, olores, aire, calor… ¡Será como estar dentro del tren! No pierdas esta oportunidad única para disfrutar de la experiencia con toda la familia. Viaja al polo norte en el Polar Express sólo en los Cines Filmax Granvia. Con tu entrada tendrás de regalo el billete de tren como el que aparece en la película. ¡¡¡Al finalizar la película tendrás un suculento chocolate caliente para quitarte el frio de la nieve!!! ESPECIAL NOCHEBUENA Disfruta de la película y hazte una foto con nuestro PAPA NOEL, y alguna sorpresa mas....te esperamos Sinopsis de la película: La noche de Nochebuena es mágica. Los niños desean conocer a Santa Claus y viajar al Polo Norte. En 'Polar Express' la ficción va más allá de la realidad. Es una Nochebuena especial y un niño espera, impaciente, que Santa Claus entre por su ventana. No será él el que lo visite, sino el Polar Express…",
+      "fecha_estreno": "2026-11-20",
+      "anio": "2004",
+      "duracion": "100 min",
+      "directores": [
+        "Robert Zemeckis"
+      ],
+      "genero": "Animación, Aventura, Comedia, Familiar, Fantasía, Musical",
+      "actores": [
+        "Tom Hanks",
+        "Chris Coppola",
+        "Michael Jeter",
+        "Nona Gaye",
+        "Peter Scolari",
+        "Leslie Zemeckis",
+        "Eddie Deezen"
+      ],
+      "horarios": {}
+    },
+    {
+      "titulo": "King",
+      "url": "https://filmax.admit-one.eu/?p=tickets&perfCode=224113",
+      "caratula": "",
+      "sinopsis": "SESIONES ESPECIALES EN 4DX, CONSULTA CARTELERA Sinopsis Una nueva experiencia de Shah Rukh Khan. Un mentor y su aprendiz emprenden un peligroso viaje que pondrá a prueba sus límites. Frente a adversidades extremas y entornos implacables, tendrán que luchar por sobrevivir contra todo pronóstico.",
+      "fecha_estreno": "2026-12-24",
+      "anio": "2026",
+      "duracion": "197 min",
+      "directores": [
+        "Siddharth Anand"
+      ],
+      "genero": "Acción, Drama, Romance, Thriller",
+      "actores": [
+        "Shah Rukh Khan",
+        "Deepika Padukone",
+        "Abhishek Bachchan"
+      ],
+      "horarios": {}
+    },
+    {
+      "titulo": "Desmadre en la granja",
+      "url": "https://filmax.admit-one.eu/?p=tickets&perfCode=224249",
+      "caratula": "",
+      "sinopsis": "",
+      "fecha_estreno": "2026-12-18",
+      "anio": "2025",
+      "duracion": "95 min",
+      "directores": [
+        "Andy Serkis"
+      ],
+      "genero": "Animación, Aventura, Comedia, Drama, Familiar, Fantasía, Misterio",
+      "actores": [
+        "Seth Rogen",
+        "Woody Harrelson",
+        "Andy Serkis",
+        "Steve Buscemi",
+        "Kieran Culkin"
+      ],
+      "horarios": {}
+    },
+    {
+      "titulo": "Hechizo: Bienvenidos a Hexe",
+      "url": "https://filmax.admit-one.eu/?p=tickets&perfCode=224344",
+      "caratula": "",
+      "sinopsis": "",
+      "fecha_estreno": "2026-11-27",
+      "anio": "2026",
+      "duracion": "109 min",
+      "directores": [
+        "Fawn Veerasunthorn",
+        "Jason Hand",
+        "Josie Trinidad"
+      ],
+      "genero": "Animación, Aventura, Comedia, Familiar, Fantasía",
+      "actores": [
+        "Hailee Steinfeld",
+        "Walton Goggins",
+        "Jodie Foster",
+        "Rashida Jones",
+        "Tracey Ullman",
+        "Stephen Fry"
+      ],
+      "horarios": {}
+    },
+    {
+      "titulo": "Ahora los suegros son ellos",
+      "url": "https://filmax.admit-one.eu/?p=tickets&perfCode=224270",
+      "caratula": "",
+      "sinopsis": "",
+      "fecha_estreno": "2026-11-27",
+      "anio": "2026",
+      "duracion": "106 min",
+      "directores": [
+        "John Hamburg"
+      ],
+      "genero": "Comedia",
+      "actores": [
+        "Robert De Niro",
+        "Ben Stiller",
+        "Ariana Grande",
+        "Teri Polo",
+        "Blythe Danner",
+        "Owen Wilson"
+      ],
+      "horarios": {}
+    },
+    {
+      "titulo": "Los juegos del hambre: Amanecer en la cosecha",
+      "url": "https://filmax.admit-one.eu/?p=tickets&perfCode=224241",
+      "caratula": "",
+      "sinopsis": "",
+      "fecha_estreno": "2026-11-20",
+      "anio": "2026",
+      "duracion": "158 min",
+      "directores": [
+        "Francis Lawrence"
+      ],
+      "genero": "Acción, Aventura, Ciencia Ficción, Drama, Fantasía, Thriller",
+      "actores": [
+        "Joseph Zada",
+        "Mckenna Grace",
+        "Ralph Fiennes",
+        "Jesse Plemons",
+        "Elle Fanning",
+        "Whitney Peak"
+      ],
+      "horarios": {}
+    },
+    {
+      "titulo": "Superthings: La película",
+      "url": "https://filmax.admit-one.eu/?p=tickets&perfCode=224262",
+      "caratula": "",
+      "sinopsis": "",
+      "fecha_estreno": "2026-10-22",
+      "anio": "2026",
+      "duracion": "93 min",
+      "directores": [
+        "Víctor Monigote"
+      ],
+      "genero": "Acción, Animación, Familiar",
+      "actores": [
+        "Ana Morgade",
+        "Brays Efe",
+        "Marc Gómez"
+      ],
+      "horarios": {}
+    },
+    {
+      "titulo": "La bola negra",
+      "url": "https://filmax.admit-one.eu/?p=tickets&perfCode=224311",
+      "caratula": "",
+      "sinopsis": "",
+      "fecha_estreno": "2026-09-25",
+      "anio": "2026",
+      "duracion": "159 min",
+      "directores": [
+        "Javier Ambrossi",
+        "Javier Calvo"
+      ],
+      "genero": "Bélico, Drama, Histórico, Musical, Romance",
+      "actores": [
+        "Guitarricadelafuente",
+        "Miguel Bernardeau",
+        "Carlos González",
+        "Milo Quifes",
+        "Penélope Cruz",
+        "Glenn Close",
+        "Lola Dueñas",
+        "Lorenzo Zurzolo",
+        "Yenesi",
+        "Julio Torres"
+      ],
+      "horarios": {}
+    },
+    {
+      "titulo": "Sucederá esta noche",
+      "url": "https://filmax.admit-one.eu/?p=tickets&perfCode=224346",
+      "caratula": "",
+      "sinopsis": "",
+      "fecha_estreno": "2026-12-25",
+      "anio": "2026",
+      "duracion": "104 min",
+      "directores": [
+        "Nanni Moretti"
+      ],
+      "genero": "Drama, Romance",
+      "actores": [
+        "Louis Garrel",
+        "Jasmine Trinca",
+        "Angela Finocchiaro"
+      ],
+      "horarios": {}
+    },
+    {
+      "titulo": "Año cero: El nacimiento de Cristo",
+      "url": "https://filmax.admit-one.eu/?p=tickets&perfCode=224308",
+      "caratula": "",
+      "sinopsis": "",
+      "fecha_estreno": "2026-12-25",
+      "anio": "2026",
+      "duracion": "115 min",
+      "directores": [
+        "Alejandro Monteverde"
+      ],
+      "genero": "Drama, Thriller",
+      "actores": [
+        "Deva Cassel",
+        "Sam Worthington",
+        "Ben Mendelsohn",
+        "Gael García Bernal",
+        "Jim Caviezel"
+      ],
+      "horarios": {}
+    },
+    {
+      "titulo": "Puedes verlo todo",
+      "url": "https://filmax.admit-one.eu/?p=tickets&perfCode=224247",
+      "caratula": "",
+      "sinopsis": "",
+      "fecha_estreno": "2026-12-25",
+      "anio": "2026",
+      "duracion": "174 min",
+      "directores": [
+        "Lance Oppenheim",
+        "Nathan Fielder"
+      ],
+      "genero": "Biográfico, Comedia, Crimen, Documental",
+      "actores": [
+        "Amanda Seyfried",
+        "Christopher Abbott",
+        "Nathan Fielder",
+        "Gary Wilmes",
+        "Phillip Andre Botello"
+      ],
+      "horarios": {}
+    },
+    {
+      "titulo": "BTS World Tour 'arirang' in Jakarta: Live Viewing",
+      "url": "https://filmax.admit-one.eu/?p=tickets&perfCode=222337",
+      "caratula": "",
+      "sinopsis": "",
+      "fecha_estreno": "2026-12-29",
+      "anio": "2026",
+      "duracion": "195 min",
+      "directores": [
+        "Jungjae Ha"
+      ],
+      "genero": "Documental, Musical",
+      "actores": [
+        "Jungkook",
+        "Jimin",
+        "SUGA",
+        "j-hope",
+        "V"
+      ],
+      "horarios": {}
+    },
+    {
+      "titulo": "Angry Birds 3: La película",
+      "url": "https://cinesfilmax.com/bio/john-rice",
+      "caratula": "",
+      "sinopsis": "",
+      "fecha_estreno": "2027-01-01",
+      "anio": "2026",
+      "duracion": "96 min",
+      "directores": [
+        "John Rice"
+      ],
+      "genero": "Acción, Animación, Aventura, Comedia, Familiar, Fantasía",
+      "actores": [
+        "Jason Sudeikis",
+        "Josh Gad",
+        "Emma Myers",
+        "Keke Palmer",
+        "Lily James"
+      ],
+      "horarios": {}
+    },
+    {
+      "titulo": "Perfectos conocidos",
+      "url": "https://cinesfilmax.com/bio/javier-fesser",
+      "caratula": "",
+      "sinopsis": "",
+      "fecha_estreno": "2027-01-01",
+      "anio": "2027",
+      "duracion": "112 min",
+      "directores": [
+        "Javier Fesser"
+      ],
+      "genero": "Comedia",
+      "actores": [
+        "Ernesto Alterio",
+        "Juana Acosta",
+        "Elena Irureta",
+        "Miguel Rellán",
+        "Manuel Morón",
+        "Jorge Usón",
+        "Athenea Mata"
+      ],
+      "horarios": {}
+    },
+    {
+      "titulo": "Licántropo",
+      "url": "https://filmax.admit-one.eu/?p=tickets&perfCode=224362",
+      "caratula": "",
+      "sinopsis": "",
+      "fecha_estreno": "2027-01-08",
+      "anio": "2026",
+      "duracion": "120 min",
+      "directores": [
+        "Robert Eggers"
+      ],
+      "genero": "Terror",
+      "actores": [
+        "Aaron Taylor-Johnson",
+        "Ralph Ineson",
+        "Willem Dafoe",
+        "Lily-Rose Depp",
+        "Bodhi Rae Breathnach",
+        "Jack Morris"
+      ],
+      "horarios": {}
+    },
+    {
+      "titulo": "Asterix: The Kingdom of Nubia",
+      "url": "https://cinesfilmax.com/bio/alexandre-heboyan",
+      "caratula": "",
+      "sinopsis": "",
+      "fecha_estreno": "2027-01-15",
+      "anio": "2026",
+      "duracion": "86 min",
+      "directores": [
+        "Alexandre Heboyan"
+      ],
+      "genero": "Animación",
+      "actores": [
+        "Christian Clavier",
+        "François-Xavier Demaison",
+        "John Innes",
+        "Issa Doumbia",
+        "Eyed Meguedmini"
+      ],
+      "horarios": {}
+    },
+    {
+      "titulo": "The Beekeeper 2",
+      "url": "https://cinesfilmax.com/bio/timo-tjahjanto",
+      "caratula": "",
+      "sinopsis": "",
+      "fecha_estreno": "2027-01-15",
+      "anio": "2027",
+      "duracion": "116 min",
+      "directores": [
+        "Timo Tjahjanto"
+      ],
+      "genero": "Acción, Crimen, Thriller",
+      "actores": [
+        "Jason Statham",
+        "Yara Shahidi",
+        "Emmy Raver-Lampman",
+        "Jeremy Irons",
+        "Pom Klementieff"
+      ],
+      "horarios": {}
+    },
+    {
+      "titulo": "Yo soy Rocky",
+      "url": "https://cinesfilmax.com/bio/peter-farrelly",
+      "caratula": "",
+      "sinopsis": "",
+      "fecha_estreno": "2027-01-22",
+      "anio": "2026",
+      "duracion": "127 min",
+      "directores": [
+        "Peter Farrelly"
+      ],
+      "genero": "Biográfico, Deporte, Drama",
+      "actores": [
+        "AnnaSophia Robb",
+        "P.J. Byrne",
+        "Jay Duplass",
+        "Matt Dillon",
+        "Tracy Letts",
+        "Toby Kebbell"
+      ],
+      "horarios": {}
+    },
+    {
+      "titulo": "La Bayadère. Ballet Ópera de París 26/27",
+      "url": "https://filmax.admit-one.eu/?p=tickets&perfCode=215819",
+      "caratula": "",
+      "sinopsis": "",
+      "fecha_estreno": "2027-01-31",
+      "anio": "2026",
+      "duracion": "125 min",
+      "directores": [
+        "Rudolf Nureyev"
+      ],
+      "genero": "Ballet",
+      "actores": [
+        "Dorothée Gilbert",
+        "Hugo Marchand",
+        "Roxane Stojanov"
+      ],
+      "horarios": {}
+    },
+    {
+      "titulo": "Ice Age: en ebullición",
+      "url": "https://cinesfilmax.com/bio/john-c-donkin",
+      "caratula": "",
+      "sinopsis": "",
+      "fecha_estreno": "2027-02-05",
+      "anio": "2027",
+      "duracion": "103 min",
+      "directores": [
+        "John C. Donkin"
+      ],
+      "genero": "Animación, Aventura, Comedia, Familiar",
+      "actores": [
+        "Ray Romano",
+        "Simon Pegg",
+        "John Leguizamo",
+        "Denis Leary",
+        "Queen Latifah"
+      ],
+      "horarios": {}
+    },
+    {
+      "titulo": "Narnia: El sobrino del mago",
+      "url": "https://cinesfilmax.com/bio/greta-gerwig",
+      "caratula": "",
+      "sinopsis": "",
+      "fecha_estreno": "2027-02-12",
+      "anio": "2027",
+      "duracion": "",
+      "directores": [
+        "Greta Gerwig"
+      ],
+      "genero": "Aventura, Familiar, Fantasía",
+      "actores": [
+        "Emma Mackey",
+        "Carey Mulligan",
+        "David McKenna",
+        "Beatrice Campbell",
+        "Tom Bonington"
+      ],
+      "horarios": {}
+    },
+    {
+      "titulo": "EPiC: Elvis Presley in Concert",
+      "url": "https://filmax.admit-one.eu/?p=tickets&perfCode=224453",
+      "caratula": "",
+      "sinopsis": "Esto es más que una película y un concierto. Es EPiC: Elvis Presley in Concert. Del visionario director Baz Luhrmann llega el evento cinematográfico definitivo para los amantes de la música: EPiC: Elvis Presley in Concert. Olvida todo lo que has visto hasta ahora; esto no es una película biográfica con actores, es Elvis Presley en estado puro. A través de grabaciones perdidas de los años 70, archivos personales de Graceland nunca antes vistos y material restaurado de sus legendarias residencias en Las Vegas y de gira, vivirás la experiencia de estar en primera fila en sus conciertos más icónicos. Pero EPiC va más allá: por primera vez, la historia es narrada por el propio Elvis, gracias a grabaciones de audio privadas recientemente descubiertas. Baz Luhrmann, director de ELVIS (2022), junto a su colaborador de muchos años y editor Jonathan Redmond, ha creado una celebración absolutamente sublime de Elvis en la etapa final de su carrera, a partir de más de 60 horas de grabaciones de conciertos. Sin entrevistas externas, sin interrupciones. Solo la energía y la voz que cambió el mundo. Una inmersión total en el hombre detrás del mito. Presentación de la película a cargo de Javier Valenzuela, socio de Club Elvis y gran conocedor de la obra del Rey. solo el viernes 27 en el pase de las 20:30",
+      "fecha_estreno": "2027-02-19",
+      "anio": "2025",
+      "duracion": "96 min",
+      "directores": [
+        "Baz Luhrmann"
+      ],
+      "genero": "Documental, Musical",
+      "actores": [
+        "Elvis Presley"
+      ],
+      "horarios": {}
+    },
+    {
+      "titulo": "Cocomelon: La película",
+      "url": "https://cinesfilmax.com/bio/kathleen-thorson-good",
+      "caratula": "",
+      "sinopsis": "",
+      "fecha_estreno": "2027-02-19",
+      "anio": "2027",
+      "duracion": "99 min",
+      "directores": [
+        "Kathleen Thorson Good"
+      ],
+      "genero": "Animación, Aventura, Comedia, Familiar, Musical",
+      "actores": [
+        "Nicholas Hoult",
+        "Ike Barinholtz",
+        "Rhys Darby",
+        "Connor Esterson",
+        "Sarah Sherman"
+      ],
+      "horarios": {}
+    },
+    {
+      "titulo": "Notre-Dame de París. Ballet Ópera de París 26/27",
+      "url": "https://filmax.admit-one.eu/?p=tickets&perfCode=215821",
+      "caratula": "",
+      "sinopsis": "",
+      "fecha_estreno": "2027-03-14",
+      "anio": "2026",
+      "duracion": "90 min",
+      "directores": [
+        "Roland Petit"
+      ],
+      "genero": "Ballet",
+      "actores": [
+        "Amandine Albisson",
+        "Hugo Marchand",
+        "Pablo Legasa",
+        "Antonio Conforti"
+      ],
+      "horarios": {}
+    },
+    {
+      "titulo": "Talento para matar",
+      "url": "https://filmax.admit-one.eu/?p=tickets&perfCode=224312",
+      "caratula": "",
+      "sinopsis": "",
+      "fecha_estreno": "2026-12-18",
+      "anio": "2026",
+      "duracion": "106 min",
+      "directores": [
+        "Anton Corbijn"
+      ],
+      "genero": "Crimen, Drama, Thriller",
+      "actores": [
+        "Olivia Cooke",
+        "Helen Mirren",
+        "Alden Ehrenreich",
+        "Juliet Stevenson",
+        "James Faulkner",
+        "Brid Brennan"
+      ],
+      "horarios": {}
+    }
+  ]
 }
