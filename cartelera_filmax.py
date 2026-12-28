@@ -19,7 +19,7 @@ SPANISH_MONTHS = {
     "enero": 1, "febrero": 2, "marzo": 3, "abril": 4,
     "mayo": 5, "junio": 6, "julio": 7, "agosto": 8,
     "septiembre": 9, "setiembre": 9, "octubre": 10,
-    "noviembre": 11, "diciembre": 12,
+    "noviembre": 11, "diciembre": 12
 }
 
 KNOWN_FORMATS = ("4DX 3D", "4DX", "SCREENX", "VOSE", "VOSI", "DIGITAL", "3D", "BALLET")
@@ -194,7 +194,7 @@ def extract_media_from_imdb(card: Tag, caratula: str) -> dict[str, str]:
     return {
         "imdb_id": imdb_id,
         "trailer": f"https://bizcochito.es/{imdb_id}.mp4",
-        "fanart": f"https://bizcochito.es/{imdb_id}.webp",
+        "fanart": f"https://bizcochito.es/{imdb_id}.webp"
     }
 
 def scrape_cartelera(html: str, base_url: str) -> dict[str, list[dict[str, Any]]]:
@@ -249,7 +249,7 @@ def scrape_cartelera(html: str, base_url: str) -> dict[str, list[dict[str, Any]]
             **media,
             "sinopsis": sinopsis,
             **meta,
-            "horarios": horarios,
+            "horarios": horarios
         }
 
         if horarios:
@@ -259,5 +259,5 @@ def scrape_cartelera(html: str, base_url: str) -> dict[str, list[dict[str, Any]]
 
     return {
         "en_cartelera": en_cartelera,
-        "proximos_estrenos": proximos_estrenos,
+        "proximos_estrenos": proximos_estrenos
     }
