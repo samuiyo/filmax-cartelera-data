@@ -169,32 +169,35 @@ def extract_sinopsis(card: Tag, h3: Tag) -> str:
     return " ".join(parts)
 
 def extract_media_from_imdb(card: Tag, caratula: str) -> dict[str, str]:
-    """Extrae el atributo imdbid desde .movie-actions y genera URLs de tráiler y fanart."""
+    """Extrae el atributo imdbid desde .movie-actions (o sus hijos) y genera trailer y fanart."""
     imdb_id = ""
 
-    # 1) Busca el atributo imdbid (o data-imdbid) dentro de .movie-actions o cualquier elemento de la tarjeta
+    # 1) Revisa el propio contenedor .movie-actions y sus elementos internos
     actions = card.find(class_="movie-actions")
-    target = actions if actions else card
-    el_with_id = target.find(attrs={"imdbid": True}) or target.find(attrs={"data-imdbid": True})
+    candidates = [actions] + list(actions.find_all(True)) if actions else list(card.find_all(True))
 
-    if el_with_id:
-        raw_id = str(el_with_id.get("imdbid") or el_with_id.get("data-imdbid") or "").strip()
+    for el in candidates:
+        if not el:
+            continue
+        raw_id = str(el.get("imdbid") or el.get("data-imdbid") or "").strip()
         if raw_id:
             imdb_id = raw_id if raw_id.startswith("tt") else f"tt{raw_id}"
+            break
 
-    # 2) Respaldo: busca el patrón ttXXXXXXX en la URL de la carátula
+    # 2) Respaldo: busca el patrón ttXXXXXXX en cualquier texto/atributo de la tarjeta o carátula
     if not imdb_id:
-        match = re.search(r"\b(tt\d{7,9})\b", caratula)
+        match = re.search(r"\b(tt\d{7,9})\b", f"{caratula} {card}")
         if match:
             imdb_id = match.group(1)
 
     if not imdb_id:
         return {"imdb_id": "", "trailer": "", "fanart": ""}
 
+    base_bizcochito = "https://www.bizcochito.es/Films"
     return {
         "imdb_id": imdb_id,
-        "trailer": f"https://bizcochito.es/Films/Trailer/{imdb_id}.mp4",
-        "fanart": f"https://bizcochito.ess/Films/Gallery01/{imdb_id}.webp"
+        "trailer": f"{base_bizcochito}/Trailer/{imdb_id}.mp4",
+        "fanart": f"{base_bizcochito}/Gallery01/{imdb_id}.webp"
     }
 
 def scrape_cartelera(html: str, base_url: str) -> dict[str, list[dict[str, Any]]]:
