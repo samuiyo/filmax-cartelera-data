@@ -193,8 +193,8 @@ def extract_media_from_imdb(card: Tag, caratula: str) -> dict[str, str]:
 
     return {
         "imdb_id": imdb_id,
-        "trailer": f"https://bizcochito.es{imdb_id}.mp4",
-        "fanart": f"https://bizcochito.es{imdb_id}.webp",
+        "trailer": f"https://bizcochito.es/{imdb_id}.mp4",
+        "fanart": f"https://bizcochito.es/{imdb_id}.webp",
     }
 
 def scrape_cartelera(html: str, base_url: str) -> dict[str, list[dict[str, Any]]]:
