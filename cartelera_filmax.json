@@ -29,49 +29,7 @@
         "Wyatt Russell"
       ],
       "horarios": {
-        "2026-12-28": [
-          {
-            "hora": "16:30",
-            "version": "DIGITAL"
-          },
-          {
-            "hora": "17:30",
-            "version": "DIGITAL"
-          },
-          {
-            "hora": "18:45",
-            "version": "DIGITAL"
-          },
-          {
-            "hora": "19:00",
-            "version": "4DX 3D"
-          },
-          {
-            "hora": "21:00",
-            "version": "SCREENX"
-          },
-          {
-            "hora": "21:15",
-            "version": "DIGITAL"
-          },
-          {
-            "hora": "22:15",
-            "version": "4DX 3D"
-          },
-          {
-            "hora": "22:15",
-            "version": "DIGITAL"
-          }
-        ],
         "2026-12-29": [
-          {
-            "hora": "12:00",
-            "version": "4DX 3D"
-          },
-          {
-            "hora": "12:30",
-            "version": "DIGITAL"
-          },
           {
             "hora": "15:45",
             "version": "4DX 3D"
@@ -179,7 +137,15 @@
         ],
         "2027-01-01": [
           {
+            "hora": "16:00",
+            "version": "4DX 3D"
+          },
+          {
             "hora": "19:15",
+            "version": "4DX 3D"
+          },
+          {
+            "hora": "22:15",
             "version": "4DX 3D"
           }
         ],
@@ -218,6 +184,154 @@
             "hora": "22:15",
             "version": "4DX 3D"
           }
+        ],
+        "2027-01-04": [
+          {
+            "hora": "12:00",
+            "version": "4DX 3D"
+          },
+          {
+            "hora": "16:00",
+            "version": "4DX 3D"
+          },
+          {
+            "hora": "22:00",
+            "version": "4DX 3D"
+          }
+        ],
+        "2027-01-05": [
+          {
+            "hora": "12:00",
+            "version": "4DX 3D"
+          },
+          {
+            "hora": "16:00",
+            "version": "4DX 3D"
+          },
+          {
+            "hora": "22:00",
+            "version": "4DX 3D"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "Dune: Parte Tres",
+      "url": "https://cinesfilmax.com/cartelera",
+      "caratula": "https://www.bizcochito.es/img/tt31378509-es-mob.webp",
+      "imdb_id": "tt31378509",
+      "trailer": "https://www.bizcochito.es/Films/Trailer/tt31378509.mp4",
+      "fanart": "https://www.bizcochito.es/Films/Gallery01/tt31378509.webp",
+      "sinopsis": "Diecisiete años después de su ascenso al trono, Paul Atreides reina como el Mesías desde Arrakis mientras la yihad librada en su nombre ha segado miles de millones de vidas. Atormentado por visiones de una extinción inevitable, debe enfrentar una conspiración mortal orquestada por las Bene Gesserit, los Tleilaxu y la Cofradía Espacial. Mientras Chani lidia con el rechazo a un imperio que no reconoce, el regreso de un espectro del pasado amenaza con desestabilizarlo todo. El Camino Dorado exige ahora un sacrificio final: su humanidad o el caos absoluto. La arena ya no promete redención, solo el peso de profecías quebradas.",
+      "fecha_estreno": "2026-12-18",
+      "anio": "2026",
+      "duracion": "150 min",
+      "directores": [
+        "Denis Villeneuve"
+      ],
+      "genero": "Acción, Aventura, Ciencia Ficción, Drama, Thriller",
+      "actores": [
+        "Timothée Chalamet",
+        "Zendaya",
+        "Florence Pugh",
+        "Javier Bardem",
+        "Jason Momoa",
+        "Rebecca Ferguson",
+        "Robert Pattinson",
+        "Anya Taylor-Joy"
+      ],
+      "horarios": {
+        "2026-12-29": [
+          {
+            "hora": "16:30",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "19:25",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "20:00",
+            "version": "4DX"
+          },
+          {
+            "hora": "22:00",
+            "version": "4DX"
+          },
+          {
+            "hora": "22:00",
+            "version": "DIGITAL"
+          }
+        ],
+        "2026-12-30": [
+          {
+            "hora": "12:30",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "16:30",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "19:25",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "20:00",
+            "version": "4DX"
+          },
+          {
+            "hora": "22:00",
+            "version": "4DX"
+          },
+          {
+            "hora": "22:00",
+            "version": "DIGITAL"
+          }
+        ],
+        "2026-12-31": [
+          {
+            "hora": "12:30",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "16:00",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "18:30",
+            "version": "4DX"
+          }
+        ],
+        "2027-01-01": [
+          {
+            "hora": "21:00",
+            "version": "4DX"
+          }
+        ],
+        "2027-01-02": [
+          {
+            "hora": "22:30",
+            "version": "4DX"
+          }
+        ],
+        "2027-01-03": [
+          {
+            "hora": "22:30",
+            "version": "4DX"
+          }
+        ],
+        "2027-01-04": [
+          {
+            "hora": "22:30",
+            "version": "DIGITAL"
+          }
+        ],
+        "2027-01-05": [
+          {
+            "hora": "22:30",
+            "version": "DIGITAL"
+          }
         ]
       }
     },
@@ -246,37 +360,7 @@
         "Awkwafina"
       ],
       "horarios": {
-        "2026-12-28": [
-          {
-            "hora": "18:15",
-            "version": "SCREENX"
-          },
-          {
-            "hora": "19:30",
-            "version": "DIGITAL"
-          },
-          {
-            "hora": "20:30",
-            "version": "DIGITAL"
-          },
-          {
-            "hora": "21:45",
-            "version": "DIGITAL"
-          },
-          {
-            "hora": "22:45",
-            "version": "4DX"
-          }
-        ],
         "2026-12-29": [
-          {
-            "hora": "12:00",
-            "version": "4DX"
-          },
-          {
-            "hora": "12:30",
-            "version": "DIGITAL"
-          },
           {
             "hora": "16:00",
             "version": "DIGITAL"
@@ -322,10 +406,6 @@
           {
             "hora": "18:15",
             "version": "SCREENX"
-          },
-          {
-            "hora": "19:15",
-            "version": "4DX"
           },
           {
             "hora": "19:30",
@@ -373,120 +453,102 @@
             "hora": "18:45",
             "version": "DIGITAL"
           }
-        ]
-      }
-    },
-    {
-      "titulo": "Dune: Parte Tres",
-      "url": "https://cinesfilmax.com/cartelera",
-      "caratula": "https://www.bizcochito.es/img/tt31378509-es-mob.webp",
-      "imdb_id": "tt31378509",
-      "trailer": "https://www.bizcochito.es/Films/Trailer/tt31378509.mp4",
-      "fanart": "https://www.bizcochito.es/Films/Gallery01/tt31378509.webp",
-      "sinopsis": "Diecisiete años después de su ascenso al trono, Paul Atreides reina como el Mesías desde Arrakis mientras la yihad librada en su nombre ha segado miles de millones de vidas. Atormentado por visiones de una extinción inevitable, debe enfrentar una conspiración mortal orquestada por las Bene Gesserit, los Tleilaxu y la Cofradía Espacial. Mientras Chani lidia con el rechazo a un imperio que no reconoce, el regreso de un espectro del pasado amenaza con desestabilizarlo todo. El Camino Dorado exige ahora un sacrificio final: su humanidad o el caos absoluto. La arena ya no promete redención, solo el peso de profecías quebradas.",
-      "fecha_estreno": "2026-12-18",
-      "anio": "2026",
-      "duracion": "150 min",
-      "directores": [
-        "Denis Villeneuve"
-      ],
-      "genero": "Acción, Aventura, Ciencia Ficción, Drama, Thriller",
-      "actores": [
-        "Timothée Chalamet",
-        "Zendaya",
-        "Florence Pugh",
-        "Javier Bardem",
-        "Jason Momoa",
-        "Rebecca Ferguson",
-        "Robert Pattinson",
-        "Anya Taylor-Joy"
-      ],
-      "horarios": {
-        "2026-12-28": [
+        ],
+        "2027-01-01": [
           {
             "hora": "16:30",
-            "version": "DIGITAL"
+            "version": "4DX"
           },
           {
-            "hora": "19:25",
-            "version": "DIGITAL"
+            "hora": "19:15",
+            "version": "4DX"
+          }
+        ],
+        "2027-01-02": [
+          {
+            "hora": "12:00",
+            "version": "4DX"
+          },
+          {
+            "hora": "16:30",
+            "version": "4DX"
+          },
+          {
+            "hora": "19:15",
+            "version": "4DX"
           },
           {
             "hora": "20:00",
             "version": "4DX"
           },
           {
-            "hora": "22:00",
+            "hora": "21:45",
+            "version": "4DX"
+          }
+        ],
+        "2027-01-03": [
+          {
+            "hora": "12:00",
             "version": "4DX"
           },
           {
-            "hora": "22:00",
-            "version": "DIGITAL"
-          }
-        ],
-        "2026-12-29": [
-          {
-            "hora": "12:30",
-            "version": "DIGITAL"
-          },
-          {
             "hora": "16:30",
-            "version": "DIGITAL"
+            "version": "4DX"
           },
           {
-            "hora": "19:25",
-            "version": "DIGITAL"
+            "hora": "19:15",
+            "version": "4DX"
           },
           {
             "hora": "20:00",
             "version": "4DX"
           },
           {
-            "hora": "22:00",
+            "hora": "21:45",
+            "version": "4DX"
+          }
+        ],
+        "2027-01-04": [
+          {
+            "hora": "12:00",
             "version": "4DX"
           },
           {
-            "hora": "22:00",
-            "version": "DIGITAL"
-          }
-        ],
-        "2026-12-30": [
-          {
-            "hora": "12:30",
-            "version": "DIGITAL"
-          },
-          {
             "hora": "16:30",
-            "version": "DIGITAL"
+            "version": "4DX"
           },
           {
-            "hora": "19:25",
-            "version": "DIGITAL"
+            "hora": "19:20",
+            "version": "4DX"
           },
           {
             "hora": "20:00",
             "version": "4DX"
           },
           {
-            "hora": "22:00",
+            "hora": "22:15",
+            "version": "4DX"
+          }
+        ],
+        "2027-01-05": [
+          {
+            "hora": "12:00",
             "version": "4DX"
           },
           {
-            "hora": "22:00",
-            "version": "DIGITAL"
-          }
-        ],
-        "2026-12-31": [
-          {
-            "hora": "12:30",
-            "version": "DIGITAL"
+            "hora": "16:30",
+            "version": "4DX"
           },
           {
-            "hora": "16:00",
-            "version": "DIGITAL"
+            "hora": "19:20",
+            "version": "4DX"
           },
           {
-            "hora": "18:30",
+            "hora": "20:00",
+            "version": "4DX"
+          },
+          {
+            "hora": "22:15",
             "version": "4DX"
           }
         ]
@@ -519,15 +581,7 @@
       "horarios": {
         "2026-12-29": [
           {
-            "hora": "12:00",
-            "version": "4DX 3D"
-          },
-          {
             "hora": "16:00",
-            "version": "4DX 3D"
-          },
-          {
-            "hora": "18:00",
             "version": "4DX 3D"
           }
         ],
@@ -546,6 +600,12 @@
             "hora": "12:00",
             "version": "4DX 3D"
           },
+          {
+            "hora": "16:00",
+            "version": "4DX 3D"
+          }
+        ],
+        "2027-01-01": [
           {
             "hora": "16:00",
             "version": "4DX 3D"
@@ -571,11 +631,33 @@
             "version": "4DX 3D"
           },
           {
+            "hora": "16:00",
+            "version": "4DX 3D"
+          },
+          {
             "hora": "18:00",
             "version": "4DX 3D"
           }
         ],
         "2027-01-04": [
+          {
+            "hora": "12:00",
+            "version": "4DX 3D"
+          },
+          {
+            "hora": "16:00",
+            "version": "4DX 3D"
+          },
+          {
+            "hora": "18:00",
+            "version": "4DX 3D"
+          }
+        ],
+        "2027-01-05": [
+          {
+            "hora": "12:00",
+            "version": "4DX 3D"
+          },
           {
             "hora": "16:00",
             "version": "4DX 3D"
@@ -638,21 +720,7 @@
         "Abhishek Bachchan"
       ],
       "horarios": {
-        "2026-12-28": [
-          {
-            "hora": "18:15",
-            "version": "VOSE"
-          },
-          {
-            "hora": "21:45",
-            "version": "VOSE"
-          }
-        ],
         "2026-12-29": [
-          {
-            "hora": "12:00",
-            "version": "VOSE"
-          },
           {
             "hora": "16:00",
             "version": "VOSE"
@@ -689,24 +757,6 @@
             "hora": "17:00",
             "version": "VOSE"
           }
-        ],
-        "2027-01-01": [
-          {
-            "hora": "21:30",
-            "version": "4DX"
-          }
-        ],
-        "2027-01-03": [
-          {
-            "hora": "21:40",
-            "version": "4DX"
-          }
-        ],
-        "2027-01-09": [
-          {
-            "hora": "20:30",
-            "version": "4DX"
-          }
         ]
       }
     },
@@ -733,12 +783,6 @@
         "Kieran Culkin"
       ],
       "horarios": {
-        "2026-12-29": [
-          {
-            "hora": "12:30",
-            "version": "DIGITAL"
-          }
-        ],
         "2026-12-30": [
           {
             "hora": "12:30",
@@ -779,12 +823,6 @@
         "Stephen Fry"
       ],
       "horarios": {
-        "2026-12-28": [
-          {
-            "hora": "19:30",
-            "version": "DIGITAL"
-          }
-        ],
         "2026-12-29": [
           {
             "hora": "16:30",
@@ -887,16 +925,6 @@
         "Whitney Peak"
       ],
       "horarios": {
-        "2026-12-28": [
-          {
-            "hora": "20:00",
-            "version": "DIGITAL"
-          },
-          {
-            "hora": "22:15",
-            "version": "DIGITAL"
-          }
-        ],
         "2026-12-29": [
           {
             "hora": "20:00",
@@ -942,12 +970,6 @@
         "Marc Gómez"
       ],
       "horarios": {
-        "2026-12-29": [
-          {
-            "hora": "12:30",
-            "version": "DIGITAL"
-          }
-        ],
         "2026-12-30": [
           {
             "hora": "12:30",
@@ -1067,17 +1089,7 @@
         "Jim Caviezel"
       ],
       "horarios": {
-        "2026-12-28": [
-          {
-            "hora": "18:30",
-            "version": "DIGITAL"
-          }
-        ],
         "2026-12-29": [
-          {
-            "hora": "12:30",
-            "version": "DIGITAL"
-          },
           {
             "hora": "16:00",
             "version": "DIGITAL"
@@ -1149,37 +1161,6 @@
           {
             "hora": "16:30",
             "version": "VOSE"
-          }
-        ]
-      }
-    },
-    {
-      "titulo": "BTS World Tour 'arirang' in Jakarta: Live Viewing",
-      "url": "https://cinesfilmax.com/cartelera",
-      "caratula": "https://www.bizcochito.es/img/tt50488328-es-pos.webp",
-      "imdb_id": "tt50488328",
-      "trailer": "https://www.bizcochito.es/Films/Trailer/tt50488328.mp4",
-      "fanart": "https://www.bizcochito.es/Films/Gallery01/tt50488328.webp",
-      "sinopsis": "Termina el año con un final espectacular: BTS LIVE en el cine. El viaje que bate récords sigue adelante, ya que la gira de BTS por Asia, que está haciendo historia, llega a la pantalla grande. Únete a BTS en la gran final de fin de año en Yakarta en diciembre y disfruta de las impresionantes presentaciones y la energía electrizante de la gira de estadios de BTS. No te pierdas la oportunidad de ver BTS WORLD TOUR 'ARIRANG' en todo su esplendor en los cines de todo el mundo.",
-      "fecha_estreno": "2026-12-29",
-      "anio": "2026",
-      "duracion": "195 min",
-      "directores": [
-        "Jungjae Ha"
-      ],
-      "genero": "Documental, Musical",
-      "actores": [
-        "Jungkook",
-        "Jimin",
-        "SUGA",
-        "j-hope",
-        "V"
-      ],
-      "horarios": {
-        "2026-12-29": [
-          {
-            "hora": "12:45",
-            "version": "VOSI"
           }
         ]
       }
@@ -1302,7 +1283,7 @@
       "imdb_id": "tt35003538",
       "trailer": "https://www.bizcochito.es/Films/Trailer/tt35003538.mp4",
       "fanart": "https://www.bizcochito.es/Films/Gallery01/tt35003538.webp",
-      "sinopsis": "\"Único pase el sábado 20 a las 20.00\" Del visionario director Baz Luhrmann llega el evento cinematográfico definitivo para los amantes de la música: EPiC: Elvis Presley in Concert. Olvida todo lo que has visto hasta ahora; esto no es una película biográfica con actores, es Elvis Presley en estado puro. A través de grabaciones perdidas de los años 70, archivos personales de Graceland nunca antes vistos y material restaurado de sus legendarias residencias en Las Vegas y de gira, vivirás la experiencia de estar en primera fila en sus conciertos más icónicos. Pero EPiC va más allá: por primera vez, la historia es narrada por el propio Elvis, gracias a grabaciones de audio privadas recientemente descubiertas. Baz Luhrmann, director de ELVIS (2022), junto a su colaborador de muchos años y editor Jonathan Redmond, ha creado una celebración absolutamente sublime de Elvis en la etapa final de su carrera, a partir de más de 60 horas de grabaciones de conciertos. Sin entrevistas externas, sin interrupciones. Solo la energía y la voz que cambió el mundo. Una inmersión total en el hombre detrás del mito. \"Único pase el sábado 20 a las 20.00\" Del visionario director Baz Luhrmann llega el evento cinematográfico definitivo para los amantes de la música: EPiC: Elvis Presley in Concert. Olvida todo lo que has visto hasta ahora; esto no es una película biográfica con actores, es Elvis Presley en estado puro. A través de grabaciones perdidas de los años 70, archivos personales de Graceland nunca antes vistos y material restaurado de sus legendarias residencias en Las Vegas y de gira, vivirás la experiencia de estar en primera fila en sus conciertos más icónicos. Pero EPiC va más allá: por primera vez, la historia es narrada por el propio Elvis, gracias a grabaciones de audio privadas recientemente descubiertas. Baz Luhrmann, director de ELVIS (2022), junto a su colaborador de muchos años y editor Jonathan Redmond, ha creado una celebración absolutamente sublime de Elvis en la etapa final de su carrera, a partir de más de 60 horas de grabaciones de conciertos. Sin entrevistas externas, sin interrupciones. Solo la energía y la voz que cambió el mundo. Una inmersión total en el hombre detrás del mito.",
+      "sinopsis": "\"Único pase el sábado 20 de febrero a las 20.00 en VOSE con motivo de la celebración del primer aniversario de su estreno\" Del visionario director Baz Luhrmann llega el evento cinematográfico definitivo para los amantes de la música: EPiC: Elvis Presley in Concert. Olvida todo lo que has visto hasta ahora; esto no es una película biográfica con actores, es Elvis Presley en estado puro. A través de grabaciones perdidas de los años 70, archivos personales de Graceland nunca antes vistos y material restaurado de sus legendarias residencias en Las Vegas y de gira, vivirás la experiencia de estar en primera fila en sus conciertos más icónicos. Pero EPiC va más allá: por primera vez, la historia es narrada por el propio Elvis, gracias a grabaciones de audio privadas recientemente descubiertas. Baz Luhrmann, director de ELVIS (2022), junto a su colaborador de muchos años y editor Jonathan Redmond, ha creado una celebración absolutamente sublime de Elvis en la etapa final de su carrera, a partir de más de 60 horas de grabaciones de conciertos. Sin entrevistas externas, sin interrupciones. Solo la energía y la voz que cambió el mundo. Una inmersión total en el hombre detrás del mito. \"Único pase el sábado 20 de febrero a las 20.00 en VOSE con motivo de la celebración del primer aniversario de su estreno\" Del visionario director Baz Luhrmann llega el evento cinematográfico definitivo para los amantes de la música: EPiC: Elvis Presley in Concert. Olvida todo lo que has visto hasta ahora; esto no es una película biográfica con actores, es Elvis Presley en estado puro. A través de grabaciones perdidas de los años 70, archivos personales de Graceland nunca antes vistos y material restaurado de sus legendarias residencias en Las Vegas y de gira, vivirás la experiencia de estar en primera fila en sus conciertos más icónicos. Pero EPiC va más allá: por primera vez, la historia es narrada por el propio Elvis, gracias a grabaciones de audio privadas recientemente descubiertas. Baz Luhrmann, director de ELVIS (2022), junto a su colaborador de muchos años y editor Jonathan Redmond, ha creado una celebración absolutamente sublime de Elvis en la etapa final de su carrera, a partir de más de 60 horas de grabaciones de conciertos. Sin entrevistas externas, sin interrupciones. Solo la energía y la voz que cambió el mundo. Una inmersión total en el hombre detrás del mito.",
       "fecha_estreno": "2027-02-19",
       "anio": "2025",
       "duracion": "96 min",
@@ -1393,26 +1374,26 @@
   ],
   "proximos_estrenos": [
     {
-      "titulo": "Angry Birds 3: La película",
+      "titulo": "BTS World Tour 'arirang' in Jakarta: Live Viewing",
       "url": "https://cinesfilmax.com/cartelera",
-      "caratula": "https://www.bizcochito.es/img/tt32557122-es-mob.webp",
-      "imdb_id": "tt32557122",
-      "trailer": "https://www.bizcochito.es/Films/Trailer/tt32557122.mp4",
-      "fanart": "https://www.bizcochito.es/Films/Gallery01/tt32557122.webp",
-      "sinopsis": "Únete a Red y Chuck para vivir más aventuras nuevas, divertidas y electrizantes.",
-      "fecha_estreno": "2027-01-01",
+      "caratula": "https://www.bizcochito.es/img/tt50488328-es-pos.webp",
+      "imdb_id": "tt50488328",
+      "trailer": "https://www.bizcochito.es/Films/Trailer/tt50488328.mp4",
+      "fanart": "https://www.bizcochito.es/Films/Gallery01/tt50488328.webp",
+      "sinopsis": "Termina el año con un final espectacular: BTS LIVE en el cine. El viaje que bate récords sigue adelante, ya que la gira de BTS por Asia, que está haciendo historia, llega a la pantalla grande. Únete a BTS en la gran final de fin de año en Yakarta en diciembre y disfruta de las impresionantes presentaciones y la energía electrizante de la gira de estadios de BTS. No te pierdas la oportunidad de ver BTS WORLD TOUR 'ARIRANG' en todo su esplendor en los cines de todo el mundo.",
+      "fecha_estreno": "2026-12-29",
       "anio": "2026",
-      "duracion": "96 min",
+      "duracion": "195 min",
       "directores": [
-        "John Rice"
+        "Jungjae Ha"
       ],
-      "genero": "Acción, Animación, Aventura, Comedia, Familiar, Fantasía",
+      "genero": "Documental, Musical",
       "actores": [
-        "Jason Sudeikis",
-        "Josh Gad",
-        "Emma Myers",
-        "Keke Palmer",
-        "Lily James"
+        "Jungkook",
+        "Jimin",
+        "SUGA",
+        "j-hope",
+        "V"
       ],
       "horarios": {}
     },
