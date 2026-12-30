@@ -29,53 +29,7 @@
         "Wyatt Russell"
       ],
       "horarios": {
-        "2026-12-29": [
-          {
-            "hora": "15:45",
-            "version": "4DX 3D"
-          },
-          {
-            "hora": "16:30",
-            "version": "DIGITAL"
-          },
-          {
-            "hora": "17:30",
-            "version": "DIGITAL"
-          },
-          {
-            "hora": "18:45",
-            "version": "DIGITAL"
-          },
-          {
-            "hora": "19:00",
-            "version": "4DX 3D"
-          },
-          {
-            "hora": "21:15",
-            "version": "DIGITAL"
-          },
-          {
-            "hora": "21:30",
-            "version": "SCREENX"
-          },
-          {
-            "hora": "22:15",
-            "version": "4DX 3D"
-          },
-          {
-            "hora": "22:15",
-            "version": "DIGITAL"
-          }
-        ],
         "2026-12-30": [
-          {
-            "hora": "12:00",
-            "version": "4DX 3D"
-          },
-          {
-            "hora": "12:30",
-            "version": "DIGITAL"
-          },
           {
             "hora": "15:45",
             "version": "4DX 3D"
@@ -212,6 +166,30 @@
             "hora": "22:00",
             "version": "4DX 3D"
           }
+        ],
+        "2027-01-06": [
+          {
+            "hora": "12:00",
+            "version": "4DX 3D"
+          },
+          {
+            "hora": "16:00",
+            "version": "4DX 3D"
+          },
+          {
+            "hora": "22:00",
+            "version": "4DX 3D"
+          }
+        ],
+        "2027-01-07": [
+          {
+            "hora": "16:00",
+            "version": "4DX 3D"
+          },
+          {
+            "hora": "22:00",
+            "version": "4DX 3D"
+          }
         ]
       }
     },
@@ -241,33 +219,7 @@
         "Anya Taylor-Joy"
       ],
       "horarios": {
-        "2026-12-29": [
-          {
-            "hora": "16:30",
-            "version": "DIGITAL"
-          },
-          {
-            "hora": "19:25",
-            "version": "DIGITAL"
-          },
-          {
-            "hora": "20:00",
-            "version": "4DX"
-          },
-          {
-            "hora": "22:00",
-            "version": "4DX"
-          },
-          {
-            "hora": "22:00",
-            "version": "DIGITAL"
-          }
-        ],
         "2026-12-30": [
-          {
-            "hora": "12:30",
-            "version": "DIGITAL"
-          },
           {
             "hora": "16:30",
             "version": "DIGITAL"
@@ -332,6 +284,18 @@
             "hora": "22:30",
             "version": "DIGITAL"
           }
+        ],
+        "2027-01-06": [
+          {
+            "hora": "22:30",
+            "version": "DIGITAL"
+          }
+        ],
+        "2027-01-07": [
+          {
+            "hora": "22:30",
+            "version": "4DX"
+          }
         ]
       }
     },
@@ -360,48 +324,10 @@
         "Awkwafina"
       ],
       "horarios": {
-        "2026-12-29": [
-          {
-            "hora": "16:00",
-            "version": "DIGITAL"
-          },
-          {
-            "hora": "19:00",
-            "version": "SCREENX"
-          },
-          {
-            "hora": "19:30",
-            "version": "DIGITAL"
-          },
-          {
-            "hora": "20:30",
-            "version": "DIGITAL"
-          },
-          {
-            "hora": "22:00",
-            "version": "DIGITAL"
-          },
-          {
-            "hora": "22:45",
-            "version": "4DX"
-          }
-        ],
         "2026-12-30": [
           {
-            "hora": "12:00",
-            "version": "4DX"
-          },
-          {
-            "hora": "12:30",
-            "version": "DIGITAL"
-          },
-          {
             "hora": "16:00",
             "version": "DIGITAL"
-          },
-          {
-            "hora": "16:30",
-            "version": "4DX"
           },
           {
             "hora": "18:15",
@@ -462,6 +388,10 @@
           {
             "hora": "19:15",
             "version": "4DX"
+          },
+          {
+            "hora": "21:45",
+            "version": "4DX"
           }
         ],
         "2027-01-02": [
@@ -551,6 +481,46 @@
             "hora": "22:15",
             "version": "4DX"
           }
+        ],
+        "2027-01-06": [
+          {
+            "hora": "12:00",
+            "version": "4DX"
+          },
+          {
+            "hora": "16:30",
+            "version": "4DX"
+          },
+          {
+            "hora": "19:20",
+            "version": "4DX"
+          },
+          {
+            "hora": "20:00",
+            "version": "4DX"
+          },
+          {
+            "hora": "22:15",
+            "version": "4DX"
+          }
+        ],
+        "2027-01-07": [
+          {
+            "hora": "16:30",
+            "version": "4DX"
+          },
+          {
+            "hora": "19:20",
+            "version": "4DX"
+          },
+          {
+            "hora": "20:00",
+            "version": "4DX"
+          },
+          {
+            "hora": "22:15",
+            "version": "4DX"
+          }
         ]
       }
     },
@@ -579,17 +549,7 @@
         "Eddie Deezen"
       ],
       "horarios": {
-        "2026-12-29": [
-          {
-            "hora": "16:00",
-            "version": "4DX 3D"
-          }
-        ],
         "2026-12-30": [
-          {
-            "hora": "12:00",
-            "version": "4DX 3D"
-          },
           {
             "hora": "18:00",
             "version": "4DX 3D"
@@ -667,6 +627,20 @@
             "version": "4DX 3D"
           }
         ],
+        "2027-01-06": [
+          {
+            "hora": "12:00",
+            "version": "4DX 3D"
+          },
+          {
+            "hora": "16:00",
+            "version": "4DX 3D"
+          },
+          {
+            "hora": "18:00",
+            "version": "4DX 3D"
+          }
+        ],
         "2027-01-07": [
           {
             "hora": "16:00",
@@ -683,6 +657,10 @@
             "version": "4DX 3D"
           },
           {
+            "hora": "16:00",
+            "version": "4DX 3D"
+          },
+          {
             "hora": "18:00",
             "version": "4DX 3D"
           }
@@ -690,6 +668,10 @@
         "2027-01-10": [
           {
             "hora": "12:00",
+            "version": "4DX 3D"
+          },
+          {
+            "hora": "16:00",
             "version": "4DX 3D"
           },
           {
@@ -720,21 +702,7 @@
         "Abhishek Bachchan"
       ],
       "horarios": {
-        "2026-12-29": [
-          {
-            "hora": "16:00",
-            "version": "VOSE"
-          },
-          {
-            "hora": "21:45",
-            "version": "VOSE"
-          }
-        ],
         "2026-12-30": [
-          {
-            "hora": "12:00",
-            "version": "VOSE"
-          },
           {
             "hora": "17:00",
             "version": "VOSE"
@@ -783,12 +751,6 @@
         "Kieran Culkin"
       ],
       "horarios": {
-        "2026-12-30": [
-          {
-            "hora": "12:30",
-            "version": "DIGITAL"
-          }
-        ],
         "2026-12-31": [
           {
             "hora": "12:30",
@@ -823,17 +785,7 @@
         "Stephen Fry"
       ],
       "horarios": {
-        "2026-12-29": [
-          {
-            "hora": "16:30",
-            "version": "DIGITAL"
-          }
-        ],
         "2026-12-30": [
-          {
-            "hora": "12:30",
-            "version": "DIGITAL"
-          },
           {
             "hora": "15:45",
             "version": "4DX 3D"
@@ -925,16 +877,6 @@
         "Whitney Peak"
       ],
       "horarios": {
-        "2026-12-29": [
-          {
-            "hora": "20:00",
-            "version": "DIGITAL"
-          },
-          {
-            "hora": "22:15",
-            "version": "DIGITAL"
-          }
-        ],
         "2026-12-30": [
           {
             "hora": "21:30",
@@ -970,52 +912,9 @@
         "Marc Gómez"
       ],
       "horarios": {
-        "2026-12-30": [
-          {
-            "hora": "12:30",
-            "version": "DIGITAL"
-          }
-        ],
         "2026-12-31": [
           {
             "hora": "12:30",
-            "version": "DIGITAL"
-          }
-        ]
-      }
-    },
-    {
-      "titulo": "La bola negra",
-      "url": "https://cinesfilmax.com/cartelera",
-      "caratula": "https://www.bizcochito.es/img/tt35511966-es-mob.webp",
-      "imdb_id": "tt35511966",
-      "trailer": "https://www.bizcochito.es/Films/Trailer/tt35511966.mp4",
-      "fanart": "https://www.bizcochito.es/Films/Gallery01/tt35511966.webp",
-      "sinopsis": "Las vidas interconectadas de tres hombres en tres épocas distintas. Tres existencias íntimamente ligadas por la sexualidad y el deseo, el dolor y la herencia; y una de las últimas obras, inacabada, de Federico García Lorca.",
-      "fecha_estreno": "2026-09-25",
-      "anio": "2026",
-      "duracion": "159 min",
-      "directores": [
-        "Javier Ambrossi",
-        "Javier Calvo"
-      ],
-      "genero": "Bélico, Drama, Histórico, Musical, Romance",
-      "actores": [
-        "Guitarricadelafuente",
-        "Miguel Bernardeau",
-        "Carlos González",
-        "Milo Quifes",
-        "Penélope Cruz",
-        "Glenn Close",
-        "Lola Dueñas",
-        "Lorenzo Zurzolo",
-        "Yenesi",
-        "Julio Torres"
-      ],
-      "horarios": {
-        "2026-12-29": [
-          {
-            "hora": "16:45",
             "version": "DIGITAL"
           }
         ]
@@ -1042,16 +941,6 @@
         "Angela Finocchiaro"
       ],
       "horarios": {
-        "2026-12-29": [
-          {
-            "hora": "16:00",
-            "version": "DIGITAL"
-          },
-          {
-            "hora": "18:30",
-            "version": "DIGITAL"
-          }
-        ],
         "2026-12-30": [
           {
             "hora": "16:00",
@@ -1089,17 +978,7 @@
         "Jim Caviezel"
       ],
       "horarios": {
-        "2026-12-29": [
-          {
-            "hora": "16:00",
-            "version": "DIGITAL"
-          }
-        ],
         "2026-12-30": [
-          {
-            "hora": "12:30",
-            "version": "DIGITAL"
-          },
           {
             "hora": "16:00",
             "version": "DIGITAL"
@@ -1145,12 +1024,6 @@
         "Phillip Andre Botello"
       ],
       "horarios": {
-        "2026-12-29": [
-          {
-            "hora": "18:15",
-            "version": "VOSE"
-          }
-        ],
         "2026-12-30": [
           {
             "hora": "16:00",
@@ -1338,65 +1211,9 @@
           }
         ]
       }
-    },
-    {
-      "titulo": "Talento para matar",
-      "url": "https://cinesfilmax.com/cartelera",
-      "caratula": "https://www.bizcochito.es/img/tt14129116-es-mob.webp",
-      "imdb_id": "tt14129116",
-      "trailer": "https://www.bizcochito.es/Films/Trailer/tt14129116.mp4",
-      "fanart": "https://www.bizcochito.es/Films/Gallery01/tt14129116.webp",
-      "sinopsis": "Un misterioso joven procedente de una editorial de Nueva York es enviado a Suiza para convencer a la reconocida escritora Patricia Highsmith de que escriba una última entrega de la saga de Ripley.",
-      "fecha_estreno": "2026-12-18",
-      "anio": "2026",
-      "duracion": "106 min",
-      "directores": [
-        "Anton Corbijn"
-      ],
-      "genero": "Crimen, Drama, Thriller",
-      "actores": [
-        "Olivia Cooke",
-        "Helen Mirren",
-        "Alden Ehrenreich",
-        "Juliet Stevenson",
-        "James Faulkner",
-        "Brid Brennan"
-      ],
-      "horarios": {
-        "2026-12-29": [
-          {
-            "hora": "19:45",
-            "version": "DIGITAL"
-          }
-        ]
-      }
     }
   ],
   "proximos_estrenos": [
-    {
-      "titulo": "BTS World Tour 'arirang' in Jakarta: Live Viewing",
-      "url": "https://cinesfilmax.com/cartelera",
-      "caratula": "https://www.bizcochito.es/img/tt50488328-es-pos.webp",
-      "imdb_id": "tt50488328",
-      "trailer": "https://www.bizcochito.es/Films/Trailer/tt50488328.mp4",
-      "fanart": "https://www.bizcochito.es/Films/Gallery01/tt50488328.webp",
-      "sinopsis": "Termina el año con un final espectacular: BTS LIVE en el cine. El viaje que bate récords sigue adelante, ya que la gira de BTS por Asia, que está haciendo historia, llega a la pantalla grande. Únete a BTS en la gran final de fin de año en Yakarta en diciembre y disfruta de las impresionantes presentaciones y la energía electrizante de la gira de estadios de BTS. No te pierdas la oportunidad de ver BTS WORLD TOUR 'ARIRANG' en todo su esplendor en los cines de todo el mundo.",
-      "fecha_estreno": "2026-12-29",
-      "anio": "2026",
-      "duracion": "195 min",
-      "directores": [
-        "Jungjae Ha"
-      ],
-      "genero": "Documental, Musical",
-      "actores": [
-        "Jungkook",
-        "Jimin",
-        "SUGA",
-        "j-hope",
-        "V"
-      ],
-      "horarios": {}
-    },
     {
       "titulo": "Perfectos conocidos",
       "url": "https://cinesfilmax.com/cartelera",
@@ -1530,7 +1347,7 @@
       "sinopsis": "Dos niños descubren un bosque repleto de estanques que conducen a otros mundos. Uno de ellos los lleva a una ciudad muerta bajo un sol moribundo, donde despiertan a una reina que había exterminado a toda la población, y terminan trayéndola accidentalmente a Londres.",
       "fecha_estreno": "2027-02-12",
       "anio": "2027",
-      "duracion": "",
+      "duracion": "120 min",
       "directores": [
         "Greta Gerwig"
       ],
@@ -1552,7 +1369,7 @@
       "trailer": "https://www.bizcochito.es/Films/Trailer/tt31339071.mp4",
       "fanart": "https://www.bizcochito.es/Films/Gallery01/tt31339071.webp",
       "sinopsis": "La película sigue a JJ cuando se embarca en la mayor aventura de su vida, su primer día en preescolar. Pero JJ descubre que su querido osito de peluche Boba ha desaparecido, y él y sus amigos Cody, CeCe y Nina emprenderán una búsqueda que les llevará a un reino mágico gobernado por la princesa Armonía, la creadora de un mundo con una regla: no se canta nunca.",
-      "fecha_estreno": "2027-02-19",
+      "fecha_estreno": "2027-03-18",
       "anio": "2027",
       "duracion": "99 min",
       "directores": [
