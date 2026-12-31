@@ -29,53 +29,7 @@
         "Wyatt Russell"
       ],
       "horarios": {
-        "2026-12-30": [
-          {
-            "hora": "15:45",
-            "version": "4DX 3D"
-          },
-          {
-            "hora": "16:30",
-            "version": "DIGITAL"
-          },
-          {
-            "hora": "17:30",
-            "version": "DIGITAL"
-          },
-          {
-            "hora": "18:45",
-            "version": "DIGITAL"
-          },
-          {
-            "hora": "19:00",
-            "version": "4DX 3D"
-          },
-          {
-            "hora": "21:00",
-            "version": "SCREENX"
-          },
-          {
-            "hora": "21:15",
-            "version": "DIGITAL"
-          },
-          {
-            "hora": "22:15",
-            "version": "4DX 3D"
-          },
-          {
-            "hora": "22:15",
-            "version": "DIGITAL"
-          }
-        ],
         "2026-12-31": [
-          {
-            "hora": "12:00",
-            "version": "4DX 3D"
-          },
-          {
-            "hora": "12:30",
-            "version": "DIGITAL"
-          },
           {
             "hora": "15:45",
             "version": "4DX 3D"
@@ -95,12 +49,32 @@
             "version": "4DX 3D"
           },
           {
+            "hora": "16:30",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "18:45",
+            "version": "DIGITAL"
+          },
+          {
             "hora": "19:15",
             "version": "4DX 3D"
           },
           {
+            "hora": "21:15",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "21:30",
+            "version": "SCREENX"
+          },
+          {
             "hora": "22:15",
             "version": "4DX 3D"
+          },
+          {
+            "hora": "22:30",
+            "version": "DIGITAL"
           }
         ],
         "2027-01-02": [
@@ -109,16 +83,40 @@
             "version": "4DX 3D"
           },
           {
+            "hora": "12:30",
+            "version": "DIGITAL"
+          },
+          {
             "hora": "15:45",
             "version": "4DX 3D"
+          },
+          {
+            "hora": "16:30",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "18:45",
+            "version": "DIGITAL"
           },
           {
             "hora": "19:00",
             "version": "4DX 3D"
           },
           {
+            "hora": "21:15",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "21:30",
+            "version": "SCREENX"
+          },
+          {
             "hora": "22:15",
             "version": "4DX 3D"
+          },
+          {
+            "hora": "22:30",
+            "version": "DIGITAL"
           }
         ],
         "2027-01-03": [
@@ -127,16 +125,40 @@
             "version": "4DX 3D"
           },
           {
+            "hora": "12:30",
+            "version": "DIGITAL"
+          },
+          {
             "hora": "15:45",
             "version": "4DX 3D"
+          },
+          {
+            "hora": "16:30",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "18:45",
+            "version": "DIGITAL"
           },
           {
             "hora": "19:00",
             "version": "4DX 3D"
           },
           {
+            "hora": "21:15",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "21:30",
+            "version": "SCREENX"
+          },
+          {
             "hora": "22:15",
             "version": "4DX 3D"
+          },
+          {
+            "hora": "22:30",
+            "version": "DIGITAL"
           }
         ],
         "2027-01-04": [
@@ -145,12 +167,36 @@
             "version": "4DX 3D"
           },
           {
+            "hora": "12:30",
+            "version": "DIGITAL"
+          },
+          {
             "hora": "16:00",
             "version": "4DX 3D"
           },
           {
+            "hora": "16:30",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "18:45",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "21:15",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "21:30",
+            "version": "SCREENX"
+          },
+          {
             "hora": "22:00",
             "version": "4DX 3D"
+          },
+          {
+            "hora": "22:30",
+            "version": "DIGITAL"
           }
         ],
         "2027-01-05": [
@@ -159,12 +205,32 @@
             "version": "4DX 3D"
           },
           {
+            "hora": "12:30",
+            "version": "DIGITAL"
+          },
+          {
             "hora": "16:00",
             "version": "4DX 3D"
           },
           {
+            "hora": "16:30",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "18:45",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "21:15",
+            "version": "DIGITAL"
+          },
+          {
             "hora": "22:00",
             "version": "4DX 3D"
+          },
+          {
+            "hora": "22:30",
+            "version": "DIGITAL"
           }
         ],
         "2027-01-06": [
@@ -173,12 +239,36 @@
             "version": "4DX 3D"
           },
           {
+            "hora": "12:30",
+            "version": "DIGITAL"
+          },
+          {
             "hora": "16:00",
             "version": "4DX 3D"
           },
           {
+            "hora": "16:30",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "18:45",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "21:15",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "21:30",
+            "version": "SCREENX"
+          },
+          {
             "hora": "22:00",
             "version": "4DX 3D"
+          },
+          {
+            "hora": "22:30",
+            "version": "DIGITAL"
           }
         ],
         "2027-01-07": [
@@ -187,8 +277,28 @@
             "version": "4DX 3D"
           },
           {
+            "hora": "16:30",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "18:45",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "21:15",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "21:30",
+            "version": "SCREENX"
+          },
+          {
             "hora": "22:00",
             "version": "4DX 3D"
+          },
+          {
+            "hora": "22:30",
+            "version": "DIGITAL"
           }
         ]
       }
@@ -219,33 +329,7 @@
         "Anya Taylor-Joy"
       ],
       "horarios": {
-        "2026-12-30": [
-          {
-            "hora": "16:30",
-            "version": "DIGITAL"
-          },
-          {
-            "hora": "19:25",
-            "version": "DIGITAL"
-          },
-          {
-            "hora": "20:00",
-            "version": "4DX"
-          },
-          {
-            "hora": "22:00",
-            "version": "4DX"
-          },
-          {
-            "hora": "22:00",
-            "version": "DIGITAL"
-          }
-        ],
         "2026-12-31": [
-          {
-            "hora": "12:30",
-            "version": "DIGITAL"
-          },
           {
             "hora": "16:00",
             "version": "DIGITAL"
@@ -257,11 +341,39 @@
         ],
         "2027-01-01": [
           {
+            "hora": "16:30",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "19:00",
+            "version": "DIGITAL"
+          },
+          {
             "hora": "21:00",
             "version": "4DX"
+          },
+          {
+            "hora": "21:45",
+            "version": "DIGITAL"
           }
         ],
         "2027-01-02": [
+          {
+            "hora": "12:30",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "16:30",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "19:00",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "21:45",
+            "version": "DIGITAL"
+          },
           {
             "hora": "22:30",
             "version": "4DX"
@@ -269,11 +381,43 @@
         ],
         "2027-01-03": [
           {
+            "hora": "12:30",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "16:30",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "19:00",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "21:45",
+            "version": "DIGITAL"
+          },
+          {
             "hora": "22:30",
             "version": "4DX"
           }
         ],
         "2027-01-04": [
+          {
+            "hora": "12:30",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "16:30",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "19:00",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "21:45",
+            "version": "DIGITAL"
+          },
           {
             "hora": "22:30",
             "version": "DIGITAL"
@@ -281,17 +425,61 @@
         ],
         "2027-01-05": [
           {
+            "hora": "12:30",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "16:30",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "19:15",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "22:00",
+            "version": "DIGITAL"
+          },
+          {
             "hora": "22:30",
             "version": "DIGITAL"
           }
         ],
         "2027-01-06": [
           {
+            "hora": "12:30",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "16:30",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "19:00",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "21:45",
+            "version": "DIGITAL"
+          },
+          {
             "hora": "22:30",
             "version": "DIGITAL"
           }
         ],
         "2027-01-07": [
+          {
+            "hora": "16:30",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "19:00",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "21:45",
+            "version": "DIGITAL"
+          },
           {
             "hora": "22:30",
             "version": "4DX"
@@ -324,41 +512,7 @@
         "Awkwafina"
       ],
       "horarios": {
-        "2026-12-30": [
-          {
-            "hora": "16:00",
-            "version": "DIGITAL"
-          },
-          {
-            "hora": "18:15",
-            "version": "SCREENX"
-          },
-          {
-            "hora": "19:30",
-            "version": "DIGITAL"
-          },
-          {
-            "hora": "20:30",
-            "version": "DIGITAL"
-          },
-          {
-            "hora": "21:45",
-            "version": "DIGITAL"
-          },
-          {
-            "hora": "22:45",
-            "version": "4DX"
-          }
-        ],
         "2026-12-31": [
-          {
-            "hora": "12:00",
-            "version": "4DX"
-          },
-          {
-            "hora": "12:30",
-            "version": "DIGITAL"
-          },
           {
             "hora": "16:00",
             "version": "4DX"
@@ -382,16 +536,40 @@
         ],
         "2027-01-01": [
           {
+            "hora": "16:00",
+            "version": "SCREENX"
+          },
+          {
+            "hora": "16:00",
+            "version": "DIGITAL"
+          },
+          {
             "hora": "16:30",
             "version": "4DX"
+          },
+          {
+            "hora": "18:45",
+            "version": "SCREENX"
           },
           {
             "hora": "19:15",
             "version": "4DX"
           },
           {
+            "hora": "19:15",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "20:30",
+            "version": "DIGITAL"
+          },
+          {
             "hora": "21:45",
             "version": "4DX"
+          },
+          {
+            "hora": "21:45",
+            "version": "DIGITAL"
           }
         ],
         "2027-01-02": [
@@ -400,20 +578,48 @@
             "version": "4DX"
           },
           {
+            "hora": "12:30",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "16:00",
+            "version": "SCREENX"
+          },
+          {
+            "hora": "16:00",
+            "version": "DIGITAL"
+          },
+          {
             "hora": "16:30",
             "version": "4DX"
+          },
+          {
+            "hora": "18:45",
+            "version": "SCREENX"
           },
           {
             "hora": "19:15",
             "version": "4DX"
           },
           {
+            "hora": "19:15",
+            "version": "DIGITAL"
+          },
+          {
             "hora": "20:00",
             "version": "4DX"
           },
           {
+            "hora": "20:30",
+            "version": "DIGITAL"
+          },
+          {
             "hora": "21:45",
             "version": "4DX"
+          },
+          {
+            "hora": "21:45",
+            "version": "DIGITAL"
           }
         ],
         "2027-01-03": [
@@ -422,20 +628,44 @@
             "version": "4DX"
           },
           {
+            "hora": "12:30",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "16:00",
+            "version": "DIGITAL"
+          },
+          {
             "hora": "16:30",
             "version": "4DX"
+          },
+          {
+            "hora": "18:45",
+            "version": "SCREENX"
           },
           {
             "hora": "19:15",
             "version": "4DX"
           },
           {
+            "hora": "19:15",
+            "version": "DIGITAL"
+          },
+          {
             "hora": "20:00",
             "version": "4DX"
           },
           {
+            "hora": "20:30",
+            "version": "DIGITAL"
+          },
+          {
             "hora": "21:45",
             "version": "4DX"
+          },
+          {
+            "hora": "21:45",
+            "version": "DIGITAL"
           }
         ],
         "2027-01-04": [
@@ -444,8 +674,28 @@
             "version": "4DX"
           },
           {
+            "hora": "12:30",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "16:00",
+            "version": "SCREENX"
+          },
+          {
+            "hora": "16:00",
+            "version": "DIGITAL"
+          },
+          {
             "hora": "16:30",
             "version": "4DX"
+          },
+          {
+            "hora": "18:45",
+            "version": "SCREENX"
+          },
+          {
+            "hora": "19:15",
+            "version": "DIGITAL"
           },
           {
             "hora": "19:20",
@@ -454,6 +704,14 @@
           {
             "hora": "20:00",
             "version": "4DX"
+          },
+          {
+            "hora": "20:30",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "21:45",
+            "version": "DIGITAL"
           },
           {
             "hora": "22:15",
@@ -466,8 +724,24 @@
             "version": "4DX"
           },
           {
+            "hora": "12:30",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "16:00",
+            "version": "DIGITAL"
+          },
+          {
             "hora": "16:30",
             "version": "4DX"
+          },
+          {
+            "hora": "18:45",
+            "version": "SCREENX"
+          },
+          {
+            "hora": "19:15",
+            "version": "DIGITAL"
           },
           {
             "hora": "19:20",
@@ -476,6 +750,14 @@
           {
             "hora": "20:00",
             "version": "4DX"
+          },
+          {
+            "hora": "20:30",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "21:45",
+            "version": "DIGITAL"
           },
           {
             "hora": "22:15",
@@ -488,8 +770,28 @@
             "version": "4DX"
           },
           {
+            "hora": "12:30",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "16:00",
+            "version": "SCREENX"
+          },
+          {
+            "hora": "16:00",
+            "version": "DIGITAL"
+          },
+          {
             "hora": "16:30",
             "version": "4DX"
+          },
+          {
+            "hora": "18:45",
+            "version": "SCREENX"
+          },
+          {
+            "hora": "19:15",
+            "version": "DIGITAL"
           },
           {
             "hora": "19:20",
@@ -498,6 +800,14 @@
           {
             "hora": "20:00",
             "version": "4DX"
+          },
+          {
+            "hora": "20:30",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "21:45",
+            "version": "DIGITAL"
           },
           {
             "hora": "22:15",
@@ -506,8 +816,24 @@
         ],
         "2027-01-07": [
           {
+            "hora": "16:00",
+            "version": "SCREENX"
+          },
+          {
+            "hora": "16:00",
+            "version": "DIGITAL"
+          },
+          {
             "hora": "16:30",
             "version": "4DX"
+          },
+          {
+            "hora": "18:45",
+            "version": "SCREENX"
+          },
+          {
+            "hora": "19:15",
+            "version": "DIGITAL"
           },
           {
             "hora": "19:20",
@@ -516,6 +842,14 @@
           {
             "hora": "20:00",
             "version": "4DX"
+          },
+          {
+            "hora": "20:30",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "21:45",
+            "version": "DIGITAL"
           },
           {
             "hora": "22:15",
@@ -549,17 +883,7 @@
         "Eddie Deezen"
       ],
       "horarios": {
-        "2026-12-30": [
-          {
-            "hora": "18:00",
-            "version": "4DX 3D"
-          }
-        ],
         "2026-12-31": [
-          {
-            "hora": "12:00",
-            "version": "4DX 3D"
-          },
           {
             "hora": "16:00",
             "version": "4DX 3D"
@@ -702,13 +1026,21 @@
         "Abhishek Bachchan"
       ],
       "horarios": {
-        "2026-12-30": [
+        "2026-12-31": [
           {
             "hora": "17:00",
             "version": "VOSE"
-          },
+          }
+        ],
+        "2027-01-01": [
           {
-            "hora": "18:15",
+            "hora": "21:45",
+            "version": "VOSE"
+          }
+        ],
+        "2027-01-02": [
+          {
+            "hora": "12:30",
             "version": "VOSE"
           },
           {
@@ -716,45 +1048,62 @@
             "version": "VOSE"
           }
         ],
-        "2026-12-31": [
+        "2027-01-03": [
           {
-            "hora": "12:00",
+            "hora": "12:30",
+            "version": "VOSE"
+          },
+          {
+            "hora": "16:00",
+            "version": "VOSE"
+          },
+          {
+            "hora": "21:45",
+            "version": "VOSE"
+          }
+        ],
+        "2027-01-04": [
+          {
+            "hora": "12:30",
             "version": "VOSE"
           },
           {
             "hora": "17:00",
             "version": "VOSE"
+          },
+          {
+            "hora": "21:45",
+            "version": "VOSE"
           }
-        ]
-      }
-    },
-    {
-      "titulo": "Desmadre en la granja",
-      "url": "https://cinesfilmax.com/cartelera",
-      "caratula": "https://www.bizcochito.es/img/tt2467700-es-mob.webp",
-      "imdb_id": "tt2467700",
-      "trailer": "https://www.bizcochito.es/Films/Trailer/tt2467700.mp4",
-      "fanart": "https://www.bizcochito.es/Films/Gallery01/tt2467700.webp",
-      "sinopsis": "Alegoría de la Revolución Rusa con animales rebelándose contra granjero buscando libertad. Su revuelta es socavada internamente sin que los animales lo sepan.",
-      "fecha_estreno": "2026-12-18",
-      "anio": "2025",
-      "duracion": "95 min",
-      "directores": [
-        "Andy Serkis"
-      ],
-      "genero": "Animación, Aventura, Comedia, Drama, Familiar, Fantasía, Misterio",
-      "actores": [
-        "Seth Rogen",
-        "Woody Harrelson",
-        "Andy Serkis",
-        "Steve Buscemi",
-        "Kieran Culkin"
-      ],
-      "horarios": {
-        "2026-12-31": [
+        ],
+        "2027-01-05": [
           {
             "hora": "12:30",
-            "version": "DIGITAL"
+            "version": "VOSE"
+          },
+          {
+            "hora": "17:00",
+            "version": "VOSE"
+          },
+          {
+            "hora": "21:45",
+            "version": "VOSE"
+          }
+        ],
+        "2027-01-06": [
+          {
+            "hora": "12:30",
+            "version": "VOSE"
+          },
+          {
+            "hora": "21:45",
+            "version": "VOSE"
+          }
+        ],
+        "2027-01-07": [
+          {
+            "hora": "21:45",
+            "version": "VOSE"
           }
         ]
       }
@@ -785,21 +1134,27 @@
         "Stephen Fry"
       ],
       "horarios": {
-        "2026-12-30": [
-          {
-            "hora": "15:45",
-            "version": "4DX 3D"
-          },
+        "2026-12-31": [
           {
             "hora": "16:00",
             "version": "DIGITAL"
           },
           {
-            "hora": "19:30",
+            "hora": "18:30",
             "version": "DIGITAL"
           }
         ],
-        "2026-12-31": [
+        "2027-01-01": [
+          {
+            "hora": "16:00",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "18:15",
+            "version": "DIGITAL"
+          }
+        ],
+        "2027-01-02": [
           {
             "hora": "12:30",
             "version": "DIGITAL"
@@ -809,7 +1164,73 @@
             "version": "DIGITAL"
           },
           {
-            "hora": "18:30",
+            "hora": "18:15",
+            "version": "DIGITAL"
+          }
+        ],
+        "2027-01-03": [
+          {
+            "hora": "12:30",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "16:00",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "18:15",
+            "version": "DIGITAL"
+          }
+        ],
+        "2027-01-04": [
+          {
+            "hora": "12:30",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "16:00",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "18:15",
+            "version": "DIGITAL"
+          }
+        ],
+        "2027-01-05": [
+          {
+            "hora": "12:30",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "16:00",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "18:15",
+            "version": "DIGITAL"
+          }
+        ],
+        "2027-01-06": [
+          {
+            "hora": "12:30",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "16:00",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "18:15",
+            "version": "DIGITAL"
+          }
+        ],
+        "2027-01-07": [
+          {
+            "hora": "16:00",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "18:15",
             "version": "DIGITAL"
           }
         ]
@@ -839,12 +1260,6 @@
         "Owen Wilson"
       ],
       "horarios": {
-        "2026-12-30": [
-          {
-            "hora": "22:15",
-            "version": "DIGITAL"
-          }
-        ],
         "2026-12-31": [
           {
             "hora": "16:30",
@@ -877,15 +1292,51 @@
         "Whitney Peak"
       ],
       "horarios": {
-        "2026-12-30": [
-          {
-            "hora": "21:30",
-            "version": "DIGITAL"
-          }
-        ],
         "2026-12-31": [
           {
             "hora": "16:45",
+            "version": "DIGITAL"
+          }
+        ],
+        "2027-01-01": [
+          {
+            "hora": "22:15",
+            "version": "DIGITAL"
+          }
+        ],
+        "2027-01-02": [
+          {
+            "hora": "22:15",
+            "version": "DIGITAL"
+          }
+        ],
+        "2027-01-03": [
+          {
+            "hora": "22:15",
+            "version": "DIGITAL"
+          }
+        ],
+        "2027-01-04": [
+          {
+            "hora": "22:15",
+            "version": "DIGITAL"
+          }
+        ],
+        "2027-01-05": [
+          {
+            "hora": "22:15",
+            "version": "DIGITAL"
+          }
+        ],
+        "2027-01-06": [
+          {
+            "hora": "22:15",
+            "version": "DIGITAL"
+          }
+        ],
+        "2027-01-07": [
+          {
+            "hora": "22:15",
             "version": "DIGITAL"
           }
         ]
@@ -912,9 +1363,70 @@
         "Marc Gómez"
       ],
       "horarios": {
-        "2026-12-31": [
+        "2027-01-02": [
           {
             "hora": "12:30",
+            "version": "DIGITAL"
+          }
+        ],
+        "2027-01-03": [
+          {
+            "hora": "12:30",
+            "version": "DIGITAL"
+          }
+        ],
+        "2027-01-04": [
+          {
+            "hora": "12:30",
+            "version": "DIGITAL"
+          }
+        ],
+        "2027-01-05": [
+          {
+            "hora": "12:30",
+            "version": "DIGITAL"
+          }
+        ],
+        "2027-01-06": [
+          {
+            "hora": "12:30",
+            "version": "DIGITAL"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "La bola negra",
+      "url": "https://cinesfilmax.com/cartelera",
+      "caratula": "https://www.bizcochito.es/img/tt35511966-es-mob.webp",
+      "imdb_id": "tt35511966",
+      "trailer": "https://www.bizcochito.es/Films/Trailer/tt35511966.mp4",
+      "fanart": "https://www.bizcochito.es/Films/Gallery01/tt35511966.webp",
+      "sinopsis": "Las vidas interconectadas de tres hombres en tres épocas distintas. Tres existencias íntimamente ligadas por la sexualidad y el deseo, el dolor y la herencia; y una de las últimas obras, inacabada, de Federico García Lorca.",
+      "fecha_estreno": "2026-09-25",
+      "anio": "2026",
+      "duracion": "159 min",
+      "directores": [
+        "Javier Ambrossi",
+        "Javier Calvo"
+      ],
+      "genero": "Bélico, Drama, Histórico, Musical, Romance",
+      "actores": [
+        "Guitarricadelafuente",
+        "Miguel Bernardeau",
+        "Carlos González",
+        "Milo Quifes",
+        "Penélope Cruz",
+        "Glenn Close",
+        "Lola Dueñas",
+        "Lorenzo Zurzolo",
+        "Yenesi",
+        "Julio Torres"
+      ],
+      "horarios": {
+        "2027-01-05": [
+          {
+            "hora": "21:30",
             "version": "DIGITAL"
           }
         ]
@@ -941,15 +1453,15 @@
         "Angela Finocchiaro"
       ],
       "horarios": {
-        "2026-12-30": [
-          {
-            "hora": "16:00",
-            "version": "DIGITAL"
-          }
-        ],
         "2026-12-31": [
           {
             "hora": "18:45",
+            "version": "DIGITAL"
+          }
+        ],
+        "2027-01-05": [
+          {
+            "hora": "20:15",
             "version": "DIGITAL"
           }
         ]
@@ -978,23 +1490,51 @@
         "Jim Caviezel"
       ],
       "horarios": {
-        "2026-12-30": [
+        "2026-12-31": [
           {
             "hora": "16:00",
-            "version": "DIGITAL"
-          },
-          {
-            "hora": "18:30",
             "version": "DIGITAL"
           }
         ],
-        "2026-12-31": [
+        "2027-01-01": [
           {
-            "hora": "12:30",
+            "hora": "19:30",
             "version": "DIGITAL"
-          },
+          }
+        ],
+        "2027-01-02": [
           {
-            "hora": "16:00",
+            "hora": "19:30",
+            "version": "DIGITAL"
+          }
+        ],
+        "2027-01-03": [
+          {
+            "hora": "19:30",
+            "version": "DIGITAL"
+          }
+        ],
+        "2027-01-04": [
+          {
+            "hora": "19:30",
+            "version": "DIGITAL"
+          }
+        ],
+        "2027-01-05": [
+          {
+            "hora": "19:30",
+            "version": "DIGITAL"
+          }
+        ],
+        "2027-01-06": [
+          {
+            "hora": "19:30",
+            "version": "DIGITAL"
+          }
+        ],
+        "2027-01-07": [
+          {
+            "hora": "19:30",
             "version": "DIGITAL"
           }
         ]
@@ -1024,16 +1564,385 @@
         "Phillip Andre Botello"
       ],
       "horarios": {
-        "2026-12-30": [
-          {
-            "hora": "16:00",
-            "version": "VOSE"
-          }
-        ],
         "2026-12-31": [
           {
             "hora": "16:30",
             "version": "VOSE"
+          }
+        ],
+        "2027-01-05": [
+          {
+            "hora": "16:00",
+            "version": "VOSE"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "Angry Birds 3: La película",
+      "url": "https://cinesfilmax.com/cartelera",
+      "caratula": "https://www.bizcochito.es/img/tt32557122-es-mob.webp",
+      "imdb_id": "tt32557122",
+      "trailer": "https://www.bizcochito.es/Films/Trailer/tt32557122.mp4",
+      "fanart": "https://www.bizcochito.es/Films/Gallery01/tt32557122.webp",
+      "sinopsis": "Únete a Red y Chuck para vivir más aventuras nuevas, divertidas y electrizantes.",
+      "fecha_estreno": "2027-01-01",
+      "anio": "2026",
+      "duracion": "96 min",
+      "directores": [
+        "John Rice"
+      ],
+      "genero": "Acción, Animación, Aventura, Comedia, Familiar, Fantasía",
+      "actores": [
+        "Jason Sudeikis",
+        "Josh Gad",
+        "Emma Myers",
+        "Keke Palmer",
+        "Lily James"
+      ],
+      "horarios": {
+        "2027-01-01": [
+          {
+            "hora": "16:15",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "17:00",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "18:30",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "20:15",
+            "version": "DIGITAL"
+          }
+        ],
+        "2027-01-02": [
+          {
+            "hora": "12:30",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "16:15",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "17:00",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "18:30",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "20:15",
+            "version": "DIGITAL"
+          }
+        ],
+        "2027-01-03": [
+          {
+            "hora": "12:30",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "16:15",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "16:30",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "18:30",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "20:15",
+            "version": "DIGITAL"
+          }
+        ],
+        "2027-01-04": [
+          {
+            "hora": "12:30",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "16:15",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "17:00",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "18:30",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "20:15",
+            "version": "DIGITAL"
+          }
+        ],
+        "2027-01-05": [
+          {
+            "hora": "12:30",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "16:15",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "17:00",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "18:30",
+            "version": "DIGITAL"
+          }
+        ],
+        "2027-01-06": [
+          {
+            "hora": "12:30",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "16:15",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "17:00",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "18:30",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "20:15",
+            "version": "DIGITAL"
+          }
+        ],
+        "2027-01-07": [
+          {
+            "hora": "16:15",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "17:00",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "18:30",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "20:15",
+            "version": "DIGITAL"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "Perfectos conocidos",
+      "url": "https://cinesfilmax.com/cartelera",
+      "caratula": "https://www.bizcochito.es/img/tt38973665-es-mob.webp",
+      "imdb_id": "tt38973665",
+      "trailer": "https://www.bizcochito.es/Films/Trailer/tt38973665.mp4",
+      "fanart": "https://www.bizcochito.es/Films/Gallery01/tt38973665.webp",
+      "sinopsis": "Las tres generaciones de la familia de Ana (personaje de Perfectos Desconocidos) se reúnen en un chalet de una isla canaria. Poco después de llegar, quedan aislados por la erupción de un volcán. Mientras la lava se acerca lentamente y esperan el rescate y los nervios están a flor de piel, sus mejores deseos salen a la luz, pero también sus peores secretos y resentimientos. El volcán ha explotado dentro y fuera de la casa. Y lo peor es que, si sobreviven, seguirán siendo irremediablemente una familia.",
+      "fecha_estreno": "2027-01-01",
+      "anio": "2027",
+      "duracion": "112 min",
+      "directores": [
+        "Javier Fesser"
+      ],
+      "genero": "Comedia",
+      "actores": [
+        "Ernesto Alterio",
+        "Juana Acosta",
+        "Elena Irureta",
+        "Miguel Rellán",
+        "Manuel Morón",
+        "Jorge Usón",
+        "Athenea Mata"
+      ],
+      "horarios": {
+        "2027-01-01": [
+          {
+            "hora": "16:45",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "19:15",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "22:00",
+            "version": "DIGITAL"
+          }
+        ],
+        "2027-01-02": [
+          {
+            "hora": "16:45",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "19:15",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "22:00",
+            "version": "DIGITAL"
+          }
+        ],
+        "2027-01-03": [
+          {
+            "hora": "16:45",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "19:45",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "22:00",
+            "version": "DIGITAL"
+          }
+        ],
+        "2027-01-04": [
+          {
+            "hora": "20:45",
+            "version": "DIGITAL"
+          }
+        ],
+        "2027-01-05": [
+          {
+            "hora": "20:45",
+            "version": "DIGITAL"
+          }
+        ],
+        "2027-01-06": [
+          {
+            "hora": "16:45",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "19:15",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "22:00",
+            "version": "DIGITAL"
+          }
+        ],
+        "2027-01-07": [
+          {
+            "hora": "16:45",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "19:15",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "22:00",
+            "version": "DIGITAL"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "Vaya tropa",
+      "url": "https://cinesfilmax.com/cartelera",
+      "caratula": "https://www.bizcochito.es/img/tt49723300-es-mob.webp",
+      "imdb_id": "tt49723300",
+      "trailer": "https://www.bizcochito.es/Films/Trailer/tt49723300.mp4",
+      "fanart": "https://www.bizcochito.es/Films/Gallery01/tt49723300.webp",
+      "sinopsis": "Montse y Berto, unos padres desesperados que han probado todos los métodos educativos a su alcance con sus cuatro hijos malcriados, deciden contratar los servicios de la temible y misteriosa Teniente Martínez, una mezcla entre Mary Poppins y La Teniente O´Neil cuyo peculiar método ha logrado enderezar hasta los casos más difíciles. Su lema: \"No hay niños malos, solo niños que no se han cruzado en mi camino\". Sin los lujos a los que están acostumbrados, a los hermanos no les quedará más remedio que hacer algo que no han hecho nunca: trabajar en equipo.",
+      "fecha_estreno": "2027-01-01",
+      "anio": "2027",
+      "duracion": "93 min",
+      "directores": [
+        "Curro Velázquez"
+      ],
+      "genero": "Comedia",
+      "actores": [
+        "María Adánez",
+        "Pablo Cabello",
+        "Luna Fulgencio"
+      ],
+      "horarios": {
+        "2027-01-01": [
+          {
+            "hora": "16:45",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "19:00",
+            "version": "DIGITAL"
+          }
+        ],
+        "2027-01-02": [
+          {
+            "hora": "16:45",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "19:00",
+            "version": "DIGITAL"
+          }
+        ],
+        "2027-01-03": [
+          {
+            "hora": "16:45",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "19:00",
+            "version": "DIGITAL"
+          }
+        ],
+        "2027-01-04": [
+          {
+            "hora": "16:45",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "19:00",
+            "version": "DIGITAL"
+          }
+        ],
+        "2027-01-05": [
+          {
+            "hora": "16:45",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "19:00",
+            "version": "DIGITAL"
+          }
+        ],
+        "2027-01-06": [
+          {
+            "hora": "16:45",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "19:00",
+            "version": "DIGITAL"
+          }
+        ],
+        "2027-01-07": [
+          {
+            "hora": "16:45",
+            "version": "DIGITAL"
+          },
+          {
+            "hora": "19:00",
+            "version": "DIGITAL"
           }
         ]
       }
@@ -1215,28 +2124,76 @@
   ],
   "proximos_estrenos": [
     {
-      "titulo": "Perfectos conocidos",
+      "titulo": "Entrega al límite",
       "url": "https://cinesfilmax.com/cartelera",
-      "caratula": "https://www.bizcochito.es/img/tt38973665-es-mob.webp",
-      "imdb_id": "tt38973665",
-      "trailer": "https://www.bizcochito.es/Films/Trailer/tt38973665.mp4",
-      "fanart": "https://www.bizcochito.es/Films/Gallery01/tt38973665.webp",
-      "sinopsis": "Las tres generaciones de la familia de Ana (personaje de Perfectos Desconocidos) se reúnen en un chalet de una isla canaria. Poco después de llegar, quedan aislados por la erupción de un volcán. Mientras la lava se acerca lentamente y esperan el rescate y los nervios están a flor de piel, sus mejores deseos salen a la luz, pero también sus peores secretos y resentimientos. El volcán ha explotado dentro y fuera de la casa. Y lo peor es que, si sobreviven, seguirán siendo irremediablemente una familia.",
-      "fecha_estreno": "2027-01-01",
-      "anio": "2027",
-      "duracion": "112 min",
+      "caratula": "https://www.bizcochito.es/img/tt31349844-es-mob.webp",
+      "imdb_id": "tt31349844",
+      "trailer": "https://www.bizcochito.es/Films/Trailer/tt31349844.mp4",
+      "fanart": "https://www.bizcochito.es/Films/Gallery01/tt31349844.webp",
+      "sinopsis": "Un ex soldado se ve inmerso en una brutal carrera contrarreloj cuando una entrega médica crítica le convierte en objetivo de un despiadado cártel. Con la traición acechándole por todos lados, debe sobrevivir a la persecución y entregar su carga antes de que a un niño inocente se le acabe el tiempo.",
+      "fecha_estreno": "2027-01-08",
+      "anio": "2026",
+      "duracion": "97 min",
       "directores": [
-        "Javier Fesser"
+        "Scott Waugh"
       ],
-      "genero": "Comedia",
+      "genero": "Acción, Thriller",
       "actores": [
-        "Ernesto Alterio",
-        "Juana Acosta",
-        "Elena Irureta",
-        "Miguel Rellán",
-        "Manuel Morón",
-        "Jorge Usón",
-        "Athenea Mata"
+        "Alan Ritchson",
+        "Owen Wilson",
+        "Rodrigo Santoro",
+        "Leila George",
+        "Adriana Barraza"
+      ],
+      "horarios": {}
+    },
+    {
+      "titulo": "¡Behemoth!",
+      "url": "https://cinesfilmax.com/cartelera",
+      "caratula": "https://www.bizcochito.es/img/tt36415529-es-mob.webp",
+      "imdb_id": "tt36415529",
+      "trailer": "https://www.bizcochito.es/Films/Trailer/tt36415529.mp4",
+      "fanart": "https://www.bizcochito.es/Films/Gallery01/tt36415529.webp",
+      "sinopsis": "Alex Serian, un talentoso violonchelista, vuelve a Los Ángeles después de veinte años viajando por el mundo. Cuando la música, el hilo conductor de toda su vida, lo lleva por un camino inesperado, Alex se embarca en una experiencia transformadora que cambiará su destino para siempre.",
+      "fecha_estreno": "2027-01-08",
+      "anio": "2026",
+      "duracion": "124 min",
+      "directores": [
+        "Tony Gilroy"
+      ],
+      "genero": "Drama, Musical",
+      "actores": [
+        "Olivia Wilde",
+        "Pedro Pascal",
+        "Matthew Lillard",
+        "Eva Victor",
+        "Will Arnett",
+        "Alexa Swinton",
+        "Erik Griffin",
+        "JoBeth Williams"
+      ],
+      "horarios": {}
+    },
+    {
+      "titulo": "Everest: la otra cara",
+      "url": "https://cinesfilmax.com/cartelera",
+      "caratula": "https://www.bizcochito.es/img/tt38691481-es-mob.webp",
+      "imdb_id": "tt38691481",
+      "trailer": "https://www.bizcochito.es/Films/Trailer/tt38691481.mp4",
+      "fanart": "https://www.bizcochito.es/Films/Gallery01/tt38691481.webp",
+      "sinopsis": "Un retrato íntimo de dos personas unidas por el amor, la ambición y la búsqueda de lo imposible. Los esquiadores de montaña de élite Jim Morrison y Hilaree Nelson se enamoraron profundamente mientras alcanzaban la cima de su deporte: la cara norte del Everest.",
+      "fecha_estreno": "2027-01-15",
+      "anio": "2026",
+      "duracion": "115 min",
+      "directores": [
+        "Elizabeth Chai Vasarhelyi",
+        "Jimmy Chin"
+      ],
+      "genero": "Deporte, Documental",
+      "actores": [
+        "Hilaree Nelson",
+        "Jim Morrison",
+        "Mikey Schaefer"
       ],
       "horarios": {}
     },
@@ -1314,6 +2271,99 @@
       "horarios": {}
     },
     {
+      "titulo": "Cinco minutos más",
+      "url": "https://cinesfilmax.com/cartelera",
+      "caratula": "https://www.bizcochito.es/img/tt38632412-es-mob.webp",
+      "imdb_id": "tt38632412",
+      "trailer": "https://www.bizcochito.es/Films/Trailer/tt38632412.mp4",
+      "fanart": "https://www.bizcochito.es/Films/Gallery01/tt38632412.webp",
+      "sinopsis": "Un matrimonio en crisis que decide pasar un fin de semana de turismo rural en una casa aislada en el campo. Allí se reúnen con un encargado de la agencia que les enseña la casa y les entrega las llaves. Pero antes de que los deje solos, sucede una cosa extraordinaria: el mundo entero entra en un bucle temporal. Los últimos cinco minutos se repiten una y otra vez como si saltara la aguja de un tocadiscos.",
+      "fecha_estreno": "2027-01-22",
+      "anio": "2026",
+      "duracion": "92 min",
+      "directores": [
+        "Javier Ruiz Caldera"
+      ],
+      "genero": "Comedia",
+      "actores": [
+        "Berto Romero",
+        "Belén Cuesta",
+        "Javier Cámara",
+        "Carlos Bernardino",
+        "Marc Soler"
+      ],
+      "horarios": {}
+    },
+    {
+      "titulo": "El Final: Naruto, la Película",
+      "url": "https://cinesfilmax.com/cartelera",
+      "caratula": "https://www.bizcochito.es/img/tt3717532-es-mob.webp",
+      "imdb_id": "tt3717532",
+      "trailer": "https://www.bizcochito.es/Films/Trailer/tt3717532.mp4",
+      "fanart": "https://www.bizcochito.es/Films/Gallery01/tt3717532.webp",
+      "sinopsis": "Hanabi Hyuuga, la hermana menor de Hinata, es secuestrada por Toneri Ootsutsuki, y un desconsolado Naruto Uzumaki debe armarse de valor para ayudar a su nuevo amor a rescatarla. Las habilidades de Naruto se ponen a prueba cuando pierde su forma más poderosa: la capa del Sabio de los Seis Caminos.",
+      "fecha_estreno": "2027-01-22",
+      "anio": "2014",
+      "duracion": "112 min",
+      "directores": [
+        "Tsuneo Kobayashi"
+      ],
+      "genero": "Acción, Animación, Aventura, Drama, Romance",
+      "actores": [
+        "Tung Tung Tung Sahur",
+        "Nana Mizuki",
+        "Jun Fukuyama"
+      ],
+      "horarios": {}
+    },
+    {
+      "titulo": "El debut",
+      "url": "https://cinesfilmax.com/cartelera",
+      "caratula": "https://www.bizcochito.es/img/tt34718200-es-mob.webp",
+      "imdb_id": "tt34718200",
+      "trailer": "https://www.bizcochito.es/Films/Trailer/tt34718200.mp4",
+      "fanart": "https://www.bizcochito.es/Films/Gallery01/tt34718200.webp",
+      "sinopsis": "Cuando Mona Friedman consigue un pequeño papel en un teatro comunitario, pasa de ser una ama de casa tímida y discreta a convertirse en una apasionada actriz, dispuesta a hacer cualquier cosa para proteger la integridad artística de su papel, aunque eso signifique entrar en guerra con el autoritario director de la obra.",
+      "fecha_estreno": "2027-01-29",
+      "anio": "2026",
+      "duracion": "105 min",
+      "directores": [
+        "Jesse Eisenberg"
+      ],
+      "genero": "Comedia, Drama, Musical",
+      "actores": [
+        "Julianne Moore",
+        "Paul Giamatti",
+        "Jesse Eisenberg",
+        "Halle Bailey",
+        "Cara Buono"
+      ],
+      "horarios": {}
+    },
+    {
+      "titulo": "River",
+      "url": "https://cinesfilmax.com/cartelera",
+      "caratula": "https://www.bizcochito.es/img/tt33085567-es-mob.webp",
+      "imdb_id": "tt33085567",
+      "trailer": "https://www.bizcochito.es/Films/Trailer/tt33085567.mp4",
+      "fanart": "https://www.bizcochito.es/Films/Gallery01/tt33085567.webp",
+      "sinopsis": "Tras la repentina muerte de su padre, tres hermanos distanciados —Lucy, Carla y Drew— se reúnen en su pueblo natal para cumplir su último deseo: esparcir sus cenizas en su lugar favorito a orillas de un remoto río. Lo que comienza como una tensa y emotiva reconciliación familiar pronto se convierte en una lucha visceral por la supervivencia cuando su bote sufre una avería inesperada, dejándolos varados a kilómetros de la civilización en plena noche y sin cobertura móvil. A medida que el aislamiento se instala, los hermanos se dan cuenta de que no están solos; un imponente asesino enmascarado y sin rostro los observa desde la orilla, lanzando una implacable cacería desde la oscuridad del bosque. Para sobrevivir al brutal ataque, el trío, dividido, debe dejar de lado años de amargos rencores y profunda animosidad, uniendo fuerzas para resistir un terror implacable, casi mítico.",
+      "fecha_estreno": "2027-01-29",
+      "anio": "2026",
+      "duracion": "92 min",
+      "directores": [
+        "Joshua Giuliano"
+      ],
+      "genero": "Drama, Terror, Thriller",
+      "actores": [
+        "Jane Levy",
+        "Jessica Rothe",
+        "Dane DiLiegro",
+        "Max Mattern"
+      ],
+      "horarios": {}
+    },
+    {
       "titulo": "Ice Age: en ebullición",
       "url": "https://cinesfilmax.com/cartelera",
       "caratula": "https://www.bizcochito.es/img/tt34512981-es-mob.webp",
@@ -1334,6 +2384,55 @@
         "John Leguizamo",
         "Denis Leary",
         "Queen Latifah"
+      ],
+      "horarios": {}
+    },
+    {
+      "titulo": "Nunca olvides que te quiero",
+      "url": "https://cinesfilmax.com/cartelera",
+      "caratula": "https://www.bizcochito.es/img/tt35621542-es-mob.webp",
+      "imdb_id": "tt35621542",
+      "trailer": "https://www.bizcochito.es/Films/Trailer/tt35621542.mp4",
+      "fanart": "https://www.bizcochito.es/Films/Gallery01/tt35621542.webp",
+      "sinopsis": "Tras salir de una clínica psiquiátrica, un arquitecto afligido se muda a Cape Cod por trabajo. Durante su estancia en un antiguo B&B, una enigmática mujer lo hace dudar de sus creencias racionales sobre la vida y la muerte.",
+      "fecha_estreno": "2027-02-05",
+      "anio": "2026",
+      "duracion": "142 min",
+      "directores": [
+        "M. Night Shyamalan"
+      ],
+      "genero": "Fantasía, Misterio, Romance, Thriller",
+      "actores": [
+        "Jake Gyllenhaal",
+        "Phoebe Dynevor",
+        "Tracy Ifeachor",
+        "Ashley Walters",
+        "Julie Hagerty",
+        "Jay O. Sanders"
+      ],
+      "horarios": {}
+    },
+    {
+      "titulo": "Artificial",
+      "url": "https://cinesfilmax.com/cartelera",
+      "caratula": "https://www.bizcochito.es/img/tt37171180-es-mob.webp",
+      "imdb_id": "tt37171180",
+      "trailer": "https://www.bizcochito.es/Films/Trailer/tt37171180.mp4",
+      "fanart": "https://www.bizcochito.es/Films/Gallery01/tt37171180.webp",
+      "sinopsis": "Luca Guadagnino nos cuenta la historia de OpenAI y la carrera armamentística de la inteligencia artificial que ha durado dos décadas. Cuando el científico informático Ilya Sutskever (Yura Borisov) y el pionero de la IA, el profesor Geoffrey Hinton (Mark Rylance), logran un avance que, según ellos, transformará la humanidad para siempre, las figuras más destacadas de Silicon Valley se apresuran a formar parte de su visión. Años después, tras un encuentro casual con Sam Altman (Andrew Garfield), Ilya y un grupo de emprendedores idealistas crean OpenAI con el respaldo de Elon Musk (Ike Barinholtz) y la ayuda de la ingeniera Mira Murati (Monica Barbaro). A medida que la IA generativa pasa de la teoría a la realidad, la empresa se vuelve más poderosa y valiosa de lo que nadie imaginó, e Ilya debe decidir en quién puede confiar esta tecnología de vital importancia, librando una batalla por el destino de la humanidad.",
+      "fecha_estreno": "2027-02-12",
+      "anio": "2026",
+      "duracion": "140 min",
+      "directores": [
+        "Luca Guadagnino"
+      ],
+      "genero": "Biográfico, Comedia, Drama, Thriller",
+      "actores": [
+        "Andrew Garfield",
+        "Yuriy Borisov",
+        "Monica Barbaro",
+        "Cooper Hoffman",
+        "Cooper Koch"
       ],
       "horarios": {}
     },
@@ -1362,6 +2461,157 @@
       "horarios": {}
     },
     {
+      "titulo": "Paper Tiger. Negocios de familia",
+      "url": "https://cinesfilmax.com/cartelera",
+      "caratula": "https://www.bizcochito.es/img/tt34385689-es-mob.webp",
+      "imdb_id": "tt34385689",
+      "trailer": "https://www.bizcochito.es/Films/Trailer/tt34385689.mp4",
+      "fanart": "https://www.bizcochito.es/Films/Gallery01/tt34385689.webp",
+      "sinopsis": "Dos hermanos persiguen el sueño americano, pero se ven envueltos en una peligrosa trama de la mafia rusa que aterroriza a su familia, poniendo a prueba su vínculo a medida que la traición se hace posible.",
+      "fecha_estreno": "2027-02-19",
+      "anio": "2026",
+      "duracion": "144 min",
+      "directores": [
+        "James Gray"
+      ],
+      "genero": "Crimen, Drama, Thriller",
+      "actores": [
+        "Adam Driver",
+        "Scarlett Johansson",
+        "Miles Teller",
+        "Cindy Katz",
+        "Rosslyn Luke",
+        "Meredith Holzman"
+      ],
+      "horarios": {}
+    },
+    {
+      "titulo": "Slayground",
+      "url": "https://cinesfilmax.com/cartelera",
+      "caratula": "https://www.bizcochito.es/img/tt37360759-es-pos.webp",
+      "imdb_id": "tt37360759",
+      "trailer": "https://www.bizcochito.es/Films/Trailer/tt37360759.mp4",
+      "fanart": "https://www.bizcochito.es/Films/Gallery01/tt37360759.webp",
+      "sinopsis": "En Halloween, una noche de terror se convierte en una carrera contra el tiempo cuando eventos siniestros desatan el caos y la adrenalina en las calles.",
+      "fecha_estreno": "2027-02-19",
+      "anio": "2027",
+      "duracion": "90 min",
+      "directores": [
+        "Jeremy Saulnier"
+      ],
+      "genero": "Acción, Crimen, Terror, Thriller",
+      "actores": [
+        "Cory Michael Smith",
+        "Chase Sui Wonders",
+        "Stanley Simons",
+        "Young Mazino",
+        "Sophie Wilde",
+        "Imogen Poots",
+        "Stephen Root",
+        "James Badge Dale"
+      ],
+      "horarios": {}
+    },
+    {
+      "titulo": "Una familia",
+      "url": "https://cinesfilmax.com/cartelera",
+      "caratula": "https://www.bizcochito.es/img/tt38916639-es-pos.webp",
+      "imdb_id": "tt38916639",
+      "trailer": "https://www.bizcochito.es/Films/Trailer/tt38916639.mp4",
+      "fanart": "https://www.bizcochito.es/Films/Gallery01/tt38916639.webp",
+      "sinopsis": "Un niño actor entre la realidad y la ficción, un preso en su permiso de salida y una mujer atrapada en el bautizo de su hijo. Tres historias sobre la identidad, unidas por lazos de sangre y por una decisión que marcará la vida de los tres.",
+      "fecha_estreno": "2027-02-19",
+      "anio": "2026",
+      "duracion": "95 min",
+      "directores": [
+        "Ricardo Gómez"
+      ],
+      "genero": "Drama",
+      "actores": [
+        "Claudia Traisac",
+        "Patrick Criado",
+        "Ana Wagener",
+        "Víctor Lite",
+        "María Moreno"
+      ],
+      "horarios": {}
+    },
+    {
+      "titulo": "Gatto",
+      "url": "https://cinesfilmax.com/cartelera",
+      "caratula": "https://www.bizcochito.es/img/tt26443610-es-mob.webp",
+      "imdb_id": "tt26443610",
+      "trailer": "https://www.bizcochito.es/Films/Trailer/tt26443610.mp4",
+      "fanart": "https://www.bizcochito.es/Films/Gallery01/tt26443610.webp",
+      "sinopsis": "Después de años moviéndose por la supersticiosa ciudad de Venecia, llena de canales, el gato Nero comienza a preguntarse si ha vivido la vida correcta. En deuda con Rocco, el jefe de la mafia felina local, Nero se encuentra en un dilema y se ve obligado a forjar una amistad verdaderamente inesperada que podría llevarle finalmente a encontrar su propósito, a menos que Venecia se le adelante.",
+      "fecha_estreno": "2027-03-05",
+      "anio": "2027",
+      "duracion": "98 min",
+      "directores": [
+        "Enrico Casarosa",
+        "John Pork",
+        "Nigga"
+      ],
+      "genero": "Animación, Aventura, Comedia, Crimen, Familiar, Fantasía, Misterio",
+      "actores": [
+        "Mark Ruffalo",
+        "Laurence Fishburne",
+        "John Turturro",
+        "Isabella Rossellini",
+        "Rhys Darby",
+        "Ismail Elsene",
+        "Enrico Casarosa"
+      ],
+      "horarios": {}
+    },
+    {
+      "titulo": "El exorcista: Mártires",
+      "url": "https://cinesfilmax.com/cartelera",
+      "caratula": "https://www.bizcochito.es/img/tt32492552-es-mob.webp",
+      "imdb_id": "tt32492552",
+      "trailer": "https://www.bizcochito.es/Films/Trailer/tt32492552.mp4",
+      "fanart": "https://www.bizcochito.es/Films/Gallery01/tt32492552.webp",
+      "sinopsis": "Una detective novata decidida y deseosa de establecerse se enfrenta a una terrible oscuridad que desafía sus convicciones más profundas y pone a prueba todo lo que creía saber sobre el bien y el mal.",
+      "fecha_estreno": "2027-03-12",
+      "anio": "2027",
+      "duracion": "",
+      "directores": [
+        "Mike Flanagan"
+      ],
+      "genero": "Drama, Terror, Thriller",
+      "actores": [
+        "Scarlett Johansson",
+        "Jacobi Jupe",
+        "Diane Lane",
+        "Chiwetel Ejiofor",
+        "Hamish Linklater",
+        "Samantha Sloyan"
+      ],
+      "horarios": {}
+    },
+    {
+      "titulo": "La Roja",
+      "url": "https://cinesfilmax.com/cartelera",
+      "caratula": "https://www.bizcochito.es/img/tt35223915-es-pos.webp",
+      "imdb_id": "tt35223915",
+      "trailer": "https://www.bizcochito.es/Films/Trailer/tt35223915.mp4",
+      "fanart": "https://www.bizcochito.es/Films/Gallery01/tt35223915.webp",
+      "sinopsis": "Comedia dramática de tintes sociales que narra la historia real de la selección española de críquet, cuyos componentes son en su mayoría de origen indio y paquistaní.",
+      "fecha_estreno": "2027-03-12",
+      "anio": "2027",
+      "duracion": "",
+      "directores": [
+        "Marcel Barrena"
+      ],
+      "genero": "Comedia, Deporte, Drama",
+      "actores": [
+        "Paco León",
+        "Carolina Yuste",
+        "Óscar de la Fuente"
+      ],
+      "horarios": {}
+    },
+    {
       "titulo": "Cocomelon: La película",
       "url": "https://cinesfilmax.com/cartelera",
       "caratula": "https://www.bizcochito.es/img/tt31339071-es-mob.webp",
@@ -1382,6 +2632,182 @@
         "Rhys Darby",
         "Connor Esterson",
         "Sarah Sherman"
+      ],
+      "horarios": {}
+    },
+    {
+      "titulo": "No estamos solos",
+      "url": "https://cinesfilmax.com/cartelera",
+      "caratula": "https://www.bizcochito.es/img/tt43609247-es-mob.webp",
+      "imdb_id": "tt43609247",
+      "trailer": "https://www.bizcochito.es/Films/Trailer/tt43609247.mp4",
+      "fanart": "https://www.bizcochito.es/Films/Gallery01/tt43609247.webp",
+      "sinopsis": "Un mecánico de cohetes y una astrobotánica se enamoran mientras preparan un lanzamiento revolucionario, mientras tres alienígenas fugitivos se refugian en su casa, buscando usar el cohete para escapar.",
+      "fecha_estreno": "2027-03-18",
+      "anio": "2027",
+      "duracion": "87 min",
+      "directores": [
+        "Claire Dodgson",
+        "Eric Guillon",
+        "Jonathan del Val"
+      ],
+      "genero": "Animación, Aventura, Ciencia Ficción, Comedia, Familiar, Romance",
+      "actores": [
+        "Timothée Chalamet",
+        "Selena Gomez",
+        "Brett Goldstein",
+        "Rob Brydon",
+        "Diane Morgan",
+        "Jamie Demetriou"
+      ],
+      "horarios": {}
+    },
+    {
+      "titulo": "Sonic 4: La Película",
+      "url": "https://cinesfilmax.com/cartelera",
+      "caratula": "https://www.bizcochito.es/img/tt16744566-es-mob.webp",
+      "imdb_id": "tt16744566",
+      "trailer": "https://www.bizcochito.es/Films/Trailer/tt16744566.mp4",
+      "fanart": "https://www.bizcochito.es/Films/Gallery01/tt16744566.webp",
+      "sinopsis": "Sonic the Hedgehog, acompañado de una nueva heroína llamada Amy, se enfrenta a un nuevo rival tecnológico conocido como Metal Sonic.",
+      "fecha_estreno": "2027-03-19",
+      "anio": "2027",
+      "duracion": "",
+      "directores": [
+        "Andrew Kiker",
+        "Jeff Fowler"
+      ],
+      "genero": "Acción, Animación, Aventura, Ciencia Ficción, Comedia, Familiar, Fantasía",
+      "actores": [
+        "Jim Carrey",
+        "James Marsden",
+        "Tika Sumpter",
+        "Idris Elba",
+        "Ben Schwartz"
+      ],
+      "horarios": {}
+    },
+    {
+      "titulo": "Godzilla y Kong: Supernova",
+      "url": "https://cinesfilmax.com/cartelera",
+      "caratula": "https://www.bizcochito.es/img/tt32561550-es-mob.webp",
+      "imdb_id": "tt32561550",
+      "trailer": "https://www.bizcochito.es/Films/Trailer/tt32561550.mp4",
+      "fanart": "https://www.bizcochito.es/Films/Gallery01/tt32561550.webp",
+      "sinopsis": "Godzilla y Kong se enfrentan a una amenaza estelar en la aventura más épica del Monsterverse hasta la fecha. Cuando meteoritos cristalinos caen a la Tierra, Jesse, un recién llegado a Monarch, descubre que son la primera señal de una amenaza cósmica mucho más peligrosa.",
+      "fecha_estreno": "2027-03-26",
+      "anio": "2027",
+      "duracion": "",
+      "directores": [
+        "Grant Sputore"
+      ],
+      "genero": "Acción, Ciencia Ficción",
+      "actores": [
+        "Kaitlyn Dever",
+        "Jack O'Connell",
+        "Dan Stevens",
+        "Delroy Lindo",
+        "Matthew Modine"
+      ],
+      "horarios": {}
+    },
+    {
+      "titulo": "Cliffhanger",
+      "url": "https://cinesfilmax.com/cartelera",
+      "caratula": "https://www.bizcochito.es/img/tt1441251-es-mob.webp",
+      "imdb_id": "tt1441251",
+      "trailer": "https://www.bizcochito.es/Films/Trailer/tt1441251.mp4",
+      "fanart": "https://www.bizcochito.es/Films/Gallery01/tt1441251.webp",
+      "sinopsis": "Ray Cooper y su hija dirigen un negocio de escalada en los Alpes italianos. Durante un viaje con el hijo de un multimillonario, son atacados por una banda de secuestradores, ahora para salvar a su familia deberán enfrentarse a sus miedos.",
+      "fecha_estreno": "2027-04-29",
+      "anio": "2027",
+      "duracion": "111 min",
+      "directores": [
+        "Jaume Collet-Serra"
+      ],
+      "genero": "Acción, Aventura, Thriller",
+      "actores": [
+        "Assaad Bouab",
+        "Franz Rogowski",
+        "Lily James",
+        "Nell Tiger Free",
+        "Pierce Brosnan"
+      ],
+      "horarios": {}
+    },
+    {
+      "titulo": "Star Wars: Starfighter",
+      "url": "https://cinesfilmax.com/cartelera",
+      "caratula": "https://www.bizcochito.es/img/tt28069611-es-mob.webp",
+      "imdb_id": "tt28069611",
+      "trailer": "https://www.bizcochito.es/Films/Trailer/tt28069611.mp4",
+      "fanart": "https://www.bizcochito.es/Films/Gallery01/tt28069611.webp",
+      "sinopsis": "En una galaxia en reconstrucción, un piloto solitario se ve envuelto en una misión vital mientras surgen nuevas amenazas. Su viaje podría cambiar el futuro de la Fuerza.",
+      "fecha_estreno": "2027-05-28",
+      "anio": "2027",
+      "duracion": "",
+      "directores": [
+        "Shawn Levy"
+      ],
+      "genero": "Acción, Aventura, Ciencia Ficción, Fantasía",
+      "actores": [
+        "Mia Goth",
+        "Ryan Gosling",
+        "Amy Adams",
+        "Flynn Gray",
+        "Matt Smith",
+        "Simon Bird",
+        "Aaron Pierre"
+      ],
+      "horarios": {}
+    },
+    {
+      "titulo": "Spider-Man: Más allá del multiverso",
+      "url": "https://cinesfilmax.com/cartelera",
+      "caratula": "https://www.bizcochito.es/img/tt16360004-es-mob.webp",
+      "imdb_id": "tt16360004",
+      "trailer": "https://www.bizcochito.es/Films/Trailer/tt16360004.mp4",
+      "fanart": "https://www.bizcochito.es/Films/Gallery01/tt16360004.webp",
+      "sinopsis": "Tras los sucesos de Spider-Man: Across the Spider-Verse, Gwen Stacy lidera a la recién reformada Spider-Gang en una carrera contra la Spider-Society, liderada por Miguel O'Hara, para encontrar a Miles Morales, quien está atrapado en la dimensión de origen de la araña que lo picó, junto con una versión alternativa de sí mismo como el Merodeador, mientras que Spot comienza su ataque mortal en su dimensión con consecuencias de gran alcance en el multiverso.",
+      "fecha_estreno": "2027-06-18",
+      "anio": "2027",
+      "duracion": "",
+      "directores": [
+        "Bob Persichetti",
+        "Justin K. Thompson"
+      ],
+      "genero": "Acción, Animación, Aventura, Ciencia Ficción, Comedia, Familiar, Fantasía",
+      "actores": [
+        "Shameik Moore",
+        "Hailee Steinfeld",
+        "Brian Tyree Henry",
+        "Nicolas Cage",
+        "Jake Johnson",
+        "Luna Lauren Velez"
+      ],
+      "horarios": {}
+    },
+    {
+      "titulo": "Shrek 5",
+      "url": "https://cinesfilmax.com/cartelera",
+      "caratula": "https://www.bizcochito.es/img/tt6113186-es-mob.webp",
+      "imdb_id": "tt6113186",
+      "trailer": "https://www.bizcochito.es/Films/Trailer/tt6113186.mp4",
+      "fanart": "https://www.bizcochito.es/Films/Gallery01/tt6113186.webp",
+      "sinopsis": "Quinta entrega de la saga Shrek.",
+      "fecha_estreno": "2027-06-30",
+      "anio": "2027",
+      "duracion": "",
+      "directores": [
+        "Brad Ableson",
+        "Conrad Vernon",
+        "Walt Dohrn"
+      ],
+      "genero": "Animación, Aventura, Comedia, Familiar, Fantasía",
+      "actores": [
+        "Mike Myers",
+        "Cameron Diaz",
+        "Eddie Murphy"
       ],
       "horarios": {}
     }
