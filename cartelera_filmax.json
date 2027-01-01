@@ -29,20 +29,6 @@
         "Wyatt Russell"
       ],
       "horarios": {
-        "2026-12-31": [
-          {
-            "hora": "15:45",
-            "version": "4DX 3D"
-          },
-          {
-            "hora": "16:30",
-            "version": "DIGITAL"
-          },
-          {
-            "hora": "18:00",
-            "version": "4DX 3D"
-          }
-        ],
         "2027-01-01": [
           {
             "hora": "16:00",
@@ -73,7 +59,7 @@
             "version": "4DX 3D"
           },
           {
-            "hora": "22:30",
+            "hora": "22:15",
             "version": "DIGITAL"
           }
         ],
@@ -329,16 +315,6 @@
         "Anya Taylor-Joy"
       ],
       "horarios": {
-        "2026-12-31": [
-          {
-            "hora": "16:00",
-            "version": "DIGITAL"
-          },
-          {
-            "hora": "18:30",
-            "version": "4DX"
-          }
-        ],
         "2027-01-01": [
           {
             "hora": "16:30",
@@ -512,28 +488,6 @@
         "Awkwafina"
       ],
       "horarios": {
-        "2026-12-31": [
-          {
-            "hora": "16:00",
-            "version": "4DX"
-          },
-          {
-            "hora": "16:15",
-            "version": "DIGITAL"
-          },
-          {
-            "hora": "18:30",
-            "version": "SCREENX"
-          },
-          {
-            "hora": "18:45",
-            "version": "4DX"
-          },
-          {
-            "hora": "18:45",
-            "version": "DIGITAL"
-          }
-        ],
         "2027-01-01": [
           {
             "hora": "16:00",
@@ -544,16 +498,8 @@
             "version": "DIGITAL"
           },
           {
-            "hora": "16:30",
-            "version": "4DX"
-          },
-          {
             "hora": "18:45",
             "version": "SCREENX"
-          },
-          {
-            "hora": "19:15",
-            "version": "4DX"
           },
           {
             "hora": "19:15",
@@ -883,12 +829,6 @@
         "Eddie Deezen"
       ],
       "horarios": {
-        "2026-12-31": [
-          {
-            "hora": "16:00",
-            "version": "4DX 3D"
-          }
-        ],
         "2027-01-01": [
           {
             "hora": "16:00",
@@ -1026,12 +966,6 @@
         "Abhishek Bachchan"
       ],
       "horarios": {
-        "2026-12-31": [
-          {
-            "hora": "17:00",
-            "version": "VOSE"
-          }
-        ],
         "2027-01-01": [
           {
             "hora": "21:45",
@@ -1134,16 +1068,6 @@
         "Stephen Fry"
       ],
       "horarios": {
-        "2026-12-31": [
-          {
-            "hora": "16:00",
-            "version": "DIGITAL"
-          },
-          {
-            "hora": "18:30",
-            "version": "DIGITAL"
-          }
-        ],
         "2027-01-01": [
           {
             "hora": "16:00",
@@ -1237,38 +1161,6 @@
       }
     },
     {
-      "titulo": "Ahora los suegros son ellos",
-      "url": "https://cinesfilmax.com/cartelera",
-      "caratula": "https://www.bizcochito.es/img/tt34966140-es-mob.webp",
-      "imdb_id": "tt34966140",
-      "trailer": "https://www.bizcochito.es/Films/Trailer/tt34966140.mp4",
-      "fanart": "https://www.bizcochito.es/Films/Gallery01/tt34966140.webp",
-      "sinopsis": "Henry Focker, hijo de Greg y Pam, enfrenta caos familiar al decidir casarse con una mujer obstinada que parece ser su total opuesto.",
-      "fecha_estreno": "2026-11-27",
-      "anio": "2026",
-      "duracion": "106 min",
-      "directores": [
-        "John Hamburg"
-      ],
-      "genero": "Comedia",
-      "actores": [
-        "Robert De Niro",
-        "Ben Stiller",
-        "Ariana Grande",
-        "Teri Polo",
-        "Blythe Danner",
-        "Owen Wilson"
-      ],
-      "horarios": {
-        "2026-12-31": [
-          {
-            "hora": "16:30",
-            "version": "DIGITAL"
-          }
-        ]
-      }
-    },
-    {
       "titulo": "Los juegos del hambre: Amanecer en la cosecha",
       "url": "https://cinesfilmax.com/cartelera",
       "caratula": "https://www.bizcochito.es/img/tt32558705-es-mob.webp",
@@ -1292,12 +1184,6 @@
         "Whitney Peak"
       ],
       "horarios": {
-        "2026-12-31": [
-          {
-            "hora": "16:45",
-            "version": "DIGITAL"
-          }
-        ],
         "2027-01-01": [
           {
             "hora": "22:15",
@@ -1428,152 +1314,6 @@
           {
             "hora": "21:30",
             "version": "DIGITAL"
-          }
-        ]
-      }
-    },
-    {
-      "titulo": "Sucederá esta noche",
-      "url": "https://cinesfilmax.com/cartelera",
-      "caratula": "https://www.bizcochito.es/img/tt37341481-es-mob.webp",
-      "imdb_id": "tt37341481",
-      "trailer": "https://www.bizcochito.es/Films/Trailer/tt37341481.mp4",
-      "fanart": "https://www.bizcochito.es/Films/Gallery01/tt37341481.webp",
-      "sinopsis": "Matteo (Louis Garrel) juega un partido de tenis cuando una mujer vestida de novia irrumpe en la pista. Es Greta (Jasmine Trinca). Ella se quita los zapatos, coge una raqueta y le propone jugar. Durante siete años, Matteo no dejará de pensar en esa mujer. Mientras ambos recorren sus caminos y vidas paralelas, el destino parece empeñado en no reunirles de nuevo. Pero un día se encuentran de nuevo y quizás, ahora sí, ha llegado su momento. ¿Sucederá esta noche?",
-      "fecha_estreno": "2026-12-25",
-      "anio": "2026",
-      "duracion": "104 min",
-      "directores": [
-        "Nanni Moretti"
-      ],
-      "genero": "Drama, Romance",
-      "actores": [
-        "Louis Garrel",
-        "Jasmine Trinca",
-        "Angela Finocchiaro"
-      ],
-      "horarios": {
-        "2026-12-31": [
-          {
-            "hora": "18:45",
-            "version": "DIGITAL"
-          }
-        ],
-        "2027-01-05": [
-          {
-            "hora": "20:15",
-            "version": "DIGITAL"
-          }
-        ]
-      }
-    },
-    {
-      "titulo": "Año cero: El nacimiento de Cristo",
-      "url": "https://cinesfilmax.com/cartelera",
-      "caratula": "https://www.bizcochito.es/img/tt34491649-es-mob.webp",
-      "imdb_id": "tt34491649",
-      "trailer": "https://www.bizcochito.es/Films/Trailer/tt34491649.mp4",
-      "fanart": "https://www.bizcochito.es/Films/Gallery01/tt34491649.webp",
-      "sinopsis": "Una estrella se alza sobre Belén y unos sabios llegados de Oriente preguntan por el rey recién nacido. Alarmado, Herodes está dispuesto a todo para conservar su trono. Su temor desata la persecución de los inocentes, y María deberá proteger al niño que las profecías anunciaban.",
-      "fecha_estreno": "2026-12-25",
-      "anio": "2026",
-      "duracion": "115 min",
-      "directores": [
-        "Alejandro Monteverde"
-      ],
-      "genero": "Drama, Thriller",
-      "actores": [
-        "Deva Cassel",
-        "Sam Worthington",
-        "Ben Mendelsohn",
-        "Gael García Bernal",
-        "Jim Caviezel"
-      ],
-      "horarios": {
-        "2026-12-31": [
-          {
-            "hora": "16:00",
-            "version": "DIGITAL"
-          }
-        ],
-        "2027-01-01": [
-          {
-            "hora": "19:30",
-            "version": "DIGITAL"
-          }
-        ],
-        "2027-01-02": [
-          {
-            "hora": "19:30",
-            "version": "DIGITAL"
-          }
-        ],
-        "2027-01-03": [
-          {
-            "hora": "19:30",
-            "version": "DIGITAL"
-          }
-        ],
-        "2027-01-04": [
-          {
-            "hora": "19:30",
-            "version": "DIGITAL"
-          }
-        ],
-        "2027-01-05": [
-          {
-            "hora": "19:30",
-            "version": "DIGITAL"
-          }
-        ],
-        "2027-01-06": [
-          {
-            "hora": "19:30",
-            "version": "DIGITAL"
-          }
-        ],
-        "2027-01-07": [
-          {
-            "hora": "19:30",
-            "version": "DIGITAL"
-          }
-        ]
-      }
-    },
-    {
-      "titulo": "Puedes verlo todo",
-      "url": "https://cinesfilmax.com/cartelera",
-      "caratula": "https://www.bizcochito.es/img/tt45368240-es-mob.webp",
-      "imdb_id": "tt45368240",
-      "trailer": "https://www.bizcochito.es/Films/Trailer/tt45368240.mp4",
-      "fanart": "https://www.bizcochito.es/Films/Gallery01/tt45368240.webp",
-      "sinopsis": "Treinta y cuatro días antes de ser enviada a prisión, la infame fundadora de Silicon Valley, Elizabeth Holmes, invita a un escéptico equipo de filmación a documentar cada uno de sus movimientos. Lo que comienza como un retrato íntimo de una enigmática delincuente se convierte en un viaje alucinante de tres años hacia el abismo.",
-      "fecha_estreno": "2026-12-25",
-      "anio": "2026",
-      "duracion": "174 min",
-      "directores": [
-        "Lance Oppenheim",
-        "Nathan Fielder"
-      ],
-      "genero": "Biográfico, Comedia, Crimen, Documental",
-      "actores": [
-        "Amanda Seyfried",
-        "Christopher Abbott",
-        "Nathan Fielder",
-        "Gary Wilmes",
-        "Phillip Andre Botello"
-      ],
-      "horarios": {
-        "2026-12-31": [
-          {
-            "hora": "16:30",
-            "version": "VOSE"
-          }
-        ],
-        "2027-01-05": [
-          {
-            "hora": "16:00",
-            "version": "VOSE"
           }
         ]
       }
@@ -2117,6 +1857,134 @@
           {
             "hora": "19:30",
             "version": "BALLET"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "Sucederá esta noche",
+      "url": "https://cinesfilmax.com/cartelera",
+      "caratula": "https://www.bizcochito.es/img/tt37341481-es-mob.webp",
+      "imdb_id": "tt37341481",
+      "trailer": "https://www.bizcochito.es/Films/Trailer/tt37341481.mp4",
+      "fanart": "https://www.bizcochito.es/Films/Gallery01/tt37341481.webp",
+      "sinopsis": "Matteo (Louis Garrel) juega un partido de tenis cuando una mujer vestida de novia irrumpe en la pista. Es Greta (Jasmine Trinca). Ella se quita los zapatos, coge una raqueta y le propone jugar. Durante siete años, Matteo no dejará de pensar en esa mujer. Mientras ambos recorren sus caminos y vidas paralelas, el destino parece empeñado en no reunirles de nuevo. Pero un día se encuentran de nuevo y quizás, ahora sí, ha llegado su momento. ¿Sucederá esta noche?",
+      "fecha_estreno": "2026-12-25",
+      "anio": "2026",
+      "duracion": "104 min",
+      "directores": [
+        "Nanni Moretti"
+      ],
+      "genero": "Drama, Romance",
+      "actores": [
+        "Louis Garrel",
+        "Jasmine Trinca",
+        "Angela Finocchiaro"
+      ],
+      "horarios": {
+        "2027-01-05": [
+          {
+            "hora": "20:15",
+            "version": "DIGITAL"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "Año cero: El nacimiento de Cristo",
+      "url": "https://cinesfilmax.com/cartelera",
+      "caratula": "https://www.bizcochito.es/img/tt34491649-es-mob.webp",
+      "imdb_id": "tt34491649",
+      "trailer": "https://www.bizcochito.es/Films/Trailer/tt34491649.mp4",
+      "fanart": "https://www.bizcochito.es/Films/Gallery01/tt34491649.webp",
+      "sinopsis": "Una estrella se alza sobre Belén y unos sabios llegados de Oriente preguntan por el rey recién nacido. Alarmado, Herodes está dispuesto a todo para conservar su trono. Su temor desata la persecución de los inocentes, y María deberá proteger al niño que las profecías anunciaban.",
+      "fecha_estreno": "2026-12-25",
+      "anio": "2026",
+      "duracion": "115 min",
+      "directores": [
+        "Alejandro Monteverde"
+      ],
+      "genero": "Drama, Thriller",
+      "actores": [
+        "Deva Cassel",
+        "Sam Worthington",
+        "Ben Mendelsohn",
+        "Gael García Bernal",
+        "Jim Caviezel"
+      ],
+      "horarios": {
+        "2027-01-01": [
+          {
+            "hora": "19:30",
+            "version": "DIGITAL"
+          }
+        ],
+        "2027-01-02": [
+          {
+            "hora": "19:30",
+            "version": "DIGITAL"
+          }
+        ],
+        "2027-01-03": [
+          {
+            "hora": "19:30",
+            "version": "DIGITAL"
+          }
+        ],
+        "2027-01-04": [
+          {
+            "hora": "19:30",
+            "version": "DIGITAL"
+          }
+        ],
+        "2027-01-05": [
+          {
+            "hora": "19:30",
+            "version": "DIGITAL"
+          }
+        ],
+        "2027-01-06": [
+          {
+            "hora": "19:30",
+            "version": "DIGITAL"
+          }
+        ],
+        "2027-01-07": [
+          {
+            "hora": "19:30",
+            "version": "DIGITAL"
+          }
+        ]
+      }
+    },
+    {
+      "titulo": "Puedes verlo todo",
+      "url": "https://cinesfilmax.com/cartelera",
+      "caratula": "https://www.bizcochito.es/img/tt45368240-es-mob.webp",
+      "imdb_id": "tt45368240",
+      "trailer": "https://www.bizcochito.es/Films/Trailer/tt45368240.mp4",
+      "fanart": "https://www.bizcochito.es/Films/Gallery01/tt45368240.webp",
+      "sinopsis": "Treinta y cuatro días antes de ser enviada a prisión, la infame fundadora de Silicon Valley, Elizabeth Holmes, invita a un escéptico equipo de filmación a documentar cada uno de sus movimientos. Lo que comienza como un retrato íntimo de una enigmática delincuente se convierte en un viaje alucinante de tres años hacia el abismo.",
+      "fecha_estreno": "2026-12-25",
+      "anio": "2026",
+      "duracion": "174 min",
+      "directores": [
+        "Lance Oppenheim",
+        "Nathan Fielder"
+      ],
+      "genero": "Biográfico, Comedia, Crimen, Documental",
+      "actores": [
+        "Amanda Seyfried",
+        "Christopher Abbott",
+        "Nathan Fielder",
+        "Gary Wilmes",
+        "Phillip Andre Botello"
+      ],
+      "horarios": {
+        "2027-01-05": [
+          {
+            "hora": "16:00",
+            "version": "VOSE"
           }
         ]
       }
